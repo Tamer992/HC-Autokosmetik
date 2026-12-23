@@ -94,9 +94,9 @@ zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 if (!ruhig && matchMedia('(hover: hover) and (pointer: fine)').matches) {
   const wurzel = document.documentElement, zeiger = document.createElement('div'), punkt = document.createElement('div');
   zeiger.className = 'zeiger'; punkt.className = 'punkt'; document.body.append(zeiger, punkt);
-  const kanten = $$('.flaeche, .spalten details, .datei'), strahlen = $$('.waehler, .index, .kontakt'), karten = $$('.flaeche');
+  const kanten = $$('.flaeche, .spalten details, .datei'), strahlen = $$('.index, .kontakt'), karten = $$('.flaeche');
   kanten.forEach(k => k.classList.add('licht')); strahlen.forEach(s => s.classList.add('strahl'));
-  const lichter = [...kanten, ...strahlen, $('.rillen')];
+  const lichter = [...kanten, ...strahlen];
   const magnete = $$('.knopf:not(.linie)').map(el => ({ el, x: 0, y: 0 }));
   const grenze = (w, max) => Math.max(-max, Math.min(max, w));
   let maus = null, geplant = false;

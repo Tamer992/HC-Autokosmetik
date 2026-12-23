@@ -130,10 +130,11 @@ h1 strong.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoe
 .rad { position: relative; aspect-ratio: 1; margin-left: calc(var(--seite) * -.6); max-height: 900px; }
 .rad img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; clip-path: circle(45.4% at 49.6% 50.7%); }
 .rad .oben { mask: conic-gradient(from 0deg at 49.6% 50.7%, #000 var(--dreh), transparent 0); }
-.rad .oben.dreht { animation: umdrehung 850ms var(--hin-her); }
+.rad .oben.dreht { animation: umdrehung 600ms cubic-bezier(.3, .6, .3, 1); }
 @keyframes umdrehung { from { --dreh: 0deg; } to { --dreh: 360deg; } }
-.rillen { position: absolute; inset: -28%; }
-.rillen::before { content: ""; position: absolute; inset: 0; background: repeating-radial-gradient(circle at 49.8% 50.4%, transparent 0 13px, rgb(255 255 255 / .2) 13px 14px); -webkit-mask: radial-gradient(circle at 49.8% 50.4%, #000 30%, transparent 68%); mask: radial-gradient(circle at 49.8% 50.4%, #000 30%, transparent 68%); }
+/* Rillen enden vor der Farbliste und nehmen keine Klicks an */
+.rillen { position: absolute; inset: -9%; pointer-events: none; background: repeating-radial-gradient(circle at 49.8% 50.4%, transparent 0 13px, rgb(255 255 255 / .2) 13px 14px); -webkit-mask: radial-gradient(closest-side, #000 78%, transparent); mask: radial-gradient(closest-side, #000 78%, transparent); }
+.wahl { position: relative; z-index: 1; }
 .satz { color: var(--auf-dunkel); margin: 1.1rem 0 1.8rem; font-size: 1.12rem; }
 .wahl label { display: flex; align-items: center; gap: 1rem; min-height: 54px; font: 800 1.55rem/1 var(--titel); color: #969da5; border-top: 1px solid var(--linie-d); cursor: pointer; transition: color 200ms ease; }
 .wahl label:last-child { border-bottom: 1px solid var(--linie-d); }
@@ -231,7 +232,6 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
 .licht { position: relative; }
 .licht::after { content: ""; position: absolute; inset: 0; padding: 2px; pointer-events: none; background: radial-gradient(300px circle at var(--lx, -999px) var(--ly, -999px), #fff, transparent); -webkit-mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
 .strahl { background-image: radial-gradient(520px circle at var(--lx, -999px) var(--ly, -999px), rgb(255 255 255 / .07), transparent); }
-.rillen::after { content: ""; position: absolute; inset: 0; background: repeating-radial-gradient(circle at 49.8% 50.4%, transparent 0 13px, rgb(255 255 255 / .75) 13px 14px); -webkit-mask: radial-gradient(300px circle at var(--lx, -999px) var(--ly, -999px), #000, transparent); mask: radial-gradient(300px circle at var(--lx, -999px) var(--ly, -999px), #000, transparent); }
 .flaechen { perspective: 1400px; }
 .js .flaeche.zeig.da { transition: opacity 900ms var(--aus), transform 900ms var(--aus), rotate 400ms var(--aus); }
 .zeiger, .punkt { position: fixed; left: 0; top: 0; z-index: 90; pointer-events: none; border-radius: 50%; mix-blend-mode: difference; opacity: 0; }
