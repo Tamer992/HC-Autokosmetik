@@ -144,22 +144,43 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .text { margin: 1.4rem 0 1.6rem; min-height: 5em; max-width: 34em; color: #e3e6e9; }
 .wahl small { display: block; margin-top: 1rem; color: #969da5; font-size: .92rem; }
 
-/* Ablauf */
-.ablauf .rand { display: grid; grid-template-columns: 5fr 7fr; gap: 3rem; }
-.ablauf h2 { position: sticky; top: calc(var(--kopf) + 3rem); align-self: start; max-width: 7em; }
-.ablauf li { display: grid; grid-template-columns: 1fr 1.4fr; gap: 1rem 2.5rem; padding: 2rem 0; border-top: 1px solid var(--linie-h); }
-.ablauf li:last-child { border-bottom: 1px solid var(--linie-h); }
-.ablauf h3 { font: 800 1.85rem/1.08 var(--titel); }
-.ablauf p { color: var(--leise); }
+/* Ablauf: Kamerafahrt an vier Rädern vorbei. --u läuft beim Scrollen von 0 bis 3, alle Abstände hängen am Raddurchmesser --d */
+.ablauf { background: var(--tief); color: #fff; --d: min(40vw, 64svh); --x: 75%; --versatz: -.7; }
+.buehne { position: relative; overflow: hidden; min-height: 100svh; display: flex; align-items: center; padding-block: calc(var(--kopf) + 1.5rem) 3rem; }
+.tiefe { position: absolute; inset: 0; perspective: calc(var(--d) * 2.1); perspective-origin: 56% 40%; }
+.welt { position: absolute; left: var(--x); top: 52%; width: 0; height: 0; transform-style: preserve-3d; transform: translate3d(calc(var(--u, 0) * var(--versatz) * var(--d) * -1), 0, calc(var(--u, 0) * var(--d) * 1.7)); }
+.rad3d { position: absolute; width: var(--d); height: var(--d); left: calc(var(--d) / -2); top: calc(var(--d) / -2); transform-style: preserve-3d; transform: translate3d(calc(var(--i) * var(--versatz) * var(--d)), 0, calc(var(--i) * var(--d) * -1.7)) rotateY(24deg); }
+/* Sieben Scheiben hintereinander geben dem Reifen seine Breite */
+.rad3d i { position: absolute; inset: 0; border-radius: 50%; background: #0b0c0e; box-shadow: inset 0 0 0 2px #1b1e22; }
+.rad3d i:nth-child(1) { transform: translateZ(calc(var(--d) * -.24)); } .rad3d i:nth-child(2) { transform: translateZ(calc(var(--d) * -.2)); }
+.rad3d i:nth-child(3) { transform: translateZ(calc(var(--d) * -.16)); } .rad3d i:nth-child(4) { transform: translateZ(calc(var(--d) * -.12)); }
+.rad3d i:nth-child(5) { transform: translateZ(calc(var(--d) * -.08)); } .rad3d i:nth-child(6) { transform: translateZ(calc(var(--d) * -.04)); }
+.rad3d i:nth-child(7) { background: radial-gradient(closest-side, #08090a 80%, #1d2024 82%, #15171a 88%, #23272b 90%, #121417 96%, #2b2f34); }
+.rad3d img { position: absolute; inset: 4.4%; width: 91.2%; max-width: none; height: auto; clip-path: circle(45.4% at 49.6% 50.7%); transform-origin: 49.6% 50.7%; transform: translateZ(1px) rotate(calc(var(--u, 0) * -120deg + var(--i) * 40deg)); filter: brightness(var(--hell, 1)); }
+.rad3d:last-child::before { content: ""; position: absolute; inset: -55%; transform: translateZ(calc(var(--d) * -.4)); background: radial-gradient(closest-side, rgb(217 10 20 / .62), transparent); }
+.boden { position: absolute; width: calc(var(--d) * 4); height: calc(var(--d) * 4); left: calc(var(--d) * -2); top: calc(var(--d) * -2); will-change: transform; transform: translate3d(calc(3 * var(--versatz) * var(--d)), calc(var(--d) * .51), calc(var(--d) * -5.1)) rotateX(90deg) scale(2.25); background: repeating-radial-gradient(circle, transparent 0 17px, rgb(255 255 255 / .2) 17px 18px); -webkit-mask: radial-gradient(closest-side, #000, transparent); mask: radial-gradient(closest-side, #000, transparent); }
+.buehne::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, var(--tief) 12%, rgb(8 9 10 / .7) 30%, transparent 44%); }
+.buehne .rand { position: relative; z-index: 2; width: 100%; }
+.ablauf h2 { max-width: 7em; }
+.ablauf ol { margin-top: 2.6rem; max-width: 27rem; display: grid; gap: 1.6rem; }
+.ablauf h3 { font: 800 clamp(1.75rem, 2.3vw, 2.5rem)/1.08 var(--titel); }
+.ablauf li p { margin-top: .7rem; font-size: 1.15rem; color: var(--auf-dunkel); }
+/* Mit Fahrt: Bühne bleibt stehen, die Schritte wechseln sich ab */
+.fahrt { height: 420svh; }
+.fahrt .buehne { position: sticky; top: 0; height: 100svh; }
+.fahrt ol { gap: 0; }
+.fahrt li { grid-area: 1 / 1; opacity: 0; transform: translateY(18px); transition: opacity 180ms ease, transform 180ms ease; }
+.fahrt li.dran { opacity: 1; transform: none; transition: opacity 420ms var(--aus) 120ms, transform 520ms var(--aus) 120ms; }
+.fahrt li.war { transform: translateY(-18px); }
 
 /* Fahrzeug */
-.fahrzeug { display: grid; grid-template-columns: 8fr 5fr; grid-template-rows: auto auto; background: var(--schwarz); color: #fff; }
+.fahrzeug { display: grid; grid-template-columns: 8fr 5fr; grid-template-rows: auto auto; }
 .fahrzeug .gross { grid-row: span 2; } .fahrzeug img { width: 100%; height: 100%; object-fit: cover; }
 .fahrzeug .gross { min-height: 640px; max-height: 1000px; } .fahrzeug .klein { height: clamp(260px, 24vw, 440px); }
 .fahrzeug-text { padding: clamp(3rem, 5vw, 5.5rem) var(--seite) clamp(2.5rem, 4vw, 4rem) clamp(1.5rem, 4vw, 4.5rem); }
-.fahrzeug-text p { color: var(--auf-dunkel); margin-top: 1.2rem; max-width: 34em; }
+.fahrzeug-text p { color: var(--leise); margin-top: 1.2rem; max-width: 34em; }
 .pfeil { display: inline-block; margin-top: 1.8rem; padding: .6rem 0; font-weight: 700; text-decoration: underline; text-decoration-color: var(--rot); text-decoration-thickness: 2px; text-underline-offset: 7px; transition: color 180ms ease; }
-@media (hover: hover) and (pointer: fine) { .pfeil:hover { color: #ff7a80; } }
+@media (hover: hover) and (pointer: fine) { .pfeil:hover { color: var(--rot); } }
 
 /* Betrieb */
 .betrieb .rand { display: grid; grid-template-columns: 4fr 7fr; gap: clamp(2rem, 7vw, 8rem); align-items: center; }
@@ -250,10 +271,14 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .film::after { background: linear-gradient(0deg, var(--tief) 2%, rgb(8 9 10 / .5) 45%, transparent 75%); }
   .start-in { padding-block: clamp(3rem, 9svh, 8rem) 4.7rem; } h1 span { font-size: 1.1rem; margin-top: .7rem; } .start p { font-size: 1.04rem; margin: 1rem 0 1.3rem; }
   h1 strong { font-size: clamp(2.4rem, 12.6vw, 5rem); } .knoepfe { gap: .6rem; } .knoepfe .knopf { flex: 1 1 auto; padding-inline: .8rem; font-size: 1rem; } .pause { right: auto; left: 0; bottom: .2rem; text-decoration: underline; text-underline-offset: 5px; font-size: .88rem; padding-inline: var(--seite); background: none; }
-  .kopfzeile, .waehler .rand, .ablauf .rand, .betrieb .rand, .fragen .rand, .kontakt .rand, .spalten, .fahrzeug { grid-template-columns: 1fr; }
+  .kopfzeile, .waehler .rand, .betrieb .rand, .fragen .rand, .kontakt .rand, .spalten, .fahrzeug { grid-template-columns: 1fr; }
   .flaechen { grid-template-columns: 1fr; grid-template-rows: 420px 280px 280px; margin-inline: calc(var(--seite) * -1); gap: 8px; } .flaeche.a { grid-row: auto; }
   .rad { margin: 0 -8%; } .wahl fieldset { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; } .wahl label { font-size: 1.25rem; gap: .7rem; } .wahl i { width: 26px; height: 26px; } .wahl label:nth-of-type(5) { border-bottom: 1px solid var(--linie-d); }
-  .ablauf h2 { position: static; } .ablauf li { grid-template-columns: 1fr; gap: .5rem; padding: 1.4rem 0; } .ablauf .rand, .fragen .rand { gap: 2rem; }
+  .fragen .rand { gap: 2rem; }
+  .ablauf { --d: min(74vw, 40svh); --x: 60%; --versatz: -.5; } .tiefe { perspective-origin: 45% 30%; } .welt { top: 34%; }
+  .buehne { align-items: flex-end; padding-bottom: calc(150px + env(safe-area-inset-bottom)); }
+  .buehne::before { background: linear-gradient(0deg, var(--tief) 34%, rgb(8 9 10 / .7) 48%, transparent 66%); }
+  .ablauf ol { margin-top: 1.1rem; } .ablauf li p { font-size: 1.04rem; margin-top: .4rem; max-width: calc(100% - 3.6rem); } .fahrt { height: 380svh; }
   .fahrzeug .gross { min-height: 0; height: 300px; grid-row: auto; } .fahrzeug-text { padding: 3rem var(--seite); }
   .betrieb figure { aspect-ratio: 4/3; }
   .spalten { gap: 0; } .spalten h3 { border: 0; margin: 0; padding: 0; } .spalten details { border-bottom: 1px solid var(--linie-d); } .spalten details ul { padding-bottom: 1rem; }
@@ -267,6 +292,7 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
 }
 /* Am Handy übernimmt das mitlaufende Symbol, der zweite WhatsApp-Knopf läge direkt darunter */
 @media (max-width: 480px) { .knoepfe .linie { display: none; } .zwei, .spalten details:last-child ul { grid-template-columns: 1fr; columns: 1; } form .knopf { justify-self: stretch; } }
+@media (max-height: 499px) and (orientation: landscape) { .ablauf { --d: 34vw; --x: 80%; --versatz: -.45; } .ablauf ol { max-width: 46vw; } .tiefe { perspective-origin: 70% 40%; } .buehne::before { background: linear-gradient(90deg, var(--tief) 40%, transparent 62%); } }
 @media (min-width: 861px) and (max-width: 1240px) { .start p { max-width: 25em; } }
 @media (min-width: 861px) and (orientation: portrait) { .start { min-height: 0; aspect-ratio: 1.15; } }
 @media (prefers-reduced-motion: reduce) {

@@ -1,4 +1,4 @@
-// Aufruf: node werkzeug/pruefen.mjs <Zielordner>, Vorschau muss auf Port 8880 laufen
+// Aufruf: node werkzeug/pruefen.mjs <Zielordner> [breiten|bedienung], ohne Angabe beides. Vorschau muss auf Port 8880 laufen
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
 // shortcut: nutzt die Werkzeuge aus dem Ordner MM-Cleaner, eigenes package.json erst beim Ausbau der Unterseiten
@@ -24,13 +24,15 @@ const breite = async ([w, h]) => {
   await p.evaluate(() => scrollTo(0, 0));
   await p.addScriptTag({ content: axe });
   const v = await p.evaluate(async () => (await axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa', 'best-practice'] })).violations.map(v => `${v.id} x${v.nodes.length}: ${v.nodes.slice(0, 2).map(n => n.target + ' ' + (n.any[0]?.message || '').slice(0, 110)).join(' | ')}`));
-  await p.addStyleTag({ content: '.kopf{position:relative!important}.handleiste{display:none!important}.start{min-height:' + (m.startHoehe - 100) + 'px!important}.ablauf h2{position:static!important}' });
+  await p.addStyleTag({ content: '.kopf{position:relative!important}.handleiste{display:none!important}.start{min-height:' + (m.startHoehe - 100) + 'px!important}.fahrt{height:100svh!important}' });
   await p.screenshot({ path: `${ziel}/${w}-ganz.png`, fullPage: true });
   console.log(w, JSON.stringify(m), fehler.length ? fehler : 'keine Fehler', v.length ? '\n  ' + v.join('\n  ') : 'axe ok');
   await p.close();
 };
 const offen = [[360, 640], [375, 667], [390, 724], [768, 1024], [980, 1900], [1280, 720], [1440, 900], [1920, 1080], [2560, 1440]];
+if (process.argv[3] === 'bedienung') offen.length = 0;
 await Promise.all([0, 1, 2].map(async i => { await new Promise(r => setTimeout(r, i * 1200)); while (offen.length) await breite(offen.shift()); }));
+if (process.argv[3] === 'breiten') { await b.close(); process.exit(); }
 // Bedienung: Menü per Tastatur, Wähler, Formular
 const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
 await p.goto('http://127.0.0.1:8880/'); await p.waitForTimeout(1500);

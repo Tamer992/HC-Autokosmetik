@@ -69,6 +69,31 @@ anfrage.addEventListener('click', () => {
   nachricht.value = vorschlag = `Gewünschte Oberfläche: ${name($('.wahl :checked'))}`;
 });
 
+// Ablauf: Scrollweg in Fahrt durch die Tiefe übersetzen, an jedem Rad kurz halten
+const ablauf = $('.ablauf'), welt = $('.welt'), schritte = $$('.ablauf li'), raeder = $$('.rad3d');
+const licht3d = u => raeder.forEach((r, i) => {
+  const vor = i - u; // Abstand zur Kamera in Rädern, negativ heißt vorbeigefahren
+  r.style.opacity = Math.max(0, Math.min(1, 1 + (vor + .25) * 2.2));
+  r.style.visibility = vor < -.75 ? 'hidden' : '';
+  r.style.setProperty('--hell', Math.max(i === 3 ? .85 : .4, 1 - Math.max(0, vor) * .4).toFixed(3));
+});
+licht3d(0);
+if (!ruhig) {
+  const hoch = matchMedia('(min-height: 500px)'); // auf quer gehaltenen Handys stehen alle Schritte untereinander
+  const fahren = () => {
+    ablauf.classList.toggle('fahrt', hoch.matches);
+    if (!hoch.matches) { welt.style.setProperty('--u', 0); licht3d(0); return; }
+    const r = ablauf.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > innerHeight) return;
+    const p = Math.max(0, Math.min(1, -r.top / (r.height - innerHeight))) * 3.7, n = Math.min(3, Math.floor(p));
+    const f = n === 3 ? 0 : Math.max(0, Math.min(1, (p - n - .3) / .7)), u = n + f * f * (3 - 2 * f);
+    welt.style.setProperty('--u', u.toFixed(4)); licht3d(u);
+    schritte.forEach((s, i) => { s.classList.toggle('dran', i === Math.round(u)); s.classList.toggle('war', i < Math.round(u)); });
+  };
+  addEventListener('scroll', fahren, { passive: true }); addEventListener('resize', fahren); fahren();
+  schritte[0].classList.add('dran');
+}
+
 // Formular: prüft Pflichtfelder, versendet in der Demo nichts
 const form = $('form');
 $('.datei input').addEventListener('change', e => { const n = e.target.files.length; $('.datei span').textContent = n ? (n === 1 ? e.target.files[0].name : `${n} Fotos gewählt`) : 'Keine Datei gewählt'; });
@@ -86,7 +111,7 @@ klappen(); schmal.addEventListener('change', klappen);
 listen.forEach(d => $('summary', d).addEventListener('click', e => { if (!schmal.matches) e.preventDefault(); }));
 
 // Einblenden beim Scrollen
-const zeigen = $$('.kopfzeile, .flaeche, .rad, .wahl, .ablauf h2, .ablauf li, .index h2, .fragen h2, .fragen details, .fahrzeug-text, .betrieb .rand > *, .spalten, .wege, form');
+const zeigen = $$('.kopfzeile, .flaeche, .rad, .wahl, .index h2, .fragen h2, .fragen details, .fahrzeug-text, .betrieb .rand > *, .spalten, .wege, form');
 const io = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .05 });
 zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 
