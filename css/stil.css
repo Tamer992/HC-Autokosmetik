@@ -248,7 +248,7 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .start { min-height: min(calc(100svh - var(--kopf) - 64px), 760px); }
   .film { height: 53%; } .film video { object-position: 53% 50%; }
   .film::after { background: linear-gradient(0deg, var(--tief) 2%, rgb(8 9 10 / .5) 45%, transparent 75%); }
-  .start-in { padding-block: clamp(3rem, 14svh, 8rem) 3.4rem; } h1 span { font-size: 1.1rem; margin-top: .7rem; } .start p { font-size: 1.04rem; margin: 1rem 0 1.3rem; }
+  .start-in { padding-block: clamp(3rem, 9svh, 8rem) 4.7rem; } h1 span { font-size: 1.1rem; margin-top: .7rem; } .start p { font-size: 1.04rem; margin: 1rem 0 1.3rem; }
   h1 strong { font-size: clamp(2.4rem, 12.6vw, 5rem); } .knoepfe { gap: .6rem; } .knoepfe .knopf { flex: 1 1 auto; padding-inline: .8rem; font-size: 1rem; } .pause { right: auto; left: 0; bottom: .2rem; text-decoration: underline; text-underline-offset: 5px; font-size: .88rem; padding-inline: var(--seite); background: none; }
   .kopfzeile, .waehler .rand, .ablauf .rand, .betrieb .rand, .fragen .rand, .kontakt .rand, .spalten, .fahrzeug { grid-template-columns: 1fr; }
   .flaechen { grid-template-columns: 1fr; grid-template-rows: 420px 280px 280px; margin-inline: calc(var(--seite) * -1); gap: 8px; } .flaeche.a { grid-row: auto; }
