@@ -90,15 +90,12 @@ const zeigen = $$('.kopfzeile, .flaeche, .rad, .wahl, .ablauf h2, .ablauf li, .i
 const io = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .05 });
 zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 
-// Effekte mit der Maus: Zeiger, Licht, Neigung, magnetische Knöpfe, sanftes Scrollen
+// Effekte mit der Maus: Licht, Neigung, sanftes Scrollen
 if (!ruhig && matchMedia('(hover: hover) and (pointer: fine)').matches) {
-  const wurzel = document.documentElement, zeiger = document.createElement('div'), punkt = document.createElement('div');
-  zeiger.className = 'zeiger'; punkt.className = 'punkt'; document.body.append(zeiger, punkt);
+  const wurzel = document.documentElement;
   const kanten = $$('.flaeche, .spalten details, .datei'), strahlen = $$('.index, .kontakt'), karten = $$('.flaeche');
   kanten.forEach(k => k.classList.add('licht')); strahlen.forEach(s => s.classList.add('strahl'));
   const lichter = [...kanten, ...strahlen];
-  const magnete = $$('.knopf:not(.linie)').map(el => ({ el, x: 0, y: 0 }));
-  const grenze = (w, max) => Math.max(-max, Math.min(max, w));
   let maus = null, geplant = false;
 
   const zeichnen = () => {
@@ -108,23 +105,12 @@ if (!ruhig && matchMedia('(hover: hover) and (pointer: fine)').matches) {
       if (r.bottom < -300 || r.top > innerHeight + 300) return;
       el.style.setProperty('--lx', x - r.left + 'px'); el.style.setProperty('--ly', y - r.top + 'px');
     });
-    magnete.forEach(m => {
-      const r = m.el.getBoundingClientRect(), dx = x - (r.left + r.width / 2 - m.x), dy = y - (r.top + r.height / 2 - m.y);
-      const nah = Math.abs(dx) < r.width / 2 + 60 && Math.abs(dy) < r.height / 2 + 60;
-      m.x = nah ? grenze(dx * .16, 12) : 0; m.y = nah ? grenze(dy * .22, 9) : 0;
-      m.el.style.translate = `${m.x}px ${m.y}px`;
-    });
   };
   addEventListener('pointermove', e => {
     if (e.pointerType === 'touch') return;
     maus = { x: e.clientX, y: e.clientY };
-    zeiger.style.translate = punkt.style.translate = `${maus.x}px ${maus.y}px`;
-    wurzel.classList.add('maus');
-    wurzel.classList.toggle('schreibt', !!e.target.closest('textarea, .zwei input'));
-    zeiger.classList.toggle('gross', !!e.target.closest('a, button, label, summary'));
     if (!geplant) { geplant = true; requestAnimationFrame(zeichnen); }
   }, { passive: true });
-  wurzel.addEventListener('pointerleave', () => wurzel.classList.remove('maus'));
 
   karten.forEach(k => {
     k.addEventListener('pointermove', e => {
