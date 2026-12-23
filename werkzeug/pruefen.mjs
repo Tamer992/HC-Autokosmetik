@@ -12,7 +12,7 @@ const breite = async ([w, h]) => {
   const fehler = [];
   p.on('console', m => m.type() === 'error' && fehler.push(m.text())); p.on('pageerror', e => fehler.push(e.message));
   p.on('response', r => r.status() >= 400 && fehler.push(r.status() + ' ' + r.url()));
-  await p.goto('http://localhost:8880/', { waitUntil: 'load' });
+  await p.goto('http://127.0.0.1:8880/', { waitUntil: 'load' });
   await p.waitForTimeout(3500);
   await p.screenshot({ path: `${ziel}/${w}-start.png` });
   const m = await p.evaluate(() => {
@@ -30,10 +30,10 @@ const breite = async ([w, h]) => {
   await p.close();
 };
 const offen = [[360, 640], [375, 667], [390, 724], [768, 1024], [980, 1900], [1280, 720], [1440, 900], [1920, 1080], [2560, 1440]];
-await Promise.all([0, 1, 2].map(async () => { while (offen.length) await breite(offen.shift()); }));
+await Promise.all([0, 1, 2].map(async i => { await new Promise(r => setTimeout(r, i * 1200)); while (offen.length) await breite(offen.shift()); }));
 // Bedienung: Menü per Tastatur, Wähler, Formular
 const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
-await p.goto('http://localhost:8880/'); await p.waitForTimeout(1500);
+await p.goto('http://127.0.0.1:8880/'); await p.waitForTimeout(1500);
 await p.hover('.menue .hat:nth-child(3)'); await p.waitForTimeout(400); await p.screenshot({ path: `${ziel}/menue.png` });
 await p.mouse.move(5, 600);
 await p.click('.wahl label:has([value=candy-blau])'); await p.waitForTimeout(1100);
@@ -46,6 +46,6 @@ await p.click('form button'); if (!(await p.textContent('.meldung')).includes('B
 await p.fill('[name=name]', 'Test'); await p.fill('[name=tel]', '0621'); await p.click('form button');
 if (!(await p.textContent('.meldung')).startsWith('Demo')) throw Error('Absenden');
 const r = await b.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
-await r.goto('http://localhost:8880/'); await r.waitForTimeout(1500);
+await r.goto('http://127.0.0.1:8880/'); await r.waitForTimeout(1500);
 if (!await r.evaluate(() => [...document.querySelectorAll('video')].every(v => v.paused))) throw Error('Film läuft trotz reduzierter Bewegung');
 console.log('Bedienung ok'); await b.close();

@@ -1,0 +1,54 @@
+// Prüft die Mauseffekte. Allein laufen lassen, die Zeitmessung stimmt unter Last nicht. Aufruf: node werkzeug/effekte.mjs <Zielordner>, Vorschau muss auf Port 8880 laufen
+import { createRequire } from 'node:module';
+import assert from 'node:assert';
+const { chromium } = createRequire('C:/Users/TK/Desktop/Kunden/MM-Cleaner/node_modules/')('playwright-core');
+const ziel = process.argv[2], url = 'http://127.0.0.1:8880/';
+const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+const fehler = []; p.on('pageerror', e => fehler.push(e.message));
+await p.goto(url); await p.waitForTimeout(1500);
+const stil = (s, k) => p.locator(s).first().evaluate((e, k) => getComputedStyle(e)[k], k);
+const mitte = async s => { const r = await p.locator(s).first().boundingBox(); return [r.x + r.width / 2, r.y + r.height / 2, r]; };
+const y = () => p.evaluate(() => scrollY);
+// Magnetischer Knopf
+let [mx, my, r] = await mitte('.start .knopf');
+await p.mouse.move(mx + r.width / 2 + 30, my, { steps: 5 }); await p.waitForTimeout(450);
+assert(parseFloat(await stil('.start .knopf', 'translate')) > 5, 'Magnet zieht nicht');
+await p.mouse.move(mx + 500, my - 300); await p.waitForTimeout(450);
+assert.equal(parseFloat(await stil('.start .knopf', 'translate')) || 0, 0, 'Magnet löst nicht');
+assert.equal(await stil('.start .knopf', 'cursor'), 'none');
+// Sanftes Scrollen: unterwegs, dann genau am Ziel
+await p.mouse.wheel(0, 600); await p.waitForTimeout(90); const unterwegs = await y(); await p.waitForTimeout(1200);
+assert(unterwegs > 0 && unterwegs < 590, 'kein sanfter Lauf: ' + unterwegs); assert.equal(Math.round(await y()), 600);
+// Tastatur unterbricht das Mausrad
+await p.mouse.wheel(0, 3000); await p.waitForTimeout(80); await p.keyboard.press('Home'); await p.waitForTimeout(1800); assert(await y() < 5, 'Home wird überstimmt');
+// Kopfzeile: Milchglas, gleiche Höhe im Seitenfluss
+const h0 = (await p.locator('.kopf').boundingBox()).height;
+await p.mouse.wheel(0, 950); await p.waitForTimeout(1500);
+const k = await p.evaluate(() => { const s = getComputedStyle(document.querySelector('.kopf'), '::before'); return [s.transform, s.backdropFilter]; });
+assert(k[0].includes('0.79') && k[1].includes('blur'), k.join()); assert.equal((await p.locator('.kopf').boundingBox()).height, h0);
+// Karte neigt sich unter 10 Grad, Kante leuchtet
+let kr = await p.locator('.flaeche.b').boundingBox();
+await p.mouse.move(kr.x + kr.width - 8, kr.y + 12, { steps: 6 }); await p.waitForTimeout(900);
+const grad = parseFloat((await stil('.flaeche.b', 'rotate')).match(/([\d.]+)deg/)[1]); assert(grad > 3 && grad < 10, 'Neigung ' + grad);
+await p.screenshot({ path: `${ziel}/e-karte.png` });
+await p.locator('.waehler').evaluate(e => scrollTo({ top: e.offsetTop - 60, behavior: 'instant' })); await p.waitForTimeout(1300);
+await p.mouse.move(700, 250, { steps: 4 }); await p.waitForTimeout(500); await p.screenshot({ path: `${ziel}/e-rillen.png` });
+await p.locator('.index').evaluate(e => scrollTo({ top: e.offsetTop - 60, behavior: 'instant' })); await p.waitForTimeout(1300);
+await p.mouse.move(690, 420, { steps: 4 }); await p.waitForTimeout(500); await p.screenshot({ path: `${ziel}/e-index.png` });
+await p.hover('.menue .hat:nth-child(1)'); await p.waitForTimeout(400);
+assert.equal(await stil('.klapp', 'visibility'), 'visible'); await p.hover('.klapp li:nth-child(5) a'); assert.equal(await stil('.klapp', 'visibility'), 'visible');
+await p.screenshot({ path: `${ziel}/e-menue.png` });
+// Schreibzeiger in Feldern, Nach-oben-Knopf
+await p.hover('textarea'); assert.equal(await stil('textarea', 'cursor'), 'text');
+await p.click('.hoch'); await p.waitForTimeout(2500); assert(await y() < 5, 'Nach oben'); assert.equal(await stil('.hoch', 'visibility'), 'hidden');
+// Handy und reduzierte Bewegung: keine Mauseffekte
+for (const o of [{ viewport: { width: 390, height: 724 }, isMobile: true, hasTouch: true }, { viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' }]) {
+  const q = await b.newPage(o); await q.goto(url); assert.equal(await q.locator('.zeiger').count(), 0);
+  if (o.isMobile) {
+    await q.evaluate(() => scrollTo({ top: 1500, behavior: 'instant' })); await q.waitForTimeout(1500); await q.screenshot({ path: `${ziel}/e-handy.png` });
+    await q.click('.burger'); await q.waitForTimeout(500); await q.screenshot({ path: `${ziel}/e-handymenue.png` });
+  }
+  await q.close();
+}
+assert.deepEqual(fehler, []); console.log('Effekte ok, Neigung', grad); await b.close();
