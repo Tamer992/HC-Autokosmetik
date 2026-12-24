@@ -13,14 +13,14 @@
 <!-- shortcut: Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preload" href="schrift/lato-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="schrift/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/stil.css?v=38">
+<link rel="stylesheet" href="css/stil.css?v=39">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 4000); }</script>
 </head>
 <body>
 <div class="lader" aria-hidden="true"><div class="lader-rad">
   <div class="bahn"><i></i><i></i><b></b></div>
-  <div class="glanz"><div class="schwung"><img class="lauf" src="bilder/lader-felge.webp" width="640" height="640" alt="" fetchpriority="high"></div></div>
+  <div class="glanz"><div class="schwung"><img class="lauf" src="bilder/lader-rad.webp" width="640" height="640" alt="" fetchpriority="high"></div></div>
   <div class="nabe"><img src="bilder/lader-hc.webp" width="192" height="100" alt="" fetchpriority="high"></div>
 </div></div>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
@@ -59,8 +59,8 @@
   <div class="kopfzeile"><div><p class="dach">Leistungen</p><h2>Zwei Handwerke unter <em>einem Dach</em></h2></div><p>Räder und Karosserie in einer Werkstatt. Sie fahren eine Adresse an und haben für alles einen Ansprechpartner.</p></div>
   <div class="flaechen">
     <a class="flaeche a" data-l="Übersicht Fahrzeugaufbereitung"><img loading="lazy" src="https://images.pexels.com/photos/3894048/pexels-photo-3894048.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Fahrzeugaufbereitung innen und außen: dunkles Auto mit geöffneter Tür und braunen Ledersitzen"><span><b>Fahrzeugaufbereitung</b><em>Lack, Versiegelung, Innenraum, Leder, Dellen, Scheiben</em></span></a>
-    <a class="flaeche b" data-l="Übersicht Felgenaufbereitung"><img loading="lazy" src="https://images.pexels.com/photos/20408753/pexels-photo-20408753.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Glanzgedrehte Speichen einer Leichtmetallfelge im Streiflicht"><span><b>Felgenaufbereitung</b><em>Glanzdrehen, Bordsteinschäden, Abholung</em></span></a>
-    <a class="flaeche c" data-l="Übersicht Felgenveredelung"><img loading="lazy" src="https://images.pexels.com/photos/38195055/pexels-photo-38195055.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Silberne Kreuzspeichenfelge im Streiflicht"><span><b>Felgenveredelung</b><em>Pulver, Chromoptik, Candy, auch für Motorrad- und Kleinteile</em></span></a>
+    <a class="flaeche b" data-l="Übersicht Felgenaufbereitung"><img loading="lazy" src="bilder/rad-start-instand.webp" width="1300" height="1300" alt="Glanzgedrehte Felge mit schwarzen Taschen an einem schwarzen Auto"><span><b>Felgenaufbereitung</b><em>Glanzdrehen, Bordsteinschäden, Abholung</em></span></a>
+    <a class="flaeche c" data-l="Übersicht Felgenveredelung"><img loading="lazy" src="bilder/rad-schwarz.webp" width="1700" height="952" alt="Felge in glänzendem Schwarz an einem weißen Auto"><span><b>Felgenveredelung</b><em>Pulver, Chromoptik, Candy, auch für Motorrad- und Kleinteile</em></span></a>
   </div>
 </div></section>
 
@@ -80,7 +80,7 @@
 <div class="trenner"><p class="rand">Vom Auto zur Felge</p></div>
 
 <section class="waehler" id="oberflaeche"><div class="rand">
-  <div class="rad"><div class="rillen" aria-hidden="true"></div><img class="unten" src="bilder/felge-glanzgedreht.webp" width="955" height="955" alt=""><img class="oben" src="bilder/felge-glanzgedreht.webp" width="955" height="955" alt="Felge in der Oberfläche Glanzgedreht"></div>
+  <div class="rad"><div class="rillen" aria-hidden="true"></div><img class="unten" src="bilder/wahl-glanzgedreht.webp" width="1200" height="1200" alt=""><img class="oben" src="bilder/wahl-glanzgedreht.webp" width="1200" height="1200" alt="Felge in der Oberfläche Glanzgedreht"></div>
   <div class="wahl">
     <p class="dach">Felgenveredelung</p><h2>Dieselbe Felge, vier <em>Oberflächen</em></h2>
     <p class="satz">Tippen Sie auf eine Oberfläche und sehen Sie, wie sich das Rad verändert.</p>
@@ -90,7 +90,7 @@
       <label><input type="radio" name="o" value="bronze"><i style="--f:linear-gradient(135deg,#e3bd8b,#6a4320)"></i>Pulver Bronze</label>
       <label><input type="radio" name="o" value="chrom"><i style="--f:linear-gradient(135deg,#fff 20%,#8f99a3 50%,#fff 75%)"></i>Chromoptik</label>
     </fieldset>
-    <div class="vorrat"><div><img loading="lazy" src="bilder/felge-glanzgedreht.webp" width="955" height="955" alt="Felge in der Oberfläche Glanzgedreht"><p>Eine feine Schicht Aluminium wird auf der CNC-Drehmaschine abgenommen. Zurück bleiben die typischen Rillen, die das Licht im Kreis tragen.</p></div><div><img loading="lazy" src="bilder/felge-schwarz.webp" width="955" height="955" alt="Felge in der Oberfläche Pulver Schwarz"><p>Pulver wird elektrostatisch aufgetragen und im Ofen eingebrannt. Schwarz glänzend passt zu fast jedem Lack.</p></div><div><img loading="lazy" src="bilder/felge-bronze.webp" width="955" height="955" alt="Felge in der Oberfläche Pulver Bronze"><p>Ein warmer Metallton als Pulverbeschichtung, besonders stark an dunklen Fahrzeugen.</p></div><div><img loading="lazy" src="bilder/felge-chrom.webp" width="955" height="955" alt="Felge in der Oberfläche Chromoptik"><p>Mehrschichtige Pulverbeschichtung mit spiegelnder Wirkung in Chromoptik.</p></div></div>
+    <div class="vorrat"><div><img loading="lazy" src="bilder/wahl-glanzgedreht.webp" width="1200" height="1200" alt="Felge in der Oberfläche Glanzgedreht"><p>Eine feine Schicht Aluminium wird auf der CNC-Drehmaschine abgenommen. Zurück bleiben die typischen Rillen, die das Licht im Kreis tragen.</p></div><div><img loading="lazy" src="bilder/wahl-schwarz.webp" width="1200" height="1200" alt="Felge in der Oberfläche Pulver Schwarz"><p>Pulver wird elektrostatisch aufgetragen und im Ofen eingebrannt. Schwarz glänzend passt zu fast jedem Lack.</p></div><div><img loading="lazy" src="bilder/wahl-bronze.webp" width="1200" height="1200" alt="Felge in der Oberfläche Pulver Bronze"><p>Ein warmer Metallton als Pulverbeschichtung, besonders stark an dunklen Fahrzeugen.</p></div><div><img loading="lazy" src="bilder/wahl-chrom.webp" width="1200" height="1200" alt="Felge in der Oberfläche Chromoptik"><p>Mehrschichtige Pulverbeschichtung mit spiegelnder Wirkung in Chromoptik.</p></div></div>
     <p class="text" aria-live="polite"></p>
     <a class="knopf gross" href="#kontakt" data-anfrage>Glanzgedreht anfragen</a>
     <small>Beispieldarstellung. Die Wirkung hängt von Form und Zustand Ihrer Felge ab.</small>

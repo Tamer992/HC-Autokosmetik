@@ -17,7 +17,7 @@ LANG = {"Bordsteinschäden": "Felgenaufbereitung bei Bordsteinschäden", "Pulver
 assert LANG.keys() <= set(sum(L.values(), []))
 ORTE = "Ludwigshafen, Mannheim, Frankenthal, Mutterstadt, Speyer, Worms, Viernheim, Bad Dürkheim, Heidelberg, Grünstadt, Maxdorf".split(", ")
 # Bilderwand: Platzhalter von Pexels, gegen eigene Fotos des Kunden tauschen
-WAND = [("fahrzeug", 17216297, "Wassertropfen perlen auf schwarzem Lack"), ("felge", 5661690, "Dunkle Felgen im Regal"), ("veredelung", 26873593, "Goldfarbene Felge mit poliertem Rand"), ("fahrzeug", 35449175, "Dunkle Türverkleidung mit roter Ziernaht"), ("veredelung", 36202185, "Felgen in verschiedenen Farben an einer Wand"), ("fahrzeug", 32692329, "Grüner Metalliclack im Streiflicht"), ("felge", 8712281, "Silberne Felge mit breiten Speichen"), ("fahrzeug", 17632031, "Schwarzer Sportsitz mit orangen Streifen")]
+WAND = [("fahrzeug", "lack", "Wassertropfen perlen auf rotem Lack"), ("felge", "drehbank", "Felge auf der CNC-Drehmaschine"), ("veredelung", "candy", "Felge in Candy Rot an einem grauen Auto"), ("fahrzeug", "konsole", "Gereinigte Mittelkonsole mit schwarzem Leder"), ("felge", "regal", "Felgen in einem Werkstattregal"), ("fahrzeug", "sportwagen", "Dunkelblauer Sportwagen mit silberner Felge"), ("veredelung", "chrom", "Felge mit silbern glänzenden Speichen"), ("fahrzeug", "sitz", "Schwarzer Ledersitz mit roter Ziernaht")]
 assert {a for a, *_ in WAND} == {"fahrzeug", "felge", "veredelung"}
 # Bereich: Foto, Bildmitte, Zielpunkt der Kamera am ganzen Auto, Satz, Leistungen
 AUTO = {
@@ -55,7 +55,7 @@ wahl = "".join(f'<label><input type="radio" name="b" id="b{i}" value="{k}" data-
 tafeln = "".join(f'<div class="tafel{" an" if not i else ""}" data-b="{k}"><p class="rund-satz">{a[3]}</p><ul class="rund-liste{" lang" if len(a[4]) > 3 else ""}">{li(a[4])}</ul></div>' for i, (k, a) in enumerate(AUTO.items()))
 mobil = "".join(f'<details name="m"><summary>{k}</summary><ul><li><a {ziel("Übersicht " + k)}>Alle Leistungen im Überblick</a></li>{li(v)}</ul></details>' for k, v in L.items())
 index = "".join(f'<details open><summary><h3>{k}</h3></summary><ul>{li([LANG.get(x, x) for x in v])}</ul></details>' for k, v in L.items())
-wand = "".join(f'<li class="{a}"><img loading="lazy" src="{foto(n, 640)}&h=427&fit=crop" width="640" height="427" alt="{t}"></li>' for a, n, t in WAND)
+wand = "".join(f'<li class="{a}"><img loading="lazy" src="bilder/wand-{n}.webp" width="900" height="600" alt="{t}"></li>' for a, n, t in WAND)
 orte = "".join(f'<li><b>{o}</b><a {ziel("Felgenaufbereitung " + o)} aria-label="Felgenaufbereitung {o}">Felgen</a><a {ziel("Professionelle Fahrzeugaufbereitung " + o)} aria-label="Fahrzeugaufbereitung {o}">Fahrzeug</a></li>' for o in ORTE)
 # Stand des Google-Profils, vor dem Live-Gang prüfen. Note, „alle mit fünf Sternen“ und Themen stehen in vorlage.html
 BEWERTUNGEN, STAND = 20, "24. Dezember 2026"

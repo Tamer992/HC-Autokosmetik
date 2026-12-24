@@ -154,7 +154,7 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .flaeche { position: relative; overflow: hidden; background: var(--schwarz); color: #fff; }
 .flaeche.a { grid-row: span 2; }
 .flaeche img { width: 100%; height: 100%; object-fit: cover; transition: transform 900ms var(--aus); }
-.flaeche.a img { object-position: 62% 50%; } .flaeche.b img { object-position: 60% 50%; } .flaeche.c img { object-position: 50% 30%; filter: saturate(.35); }
+.flaeche.a img { object-position: 62% 50%; } .flaeche.b img { object-position: 50% 42%; } .flaeche.c img { object-position: 50% 45%; }
 .flaeche span { position: absolute; left: 0; bottom: 0; background: var(--schwarz); padding: 1.15rem 2.6rem 1.2rem 1.5rem; max-width: 92%; clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 100%, 0 100%); transition: background-color 250ms ease; }
 .flaeche b { display: block; font-size: clamp(20px, 1.6vw, 28px); line-height: 1.2; }
 .flaeche em { font-style: normal; color: var(--auf-dunkel); line-height: 1.4; display: block; margin-top: .3rem; transition: color 250ms ease; }
