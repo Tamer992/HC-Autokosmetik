@@ -11,7 +11,7 @@
 <!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=24">
+<link rel="stylesheet" href="css/stil.css?v=25">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 6000); }</script>
 </head>
@@ -64,7 +64,7 @@
 
 <section class="rundgang" id="auto"><div class="buehne" data-bereich="Ganzes Auto">
   <div class="bilder" aria-hidden="true">
-    <div class="rahmen"><img src="https://images.pexels.com/photos/11822720/pexels-photo-11822720.jpeg?auto=compress&cs=tinysrgb&w=2400" alt="" loading="lazy"><div class="punkte">{{PUNKTE}}</div></div>
+    <div class="rahmen"><img src="bilder/auto-rot-2400.webp" srcset="bilder/auto-rot-1600.webp 1600w, bilder/auto-rot-2400.webp 2400w" sizes="(max-width: 860px) 127vw, 100vw" width="2400" height="1350" alt="" loading="lazy"><div class="punkte">{{PUNKTE}}</div></div>
     {{SZENEN}}
   </div>
   <div class="rand">

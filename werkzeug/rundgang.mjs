@@ -22,8 +22,9 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
   }
   await p.locator('.buehne').evaluate(e => scrollTo({ top: e.getBoundingClientRect().top + scrollY - (innerWidth > 500 ? 60 : 50), behavior: 'instant' })); await p.waitForTimeout(1500);
   await p.screenshot({ path: `${ziel}/r-${w}-0.png` });
-  if (w < 861) { // Auto (13,7 % bis 95 % des Rahmens) ganz im Bild und mittig
-    const r = await p.locator('.rahmen').boundingBox(), l = r.x + r.width * .137, re = w - r.x - r.width * .95;
+  assert.deepEqual(await p.$$eval('.punkte label, .reiter label, .wahl label, .burger, summary, a', l => [...new Set(l.map(e => getComputedStyle(e).webkitTapHighlightColor))]), ['rgba(0, 0, 0, 0)'], 'Beim Tippen erscheint ein farbiges Viereck');
+  if (w < 861) { // Auto (14 % bis 84,4 % des Rahmens) ganz im Bild und mittig
+    const r = await p.locator('.rahmen').boundingBox(), l = r.x + r.width * .14, re = w - r.x - r.width * .844;
     assert(l > 10 && Math.abs(l - re) < 4, `Auto nicht mittig: ${l} / ${re}`); assert(r.x <= 0 && r.x + r.width >= w, 'Rand neben dem Autofoto');
   }
   for (const [i, n] of namen.entries()) {
@@ -40,6 +41,11 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
     assert(ueber < 0, 'Text läuft in den Knopf: ' + n); await p.screenshot({ path: `${ziel}/r-${w}-${i + 1}.png` });
   }
   await p.locator('.reiter label').first().click(); await p.waitForTimeout(1200);
+  if (w > 500) { // breites, flaches Fenster: der Text endet vor dem Heck
+    await p.setViewportSize({ width: 1813, height: 769 }); await p.waitForTimeout(1200);
+    const [text, heck] = await p.evaluate(() => { const r = document.querySelector('.rahmen').getBoundingClientRect(), g = document.createRange(); g.selectNodeContents(document.querySelector('.rund-satz')); return [g.getBoundingClientRect().right, r.x + r.width * .14]; });
+    assert(text > 0 && text < heck, `Text liegt auf dem Auto: ${text} / ${heck}`); await p.setViewportSize({ width: w, height: h }); await p.waitForTimeout(600);
+  }
   await p.locator('.punkte label[for=b6]').click(); assert.equal(await p.inputValue('.reiter :checked'), 'Innenraum');
   await p.click('.buehne .knopf'); await p.waitForTimeout(900);
   assert(await p.isChecked('form [value=Innenraum]'));
