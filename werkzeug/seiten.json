@@ -238,5 +238,221 @@
   "leistung": "Ganzes Auto",
   "weg": 3,
   "raster": true
+ },
+ "felgenaufbereitung/ludwigshafen/": {
+  "anliegen": "Felgenaufbereitung für Ludwigshafen",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/frankenthal/": {
+  "anliegen": "Felgenaufbereitung für Frankenthal",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/mutterstadt/": {
+  "anliegen": "Felgenaufbereitung für Mutterstadt",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/speyer/": {
+  "anliegen": "Felgenaufbereitung für Speyer",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/worms/": {
+  "anliegen": "Felgenaufbereitung für Worms",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/viernheim/": {
+  "anliegen": "Felgenaufbereitung für Viernheim",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/bad-duerkheim/": {
+  "anliegen": "Felgenaufbereitung für Bad Dürkheim",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/heidelberg/": {
+  "anliegen": "Felgenaufbereitung für Heidelberg",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/gruenstadt/": {
+  "anliegen": "Felgenaufbereitung für Grünstadt",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/maxdorf/": {
+  "anliegen": "Felgenaufbereitung für Maxdorf",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/cnc-glanzdrehen/ludwigshafen/": {
+  "anliegen": "CNC-Glanzdrehen für Ludwigshafen",
+  "leistung": "Felgen",
+  "weg": 4,
+  "raster": true
+ },
+ "felgenaufbereitung/cnc-glanzdrehen/mannheim/": {
+  "anliegen": "CNC-Glanzdrehen für Mannheim",
+  "leistung": "Felgen",
+  "weg": 4,
+  "raster": true
+ },
+ "felgenaufbereitung/cnc-glanzdrehen/frankenthal/": {
+  "anliegen": "CNC-Glanzdrehen für Frankenthal",
+  "leistung": "Felgen",
+  "weg": 4,
+  "raster": true
+ },
+ "felgenveredelung/pulverbeschichtung/ludwigshafen/": {
+  "anliegen": "Felgen-Pulverbeschichtung für Ludwigshafen",
+  "leistung": "Veredelung",
+  "weg": 4,
+  "raster": true
+ },
+ "felgenveredelung/pulverbeschichtung/mannheim/": {
+  "anliegen": "Felgen-Pulverbeschichtung für Mannheim",
+  "leistung": "Veredelung",
+  "weg": 4,
+  "raster": true
+ },
+ "felgenveredelung/pulverbeschichtung/frankenthal/": {
+  "anliegen": "Felgen-Pulverbeschichtung für Frankenthal",
+  "leistung": "Veredelung",
+  "weg": 4,
+  "raster": true
+ },
+ "felgenveredelung/pulverbeschichtung/speyer/": {
+  "anliegen": "Felgen-Pulverbeschichtung für Speyer",
+  "leistung": "Veredelung",
+  "weg": 4,
+  "raster": true
+ },
+ "felgenveredelung/pulverbeschichtung/worms/": {
+  "anliegen": "Felgen-Pulverbeschichtung für Worms",
+  "leistung": "Veredelung",
+  "weg": 4,
+  "raster": true
+ },
+ "felgenveredelung/pulverbeschichtung/heidelberg/": {
+  "anliegen": "Felgen-Pulverbeschichtung für Heidelberg",
+  "leistung": "Veredelung",
+  "weg": 4,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/keramikversiegelung/ludwigshafen/": {
+  "anliegen": "Keramikversiegelung für Ludwigshafen",
+  "leistung": "Versiegelung",
+  "weg": 4,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/keramikversiegelung/mannheim/": {
+  "anliegen": "Keramikversiegelung für Mannheim",
+  "leistung": "Versiegelung",
+  "weg": 4,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/keramikversiegelung/frankenthal/": {
+  "anliegen": "Keramikversiegelung für Frankenthal",
+  "leistung": "Versiegelung",
+  "weg": 4,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/keramikversiegelung/speyer/": {
+  "anliegen": "Keramikversiegelung für Speyer",
+  "leistung": "Versiegelung",
+  "weg": 4,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/keramikversiegelung/worms/": {
+  "anliegen": "Keramikversiegelung für Worms",
+  "leistung": "Versiegelung",
+  "weg": 4,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/keramikversiegelung/heidelberg/": {
+  "anliegen": "Keramikversiegelung für Heidelberg",
+  "leistung": "Versiegelung",
+  "weg": 4,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/ludwigshafen/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Ludwigshafen",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/mannheim/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Mannheim",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/frankenthal/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Frankenthal",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/mutterstadt/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Mutterstadt",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/speyer/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Speyer",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/worms/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Worms",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/viernheim/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Viernheim",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/bad-duerkheim/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Bad Dürkheim",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/heidelberg/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Heidelberg",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/gruenstadt/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Grünstadt",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/maxdorf/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung für Maxdorf",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
  }
 }
