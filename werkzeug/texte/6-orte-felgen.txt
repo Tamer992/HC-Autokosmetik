@@ -152,6 +152,9 @@ titel Felgenaufbereitung Speyer: Alte Räder, 5 klare Schritte | HC
 text Kopfsteinpflaster und enge Gassen: Felgenaufbereitung für Speyer, auch für ältere Räder und Klassiker. Werkstatt in Ludwigshafen-Oppau.
 worte Felgenaufbereitung, Speyer, Oldtimerfelgen, Youngtimer, Alufelgen
 h1 Felgenaufbereitung für *Speyer*: Neuer Glanz für ältere Räder
+aufbau start_spalte ortsliste gebiet_karte lesetext pendel nutzen_kosten warum fragen_linien
+start 38696264 | Dom zu Speyer von der Chorseite | 50% 40%
+bild 37826614 | Heck eines schwarzen Oldtimers im Regen | 40% 60%
 ## Einleitung
 In Speyers Altstadt stehen Autos dicht zwischen Pflaster, Pollern und Mauern. Wer hier einen Youngtimer oder Klassiker fährt, hat oft Räder, die es neu nicht mehr gibt. Wir bereiten sie mit Bedacht auf und erhalten, was erhaltenswert ist.
 ## Beschreibung | Alte Räder erzählen *mehr als neue*

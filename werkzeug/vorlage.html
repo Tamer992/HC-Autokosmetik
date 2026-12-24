@@ -12,7 +12,7 @@
 <!-- shortcut: Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preload" href="schrift/lato-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="schrift/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/stil.css?v=32">
+<link rel="stylesheet" href="css/stil.css?v=33">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 4000); }</script>
 </head>
@@ -32,7 +32,7 @@
 </div></aside>
 
 <header class="kopf"><div class="rand">
-  <a class="logo" href="#start" aria-label="HC Autokosmetik, Startseite"><img src="https://www.hc-autokosmetik.de/wp-content/uploads/2026/12/weiss-rot-scaled.png" width="2560" height="333" alt="HC Autokosmetik"></a>
+  <a class="logo" href="./" aria-label="HC Autokosmetik, Startseite"><img src="https://www.hc-autokosmetik.de/wp-content/uploads/2026/12/weiss-rot-scaled.png" width="2560" height="333" alt="HC Autokosmetik"></a>
   <nav aria-label="Hauptmenü"><ul class="menue">{{NAV}}<li><a data-l="Über uns">Über uns</a></li><li><a data-l="Kontakt">Kontakt</a></li></ul></nav>
   <a class="knopf" href="#kontakt">Termin anfragen</a>
   <button class="burger" aria-expanded="false" aria-controls="mobil" aria-label="Menü"><i></i><i></i><i></i></button>
@@ -179,6 +179,6 @@
 </footer>
 
 <button class="hoch" aria-label="Nach oben"></button>
-<script src="js/seite.js?v=24" defer></script>
+<script src="js/seite.js?v=25" defer></script>
 </body>
 </html>

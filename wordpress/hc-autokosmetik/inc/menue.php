@@ -71,7 +71,7 @@ function hc_kopf(): string {
   ' . hc_netz() . '
 </div></aside>
 <header class="kopf"><div class="rand">
-  <a class="logo" href="' . (is_front_page() ? '#start' : esc_url(home_url('/'))) . '" aria-label="' . esc_attr(hc('firma')) . ', Startseite">' . hc_logo(hc('firma')) . '</a>
+  <a class="logo" href="' . esc_url(home_url('/')) . '" aria-label="' . esc_attr(hc('firma')) . ', Startseite">' . hc_logo(hc('firma')) . '</a>
   <nav aria-label="Hauptmenü"><ul class="menue">' . $pc . '</ul></nav>
   <a class="knopf" href="' . esc_url(hc_anfrageziel()) . '">' . esc_html(hc('knopf')) . '</a>
   <button class="burger" aria-expanded="false" aria-controls="mobil" aria-label="Menü"><i></i><i></i><i></i></button>

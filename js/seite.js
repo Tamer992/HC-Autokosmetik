@@ -233,13 +233,13 @@ if (form) {
 $$('.schieber input').forEach(r => r.addEventListener('input', () => { r.parentNode.style.animation = 'none'; r.parentNode.style.setProperty('--teil', r.value + '%'); }));
 
 // Leistungsliste: am Computer immer offen, am Handy zugeklappt
-const schmal = matchMedia('(max-width: 860px)'), listen = $$('.spalten details');
+const schmal = matchMedia('(max-width: 860px)'), listen = $$('.spalten details, .m-liste details');
 const klappen = () => listen.forEach(d => { d.open = !schmal.matches; $('summary', d).tabIndex = schmal.matches ? 0 : -1; });
 klappen(); schmal.addEventListener('change', klappen);
 listen.forEach(d => $('summary', d).addEventListener('click', e => { if (!schmal.matches) e.preventDefault(); }));
 
 // Einblenden beim Scrollen
-const zeigen = $$('.kopfzeile, .flaeche, .trenner p, .rad, .wahl, .wand, .index h2, .index .dach, .fragen h2, .fragen .dach, .fragen details, .spalten, .wege, form, .objekt figure, .objekt li, .satzspiegel, .vorteile img, .strecke, .preis .rand > *, .gebiet .rand, .anfahrt .rand > *, .lupe li, .schritte li, .verzeichnis li, .grenzen .rand > *');
+const zeigen = $$('.kopfzeile, .flaeche, .trenner p, .rad, .wahl, .wand, .index h2, .index .dach, .fragen h2, .fragen .dach, .fragen details, .spalten, .wege, form, .objekt figure, .objekt li, .satzspiegel, .vorteile img, .strecke, .preis .rand > *, .gebiet .rand, .anfahrt .rand > *, .lupe li, .schritte li, .verzeichnis li, .grenzen .rand > *, .m-szenen li, .m-licht li, .m-rau li, .m-zeilen li, .m-pendel li, .m-doppel .rand > div, .m-stapel [data-teil], .m-schnitt h2, .m-regler [data-teil], .m-versetzt img, .m-liste details');
 const io = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .05 });
 zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 

@@ -175,6 +175,10 @@ motiv 24960483 | Zerkratzter Kotflügel eines dunklen Autos | 60% 40%
 objekt 24960483 | Dunkles Auto mit Schrammen am Kotflügel | 30 20, 18 38, 74 47, 62 26
 nah 10905352 | Dunkler Lack im Gegenlicht | 50% 55%
 bilder 24960483 32692329 10905352 18437082 37826614
+aufbau start_breit schnitt kosten_fotos zeilen versetzt gebiet_karte warum fragen_karten
+start 24960483 | Dunkles Auto mit Schrammen an Kotflügel und Stoßfänger | 50% 42%
+bild 10905352 | Dunkler Lack im Gegenlicht | 50% 45%
+breit 32692329 | Grüner Metalliclack im Streiflicht | 50% 55%
 ## Einleitung
 Ein Schlüssel, ein Einkaufswagen, eine enge Garageneinfahrt: Kratzer sind schnell passiert und ärgern jeden Tag aufs Neue. Viele lassen sich ohne Neulackierung beheben. Entscheidend ist, durch wie viele Schichten die Spur geht. Das sagt Ihnen eine kurze Prüfung in der Werkstatt.
 ## Beschreibung | Vier Schichten bis zum *Blech*

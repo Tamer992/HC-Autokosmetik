@@ -115,6 +115,10 @@ motiv schieber chrom candy-rot
 objekt 6503529 | Rot schimmernde Felge im Dunkeln | 33 50, 68 26, 60 82, 77 54
 nah 35088426 | Goldglänzende Felge mit poliertem Rand | 50% 45%
 bilder 36202185 28293775 35088426 6503529 17192357
+aufbau start_farbe schichtrad lichtspiel geteilt farbkosten zeile fragen_zwei
+start candy-rot | Beispieldarstellung: Felge in Candy-Rot
+lupen 33 68 2.6 | 42 24 2.6 | 78 68 2.6 | 50 51 2.6
+bild 6503529 | Rot schimmernde Felge im Dunkeln | 70% 50%
 ## Einleitung
 Im Schatten dunkel wie Kirschsaft, in der Sonne plötzlich leuchtend: Candy-Farben ändern sich mit dem Licht. Der Trick liegt im Aufbau. Unter der Farbe sitzt ein glänzender Metallton, den die durchscheinende Schicht einfärbt. So entsteht Farbe mit sichtbarer Tiefe.
 ## Beschreibung | Farbe wie *gefärbtes Glas*

@@ -1,5 +1,7 @@
 """Liest texte/*.txt und setzt daraus Leistungs- und Ortsseiten zusammen. Format: siehe texte/FORMAT.md"""
 import html, pathlib, re
+from types import SimpleNamespace
+import aufbauten
 T = pathlib.Path(__file__).parent / "texte"
 WHATSAPP = "https://wa.me/4917664605068"
 foto = lambda n, b: f"https://images.pexels.com/photos/{n}/pexels-photo-{n}.jpeg?auto=compress&cs=tinysrgb&w={b}"
@@ -63,6 +65,13 @@ def baue(s, nr, ziel, bereich, knopf):
   </div>'''
     fragen = "\n    ".join(f"<details><summary>{html.escape(q[2:])}</summary><p>{i(a)}</p></details>" for q, a in zip(t["Fragen"][1][::2], t["Fragen"][1][1::2]))
     assert all(z.startswith("? ") for z in t["Fragen"][1][::2]) and 5 <= len(t["Fragen"][1]) // 2 <= 8, s["name"]
+    if "aufbau" in s:
+        text_p = lambda k: f'<p data-teil="{k}">{i(" ".join(t[k][1]))}</p>'
+        return aufbauten.baue(SimpleNamespace(s=s, i=i, h2=h2, absaetze=absaetze, punkte=punkte, foto=foto, schieber=schieber, fragen=fragen, ort=ort, wort=s["worte"].split(", ")[0],
+            feld=lambda k: [x.strip() for x in s[k].split("|")], karte=lambda o: karte(o) if o else karte([x for x in LAGE if x != "Oppau"], True), zweifotos=zweifotos(bereich, knopf),
+            h1=f'<h1><strong class="auf">{i(s["h1"])}</strong></h1>', einleitung=text_p("Einleitung").replace("<p ", '<p class="auf" ', 1),
+            knoepfe=f'<div class="knoepfe auf"><a class="knopf gross" href="#kontakt">Termin anfragen</a><a class="knopf gross linie" href="{WHATSAPP}" target="_blank" rel="noopener">{knopf}Foto per WhatsApp</a></div>',
+            fotoknopf=f'<a class="knopf gross linie" href="{WHATSAPP}" target="_blank" rel="noopener">{knopf}Fotos per WhatsApp schicken</a>'))
     fragen = f'<section class="fragen hell"><div class="rand">\n  {h2("Fragen", "Fragen")}\n  <div data-teil="Fragen">\n    {fragen}\n  </div>\n</div></section>'
     betrieb = f'''<section class="betrieb"><div class="firma">
   {{{{HALLE}}}}

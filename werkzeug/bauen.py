@@ -38,7 +38,7 @@ NAMEN = {LANG.get(x, x) for v in L.values() for x in v} | {f"{k} {o}" for k, v i
 assert len(NAMEN) == 36 + 37 + 3
 NAMEN |= {"Über uns", "Kontakt", "Impressum", "Datenschutz", "404"}
 ZIEL = {"Übersicht Felgenaufbereitung": "felgenaufbereitung/", "CNC-Glanzdrehen": "felgenaufbereitung/cnc-glanzdrehen/", "Felgenaufbereitung Mannheim": "felgenaufbereitung/mannheim/"}
-TEXTE = SB.lies(); ZIEL |= {s["name"]: p for p, s in TEXTE.items()}
+TEXTE = SB.lies(); SB.aufbauten.pruefe(TEXTE); ZIEL |= {s["name"]: p for p, s in TEXTE.items()}
 FEST = {"Übersicht Felgenveredelung": "felgenveredelung/", "Übersicht Fahrzeugaufbereitung": "fahrzeugaufbereitung/", "Über uns": "ueber-uns-werkstatt/", "Kontakt": "kontakt/", "Impressum": "impressum/", "Datenschutz": "datenschutz/", "404": "404.html"}
 ZIEL |= FEST
 assert ZIEL.keys() == NAMEN, ZIEL.keys() ^ NAMEN
@@ -148,10 +148,10 @@ zweifotos = f"""<div class="zwei"><p><b>Diese zwei Fotos reichen</b></p>
     <figure><i role="img" aria-label="Beispiel: Schaden am Felgenrand aus der Nähe"></i><figcaption>Der Schaden aus der Nähe</figcaption></figure>
     <a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{WA}Fotos per WhatsApp schicken</a></div>"""
 SPALTENBILD = {"Felgenaufbereitung": (5661690, "Dunkle Felgen im Regal"), "Felgenveredelung": (36202185, "Felgen in verschiedenen Farben an einer Wand"), "Fahrzeugaufbereitung": (32692329, "Grüner Metalliclack im Streiflicht")}
-def ortsindex(o, pfad):
+def ortsindex(o, pfad, bilder=True):
     wort = KEYWORDS[pfad][0]; hier = "" if pfad in FEST.values() else bereich(pfad)
     zeile = lambda x: f'<li><a {ziel(x + " " + o)}>{x} {o}</a></li>' if o in ORTSSEITEN.get(x, []) else f"<li><a {ziel(x)}>{html.escape(x)}</a></li>"
-    return "".join(f'<details open><summary><h3>{k}</h3></summary><img loading="lazy" src="{foto(SPALTENBILD[k][0], 900)}" width="900" height="600" alt="{wort if k == hier else k}, Beispielbild: {SPALTENBILD[k][1]}"><ul>{"".join(zeile(LANG.get(x, x)) for x in v)}</ul></details>' for k, v in L.items()) + '<p class="hinweis">Beispielbilder</p>'
+    return "".join(f'<details open><summary><h3>{k}</h3></summary>{f'<img loading="lazy" src="{foto(SPALTENBILD[k][0], 900)}" width="900" height="600" alt="{wort if k == hier else k}, Beispielbild: {SPALTENBILD[k][1]}">' if bilder else ''}<ul>{"".join(zeile(LANG.get(x, x)) for x in v)}</ul></details>' for k, v in L.items()) + '<p class="hinweis">Beispielbilder</p>' * bilder
 rundgang = stueck('<section class="rundgang"', '<div class="trenner">')
 rundgang = einmal(r'<p class="dach">.*?</h2>', '{{WEG}}<h1>Fahrzeugaufbereitung: <em>Was braucht Ihr Auto?</em></h1><p class="ein" data-teil="Einleitung">Tippen Sie auf eine Stelle am Auto oder wählen Sie einen Bereich. Sie sehen, was wir dort machen, und kommen mit einem Klick zur passenden Leistung. Alle 21 Leistungen stehen darunter in einer Liste. Gearbeitet wird in unserer Werkstatt in Oppau.</p>', rundgang)
 fehler = []
@@ -205,6 +205,7 @@ for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     inhalt = INHALT.get(pfad) or (W / "seiten" / f"{datei}.html").read_text(encoding="utf8")
     krumen = "".join(f'<li><a {ziel(w if i else "Übersicht " + w)}>{w}</a></li>' if i < len(weg) - 1 else f'<li aria-current="page">{w}</li>' for i, w in enumerate(weg))
     for k, v in {"{{RUNDGANG}}": rundgang, "{{WEG}}": f'<nav class="krumen" aria-label="Pfad"><ol><li><a href="./">Startseite</a></li>{krumen}</ol></nav>', "{{HALLE}}": halle, "{{GOOGLE}}": google, "{{ZWEIFOTOS}}": zweifotos, "{{WA}}": WA, "{{KARTE}}": SB.karte(ORTE, True)}.items(): inhalt = inhalt.replace(k, v)
+    inhalt = re.sub(r"\{\{ORTSLISTE:(.*?)\}\}", lambda m: ortsindex(m[1], pfad, False), inhalt)
     inhalt = re.sub(r"\{\{INDEX:(.*?)\}\}", lambda m: ortsindex(m[1], pfad), inhalt)
     inhalt = re.sub(r"\{\{ORTSLINKS:(.+?)\}\}", lambda m: "".join(f'<a {ziel(m[1] + " " + o)} aria-label="{m[1]} {o}">{o}</a>' for o in ORTSSEITEN[m[1]]), inhalt)
     inhalt = re.sub(r'data-l="(.+?)"', lambda m: ziel(m[1]), inhalt); assert "{{" not in inhalt, pfad
@@ -222,7 +223,7 @@ for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     pruefe(pfad, titel, text, s)
     # Links zur Startseite und alle eigenen Dateien relativ, damit die Seite auch in einem Unterordner läuft
     hoch = WURZEL if pfad == "404.html" else "../" * pfad.count("/")
-    s = s.replace('href="#start"', 'href="./"').replace(f'href="{pfad}"', f'href="{pfad}" aria-current="page"')
+    s = s.replace(f'href="{pfad}"', f'href="{pfad}" aria-current="page"')
     s = re.sub(r'(href|src)="(?=(?:bilder|css|js|schrift|felgenaufbereitung|felgenveredelung|fahrzeugaufbereitung|cnc-glanzdrehen-[a-z]+|pulverbeschichtung-[a-z]+|keramikversiegelung-[a-z]+|ueber-uns-werkstatt|kontakt|impressum|datenschutz)/)', rf'\1="{hoch}', s); s = re.sub(r'(srcset="|webp \d+w, )bilder/', rf'\1{hoch}bilder/', s); s = re.sub(r'href="\./(?=[#"])', f'href="{hoch}', s)
     datei = W.parent / (pfad if pfad == "404.html" else pfad + "index.html"); datei.parent.mkdir(parents=True, exist_ok=True); datei.write_text(s, encoding="utf8", newline="\n")
 # Startseite
