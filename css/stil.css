@@ -130,6 +130,12 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 @media (hover: hover) and (pointer: fine) { .flaeche:hover img { transform: scale(1.045); } .flaeche:hover span { background: var(--rot); } .flaeche:hover em { color: #fff; } }
 
 /* Veredelungs-Wähler: neue Oberfläche läuft in einer Umdrehung ein */
+/* Kleine Trennung: zwei Linien wachsen vom Text nach außen */
+.trenner { background: var(--tief); color: #fff; padding-top: clamp(2.8rem, 4.5vw, 4.5rem); }
+.trenner p { display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2.2rem); font: 800 clamp(1.25rem, 1.5vw, 1.6rem)/1.1 var(--titel); white-space: nowrap; }
+.trenner p::before, .trenner p::after { content: ""; flex: 1; height: 1px; background: linear-gradient(270deg, rgb(255 255 255 / .55), rgb(255 255 255 / .06)); transform-origin: 100% 50%; transition: transform 1100ms var(--aus) 200ms; }
+.trenner p::after { background: linear-gradient(90deg, rgb(255 255 255 / .55), rgb(255 255 255 / .06)); transform-origin: 0 50%; }
+.js .trenner .zeig:not(.da)::before, .js .trenner .zeig:not(.da)::after { transform: scaleX(0); }
 .waehler { background: var(--tief); color: #fff; overflow: hidden; }
 .waehler .rand { display: grid; grid-template-columns: 7fr 5fr; gap: clamp(2rem, 5vw, 6rem); align-items: center; padding-block: clamp(4rem, 7vw, 7rem); }
 .rad { position: relative; aspect-ratio: 1; margin-left: calc(var(--seite) * -.6); max-height: 900px; }
@@ -325,6 +331,7 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .kopf::before, .kopf .rand, .logo, .hoch { transition: none; }
   .rad .oben.dreht { animation: none; } .flaeche img, .logo img, .rahmen { transition: none; } .nah .rahmen { transform: none; }
   .halle img, .halle::after, .anzahl i { transition: none; } .js .betrieb:not(.an) .halle img { transform: none; }
+  .trenner p::before, .trenner p::after { transition: none; }
   .stufe { animation: none; } .balken i { transition: none; }
   .szene, .szene.an { transform: none; transition: opacity 200ms ease; } .wechsel.neu > * { animation: none; }
 }
