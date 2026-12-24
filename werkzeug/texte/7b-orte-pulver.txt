@@ -114,8 +114,8 @@ titel Pulverbeschichtung Worms: 2 Räder, neue Farbe | HC
 text Motorradräder und Autofelgen aus Worms in neuer Farbe: Wo Pulverbeschichtung ihre Stärken hat, wie Sie zerlegen und was wir vorher prüfen.
 worte Pulverbeschichtung, Worms, Motorradfelgen, Gussräder, Winterprojekt
 h1 Felgen-Pulverbeschichtung für *Worms*: Vom Motorrad bis zum Auto
-aufbau start_farbe gebiet_hell platten bogen farbkosten ortsliste geteilt fragen_spalte
-start candy-blau | Beispieldarstellung: Felge in Candy-Blau
+aufbau start_spalte gebiet_hell platten bogen kosten_warum ortsliste geteilt fragen_spalte
+start 9825125 | Beispielbild: blaues Motorrad mit Speichenrad | 60% 70%
 platten auf
 bogen schwarz
 bild 38023619 | Schwarzes Vorderrad eines Motorrads | 50% 60%

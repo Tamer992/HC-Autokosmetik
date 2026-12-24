@@ -357,7 +357,7 @@ motiv 31968459 | Dunkles Auto mit leuchtenden Scheinwerfern in der Dämmerung | 
 objekt 29566906 | Reihe neuer Autos auf einem Platz | 84 50, 55 46, 48 78, 20 42
 nah 2127044 | Scheinwerfer und roter Lack eines neuen Autos | 50% 50%
 bilder 30905268 2127044 28995189 35149473 17216298
-flaechen 29566906 6873177 10905352 31735831
+flaechen 17430432 6873177 10905352 31735831
 aufbau start_rahmen fenster quadrate filmband kosten_warum zeile fragen_karten
 ## Einleitung
 Bis ein Neuwagen bei Ihnen steht, war er auf Schiff, Zug, Lkw und mehreren Parkplätzen. Er wurde entwachst, gewaschen und umgestellt. Wir entfernen die Spuren dieser Reise und schützen den Lack, solange er so gut ist wie nie wieder.

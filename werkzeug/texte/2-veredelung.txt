@@ -295,7 +295,7 @@ motiv 1410448 | Vergaser mit goldenem Ansaugtrichter an einem Motorrad | 45% 50%
 objekt 26616676 | Heck eines alten Motorrads mit Federbein und Auspuff | 28 38, 30 72, 60 44, 57 17
 nah 5111316 | Motorgehäuse aus blankem Aluminium | 60% 55%
 bilder 28529942 5111316 5684803 38023619 21563632
-flaechen 26616676 5111316 5450163 21050460
+flaechen 26616676 8811516 5450163 21050460
 aufbau start_links quadrate mosaik paar zettel doppel fragen_karten
 ## Einleitung
 Verkratzte Deckel, rostige Halter und ausgeblichene Abdeckungen lassen ein Motorrad alt aussehen. Mit einer Pulverbeschichtung bekommen die Teile eine zähe, gleichmäßige Farbe. Sie bauen aus, wir beschichten, und beim Zusammenbau wirkt Ihre Maschine wie frisch aus der Kiste.
