@@ -117,7 +117,7 @@ text Bordsteinschaden nach dem Einparken? Was am Felgenrand passiert ist, was wi
 worte Bordsteinschaden, Felgenrand, Felgenhorn, Felgenreparatur, Bordsteinkratzer
 h1 Bordsteinschaden an der Felge: *Die Kante* wird wieder glatt
 motiv schieber stumpf glanzgedreht
-objekt 364305 | Benutzte Felge mit abgeriebenem Rand und kleinen Abplatzern | 30 45, 45 28, 20 70, 55 62 | 100% 50%
+objekt 364305 | Benutzte Felge mit abgeriebenem Rand und kleinen Abplatzern | 33 41, 72 27, 12 65, 57 36 | 100% 50%
 nah 37112139 | Eingeschäumtes Rad an einem hellen Auto | 50% 62%
 bilder 17192357 28293775 17207531 5661690 30474839
 aufbau start_kante pfeiler mass kante regler doppel fragen_spalte
@@ -235,7 +235,7 @@ motiv schieber schwarz glanzgedreht
 objekt 6194275 | Alte Stahlfelge, von der heller Lack abplatzt | 50 50, 40 60, 60 60, 50 70
 nah 364305 | Benutzte Felge mit abgeplatzter Farbe an der Nabe | 100% 60%
 bilder 19793975 17207531 4573308 8986102 8712281
-flaechen 4573308 23877465 6194275:50%:88% 19857030
+flaechen 4573308 23877465 6194275:unten 19857030
 aufbau start_kante quadrate platten paar rotband warum_gebiet fragen_linien
 start 19793975 | Stapel alter Felgen mit Rost und stumpfem Lack | 50% 60%
 bild 17207531 | Schwarz glänzende Felge | 50% 45%

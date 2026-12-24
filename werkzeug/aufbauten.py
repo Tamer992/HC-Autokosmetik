@@ -217,8 +217,8 @@ def _liste(c, teil): return "\n    ".join(f"<li>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{
 _route = lambda c: f"""
     <p class="knoepfe"><a class="knopf gross linie" href="{RIND.format(c.ort.replace(" ", "+"))}" target="_blank" rel="noopener">Route ab {c.ort} öffnen</a></p>""" if c.ort else ""
 def _fotoliste(c, teil, breite):
-    lage = lambda n: f' style="object-position:{" ".join((n.split(":") + ["50%"])[1:3])}"' if ":" in n else ""  # 7343052:100% zeigt den rechten Bildrand, 6194275:50%:90% den unteren
-    p = c.punkte(teil); return "\n    ".join(f'<li><img loading="lazy" src="{c.foto(n.split(":")[0], breite)}"{lage(n)} alt=""><div>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></div></li>' for n, (w, x, y) in zip((teil == "Beschreibung" and c.s.get("flaechen") or c.s["bilder"]).split(), p))
+    lage = lambda n: f' style="object-position:{" ".join((n.split(":") + ["50%"])[1:3])}"' if "%" in n else ""  # 7343052:100% zeigt den rechten Bildrand, 6194275:50%:90% den unteren, 6194275:unten lädt nur den unteren Teil eines Hochformats
+    p = c.punkte(teil); return "\n    ".join(f'<li><img loading="lazy" src="{c.foto(n.split(":")[0], breite)}{f"&amp;h={breite * 2 // 3}&amp;fit=crop&amp;crop=bottom" if n.endswith(":unten") else ""}"{lage(n)} alt=""><div>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></div></li>' for n, (w, x, y) in zip((teil == "Beschreibung" and c.s.get("flaechen") or c.s["bilder"]).split(), p))
 def _bild(c, feld, breite, hoehe):
     n, alt, lage = c.feld(feld); return f'<img loading="lazy" src="{c.foto(n, breite)}" width="{breite}" height="{hoehe}" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}">'
 def _start(c, breite, hoehe):
