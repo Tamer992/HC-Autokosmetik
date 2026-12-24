@@ -151,6 +151,12 @@ function hc_seiten(): array {
     return get_posts(['post_type' => 'page', 'post_status' => ['publish', 'draft', 'private', 'pending', 'future'], 'numberposts' => -1, 'meta_key' => 'hc_typ', 'orderby' => 'ID', 'order' => 'ASC']);
 }
 
+/** Stand aus der Datenbank, direkt vor dem Schreiben: sonst ginge verloren, was gerade jemand anderes gespeichert hat */
+function hc_frisch(int $id): WP_Post {
+    clean_post_cache($id);
+    return get_post($id);
+}
+
 /** Setzt für ein Bild ein anderes aus der Mediathek ein. Schlüssel: „px:123“ (Pexels) oder „wp:45“ (Mediathek) */
 function hc_bild_ersetzen(string $html, string $schluessel, int $neu, bool $mit_text = false): array {
     if (!preg_match('~^(px|wp):(\d+)$~', $schluessel, $s)) return [$html, 0];
@@ -177,7 +183,7 @@ add_action('wp_ajax_hc_bild_ueberall', function () {
     $seiten = 0;
     foreach (hc_seiten() as $s) {
         if ($s->ID === $id || !current_user_can('edit_post', $s->ID)) continue;
-        [$html, $n] = hc_bild_ersetzen($s->post_content, $schluessel, $neu, true);
+        [$html, $n] = hc_bild_ersetzen(hc_frisch($s->ID)->post_content, $schluessel, $neu, true);
         if (!$n) continue;
         if (!empty($_POST['tun']) && is_wp_error(hc_inhalt_schreiben($s->ID, $html))) continue;
         $seiten++;

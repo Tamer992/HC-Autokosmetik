@@ -37,7 +37,7 @@ function hc_medium_holen(string $schluessel): string {
         return '';
     }
     foreach (hc_seiten() as $s) {
-        [$html, $n] = hc_bild_ersetzen($s->post_content, $schluessel, $id);
+        [$html, $n] = hc_bild_ersetzen(hc_frisch($s->ID)->post_content, $schluessel, $id);
         if (!$n) continue;
         // Die Bildbeschreibung aus der Seite dient auch der Mediathek
         if (!get_post_meta($id, '_wp_attachment_image_alt', true) && preg_match('~<img\b(?=[^>]*wp-image-' . $id . '\b)[^>]*\salt="([^"]+)"~', $html, $a)) update_post_meta($id, '_wp_attachment_image_alt', wp_slash(html_entity_decode($a[1], ENT_QUOTES)));

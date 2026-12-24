@@ -129,7 +129,7 @@
       const liste = wahl.stapel || [];
       stapelWahl.hidden = liste.length < 2;
       stapelWahl.replaceChildren(...liste.map((x, i) => {
-        const k = neu('button', { type: 'button', 'aria-label': `Bild ${i + 1} von ${liste.length}`, 'aria-pressed': x === b, click: () => auswaehlen(x, x, liste) }, neu('img', { src: x.currentSrc || x.src, alt: '' }));
+        const k = neu('button', { type: 'button', 'aria-label': `Bild ${i + 1} von ${liste.length}`, 'aria-pressed': x === b, click: () => auswaehlen(x, x, liste) }, neu('img', { src: x.getAttribute('src'), alt: '' }));
         return k;
       }));
     }
@@ -148,7 +148,7 @@
       link: link && main.contains(link) && !fest ? link : null,
       bild: bild || null, stapel,
       titel: ziel.closest('h1, h2') && ziel.closest(TEXT) && !fest ? ziel.closest('h1, h2') : null,
-      eintrag: fest ? null : eintragVon(bild || ziel),
+      eintrag: fest || stapel ? null : eintragVon(bild || ziel), // Bilder im Stapel gehören zu festen Knöpfen, einzeln löschen verschöbe die Zuordnung
       abschnitt: abschnitt?.matches(FEST) ? null : abschnitt,
       teil: fest && daten.teile[fest.dataset.fest.split(':')[0]] ? daten.teile[fest.dataset.fest.split(':')[0]] : ziel.closest('[data-wert]') ? ['Kontaktdaten', daten.angaben] : film ? daten.teile.hc_film : null,
     });
@@ -160,7 +160,8 @@
   main.addEventListener('click', (e) => {
     if (e.target.closest('a, button, summary, label, select, input, textarea')) e.preventDefault();
     const unter = document.elementsFromPoint(e.clientX, e.clientY).filter((x) => main.contains(x) && !x.closest(FEST));
-    let bild = e.target.closest(TEXT) ? null : unter.find((x) => x.tagName === 'IMG' || x.dataset.hg), stapel;
+    const bilder = unter.filter((x) => x.tagName === 'IMG' || x.dataset.hg);
+    let bild = e.target.closest(TEXT) ? null : bilder.find((x) => getComputedStyle(x).opacity > 0) || bilder[0], stapel;
     if (bild) {
       const rad = bild.closest('.rad'), s = bild.closest(STAPEL); // die Felge im Farbwähler kommt aus den Bildern darunter
       stapel = rad ? [...rad.closest('section').querySelectorAll('.vorrat img')] : s ? [...s.querySelectorAll('img')] : null;

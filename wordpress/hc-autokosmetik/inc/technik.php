@@ -57,3 +57,5 @@ add_action('hc_hinweise', function () {
 add_filter('rest_endpoints', fn($ziele) => is_user_logged_in() ? $ziele : array_filter($ziele, fn($p) => !str_starts_with($p, '/wp/v2/users'), ARRAY_FILTER_USE_KEY));
 add_filter('oembed_response_data', fn($d) => array_diff_key($d, ['author_name' => 1, 'author_url' => 1]));
 add_filter('wp_sitemaps_add_provider', fn($anbieter, $name) => $name === 'users' ? false : $anbieter, 10, 2);
+// Autorenseiten verraten Anmeldenamen und werden hier nicht gebraucht
+add_action('template_redirect', function () { if (is_author() || isset($_GET['author'])) { wp_safe_redirect(home_url('/'), 301); exit; } }, 0);

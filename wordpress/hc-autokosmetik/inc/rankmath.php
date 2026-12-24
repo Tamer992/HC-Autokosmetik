@@ -86,9 +86,17 @@ add_filter('rank_math/json_ld', function ($daten) {
     }
     $vorhanden = array_merge([], ...array_values(array_map($typen, $daten)));
     foreach (hc_strukturdaten($s) as $e) {
-        if (!in_array($e['@type'], ['BreadcrumbList', 'Service', 'FAQPage'], true) || in_array($e['@type'], $vorhanden, true)) continue;
-        if ($e['@type'] === 'Service') $e['provider'] = ['@id' => home_url('/') . '#organization'];
+        if (!in_array($e['@type'], ['WebPage', 'BreadcrumbList', 'Service', 'FAQPage'], true) || in_array($e['@type'], $vorhanden, true)) continue;
+        // Verweise auf die Einträge von Rank Math umstellen
+        $e = json_decode(str_replace([wp_json_encode(home_url('/#betrieb')), wp_json_encode(home_url('/#webseite'))], [wp_json_encode(home_url('/#organization')), wp_json_encode(home_url('/#website'))], wp_json_encode($e)), true);
         $daten['hc' . $e['@type']] = $e;
     }
     return $daten;
 }, 99);
+
+// Vorschaubild beim Teilen: das aus den Einstellungen, außer die Seite hat in Rank Math ein eigenes
+foreach (['facebook', 'twitter'] as $netz) {
+    add_action("rank_math/opengraph/$netz/add_images", function ($bild) use ($netz) {
+        if (is_page() && !get_post_meta(get_queried_object_id(), "rank_math_{$netz}_image", true) && !get_post_meta(get_queried_object_id(), 'rank_math_facebook_image', true)) $bild->add_image(hc_datei('bild_teilen'));
+    });
+}

@@ -4,5 +4,11 @@
 @media (max-width: 782px) { .admin-bar .mobil { top: calc(var(--kopf) + 46px); } .admin-bar .kopf { top: 46px; } }
 @media (max-width: 600px) { .admin-bar .kopf { top: 0; } .admin-bar #wpadminbar { position: absolute; } }
 /* Seiten aus dem normalen WordPress-Editor */
-.rechtstext :is(ul, ol) { margin: .6rem 0 0 1.3rem; list-style: revert; } .rechtstext li { margin-top: .3rem; }
+.rechtstext .rand > :is(ul, ol) { margin: .6rem 0 0 1.3rem; list-style: revert; } .rechtstext .rand > * > li { margin-top: .3rem; }
 .rechtstext :is(h3, h4) { margin-top: 1.4rem; } .rechtstext img { height: auto; } .rechtstext table { width: 100%; border-collapse: collapse; } .rechtstext td, .rechtstext th { padding: .5rem; border: 1px solid var(--linie-h); text-align: left; }
+/* Am Handy blendet WordPress eigene Knöpfe der Leiste aus. Zum Bearbeiten wird dieser gebraucht */
+@media (max-width: 782px) {
+  #wpadminbar li#wp-admin-bar-hc-bearbeiten { display: block !important; }
+  #wpadminbar li#wp-admin-bar-hc-bearbeiten > .ab-item { font-size: 14px !important; line-height: 46px !important; height: 46px !important; width: auto !important; padding: 0 10px !important; text-indent: 0 !important; color: #fff; }
+  #wpadminbar li:is(#wp-admin-bar-comments, #wp-admin-bar-new-content, #wp-admin-bar-rank-math, #wp-admin-bar-edit) { display: none !important; }
+}

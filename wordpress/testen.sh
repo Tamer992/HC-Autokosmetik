@@ -9,7 +9,7 @@ python3 -c "import zipfile,glob; zipfile.ZipFile(sorted(glob.glob('hc-autokosmet
 rsync -a --delete entpackt/hc-autokosmetik/ wp/wp-content/themes/hc-autokosmetik/
 $W theme activate hc-autokosmetik --quiet
 if [ "$1" = neu ]; then
-  $W site empty --yes --quiet
+  $W site empty --uploads --yes --quiet
   $W option delete hc hc_importiert --quiet 2>/dev/null || true
   $W eval 'wp_set_current_user(1); echo json_encode(hc_importieren(), JSON_UNESCAPED_UNICODE), PHP_EOL;'
 fi

@@ -61,7 +61,7 @@ const hoch = $('.hoch');
 const gescrollt = () => {
   kopf.classList.toggle('fest', scrollY > 42);
   // am Handy läge der Pfeil auf den Eingabefeldern und auf den Farben der Felge
-  const imWeg = innerWidth <= 860 && ['form', '.waehler'].some(s => { const r = $(s)?.getBoundingClientRect(); return r && r.top < innerHeight && r.bottom > 0; });
+  const imWeg = innerWidth <= 860 && ['main form', '.waehler'].some(s => { const r = $(s)?.getBoundingClientRect(); return r && r.top < innerHeight && r.bottom > 0; });
   hoch.classList.toggle('an', scrollY > innerHeight && !imWeg);
   hoch.style.setProperty('--weit', scrollY / (document.documentElement.scrollHeight - innerHeight));
 };
@@ -78,7 +78,7 @@ matchMedia('(min-width: 1241px)').addEventListener('change', e => e.matches && m
 
 // Auswahl ins Anfrageformular übernehmen
 const name = r => r.parentElement.textContent.trim();
-const form = $('form'), nachricht = $('textarea'); let vorschlag = '', zeigeArbeiten;
+const form = $('main form'), nachricht = $('textarea'); let vorschlag = '', zeigeArbeiten;
 const uebernehmen = (leistung, text) => {
   if (!form?.elements.leistung) return; // schon abgeschickt
   const kreuz = leistung && $(`form [value="${CSS.escape(leistung)}"]`); if (kreuz) kreuz.checked = true;
