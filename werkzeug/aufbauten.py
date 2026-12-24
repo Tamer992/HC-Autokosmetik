@@ -105,13 +105,15 @@ def schichtrad(c):
   </ol>
 </div></section>'''
 
-def zeilen(c):
+def tiefe(c):
+    """Die Schritte gehen in die Tiefe und wieder hoch, dahinter liegt das Foto wie in einer Kerbe"""
     n, alt, lage = c.feld("bild"); teile = "\n    ".join(f"<li><h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>" for _, x, y in c.punkte("Ablauf"))
-    return f'''<section class="m-zeilen"><figure><img loading="lazy" src="{c.foto(n, 1100)}" width="1100" height="1650" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}"><figcaption>Beispielbild</figcaption></figure>
-  <div>{c.h2("Ablauf", "Ablauf")}
+    return f'''<section class="m-tiefe"><div class="rand">{c.h2("Ablauf", "Ablauf")}</div>
+  <div class="kerbe"><img loading="lazy" src="{c.foto(n, 1900)}" width="1900" height="1267" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}">
   <ol data-teil="Ablauf">
     {teile}
   </ol></div>
+  <p class="rand hinweis">Beispielbild</p>
 </section>'''
 
 def pendel(c):
