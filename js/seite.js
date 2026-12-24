@@ -124,7 +124,7 @@ const zeigeBereich = b => {
   rundKnopf.textContent = ganz ? 'Termin anfragen' : `${b.value} anfragen`;
   wechsel.classList.remove('neu'); void wechsel.offsetWidth; wechsel.classList.add('neu');
 };
-$$('.reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
+$$('.buehne .reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
 zeigeBereich($('.reiter :checked'));
 rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(b.id === 'b0' ? '' : b.value); });
 
@@ -199,7 +199,7 @@ klappen(); schmal.addEventListener('change', klappen);
 listen.forEach(d => $('summary', d).addEventListener('click', e => { if (!schmal.matches) e.preventDefault(); }));
 
 // Einblenden beim Scrollen
-const zeigen = $$('.kopfzeile, .flaeche, .trenner p, .rad, .wahl, .index h2, .fragen h2, .fragen details, .spalten, .wege, form');
+const zeigen = $$('.kopfzeile, .flaeche, .trenner p, .rad, .wahl, .wand, .index h2, .index .dach, .fragen h2, .fragen .dach, .fragen details, .spalten, .wege, form');
 const io = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .05 });
 zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 

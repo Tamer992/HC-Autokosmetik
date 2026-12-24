@@ -8,10 +8,10 @@
 <meta name="description" content="Felgen glanzdrehen, pulverbeschichten und instand setzen, Fahrzeuge innen und außen aufbereiten. HC-Autokosmetik, Nordring 48 in Ludwigshafen-Oppau.">
 <meta name="theme-color" content="#0d0e10">
 <link rel="icon" href="bilder/zeichen.svg" type="image/svg+xml">
-<!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=27">
+<!-- shortcut: Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
+<link rel="preload" href="schrift/lato-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="schrift/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css?v=28">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 4000); }</script>
 </head>
@@ -46,7 +46,7 @@
     <video muted playsinline preload="none"></video>
   </div>
   <div class="rand start-in">
-    <h1><strong class="auf">Felgen und Fahrzeuge wie neu.</strong> <span class="auf">Felgen- und Fahrzeugaufbereitung in Ludwigshafen</span></h1>
+    <h1><strong class="auf">Felgen und Fahrzeuge wie <em>neu.</em></strong> <span class="auf">Felgen- und Fahrzeugaufbereitung in Ludwigshafen</span></h1>
     <p class="auf">Wir polieren und versiegeln Lack, reinigen Innenräume, pflegen Leder und drehen und beschichten Felgen. Schicken Sie uns ein Foto, wir melden uns mit einer Einschätzung und einem Termin.</p>
     <div class="knoepfe auf"><a class="knopf gross" href="#kontakt">Termin anfragen</a><a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{{WA}}Foto per WhatsApp</a></div>
   </div>
@@ -54,7 +54,7 @@
 </section>
 
 <section class="bereiche hell" id="leistungen"><div class="rand">
-  <div class="kopfzeile"><h2>Zwei Handwerke unter einem Dach</h2><p>Räder und Karosserie in einer Werkstatt. Sie fahren eine Adresse an und haben für alles einen Ansprechpartner.</p></div>
+  <div class="kopfzeile"><div><p class="dach">Leistungen</p><h2>Zwei Handwerke unter <em>einem Dach</em></h2></div><p>Räder und Karosserie in einer Werkstatt. Sie fahren eine Adresse an und haben für alles einen Ansprechpartner.</p></div>
   <div class="flaechen">
     <a class="flaeche a" href="#auto"><img loading="lazy" src="https://images.pexels.com/photos/3894048/pexels-photo-3894048.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Dunkles Fahrzeug mit geöffneter Tür und Blick auf braune Ledersitze"><span><b>Fahrzeugaufbereitung</b><em>Lack, Versiegelung, Innenraum, Leder, Dellen, Scheiben</em></span></a>
     <a class="flaeche b" href="#" data-folgt><img loading="lazy" src="https://images.pexels.com/photos/20408753/pexels-photo-20408753.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Glanzgedrehte Speichen einer Leichtmetallfelge im Streiflicht"><span><b>Felgenaufbereitung</b><em>Glanzdrehen, Bordsteinschäden, Abholung</em></span></a>
@@ -68,7 +68,7 @@
     {{SZENEN}}
   </div>
   <div class="rand">
-    <div class="rund-text"><h2>Was braucht Ihr Auto?</h2>
+    <div class="rund-text"><p class="dach">Fahrzeugaufbereitung</p><h2>Was braucht Ihr <em>Auto?</em></h2>
       <div class="wechsel" aria-live="polite"><p class="rund-satz"></p><ul class="rund-liste"></ul></div>
       <a class="knopf gross" href="#kontakt">Termin anfragen</a></div>
     <fieldset class="reiter"><legend class="weg">Bereich wählen</legend>{{BEREICHE}}</fieldset>
@@ -80,7 +80,7 @@
 <section class="waehler" id="oberflaeche"><div class="rand">
   <div class="rad"><div class="rillen" aria-hidden="true"></div><img class="unten" src="bilder/felge-glanzgedreht.webp" width="955" height="955" alt=""><img class="oben" src="bilder/felge-glanzgedreht.webp" width="955" height="955" alt="Felge in der Oberfläche Glanzgedreht"></div>
   <div class="wahl">
-    <h2>Dieselbe Felge, vier Oberflächen</h2>
+    <p class="dach">Felgenveredelung</p><h2>Dieselbe Felge, vier <em>Oberflächen</em></h2>
     <p class="satz">Tippen Sie auf eine Oberfläche und sehen Sie, wie sich das Rad verändert.</p>
     <fieldset><legend class="weg">Oberfläche wählen</legend>
       <label><input type="radio" name="o" value="glanzgedreht" data-text="Eine feine Schicht Aluminium wird auf der CNC-Drehmaschine abgenommen. Zurück bleiben die typischen Rillen, die das Licht im Kreis tragen." checked><i style="--f:linear-gradient(135deg,#f5f6f7,#6d7278)"></i>Glanzgedreht</label>
@@ -99,7 +99,7 @@
 <section class="betrieb" id="betrieb"><div class="firma">
   <figure class="halle"><img loading="lazy" src="https://images.pexels.com/photos/3849554/pexels-photo-3849554.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="Dunkles Coupé unter Lichtleisten in einer Werkstatt"></figure>
   <div class="rand">
-    <div class="vorstellung"><h2>HC-Autokosmetik in Oppau</h2>
+    <div class="vorstellung"><p class="dach">Unternehmen</p><h2>HC-Autokosmetik in <em>Oppau</em></h2>
       <p>Unsere Werkstatt liegt im Nordring 48, im Norden von Ludwigshafen. Hier waschen, polieren, drehen und beschichten wir, und hier übergeben wir Ihnen Ihr Fahrzeug persönlich.</p>
       <p>Unser Einzugsgebiet reicht über Mannheim, Frankenthal und Speyer bis nach Worms und Heidelberg.</p></div>
   </div></div>
@@ -113,9 +113,16 @@
   </div>
 </section>
 
+<section class="werkstatt hell"><div class="rand">
+  <div class="kopfzeile"><div><p class="dach">Aus der Werkstatt</p><h2>Lack, Leder und <em>Felgen</em> im Detail</h2></div>
+  <fieldset class="reiter"><legend class="weg">Bilder filtern</legend><label><input type="radio" name="wand" value="alle" checked><span>Alle</span></label><label><input type="radio" name="wand" value="fahrzeug"><span>Fahrzeug</span></label><label><input type="radio" name="wand" value="felge"><span>Felgen</span></label><label><input type="radio" name="wand" value="veredelung"><span>Veredelung</span></label></fieldset></div>
+  <ul class="wand">{{WAND}}</ul>
+  <div class="unter"><p>Beispielbilder, Fotos aus der eigenen Werkstatt folgen.</p><a class="knopf linie" href="https://www.instagram.com/hcautokosmetik/" target="_blank" rel="noopener">{{INSTA}}Mehr auf Instagram</a></div>
+</div></section>
+
 <section class="fragen hell"><div class="rand">
   <p class="dach">Fragen</p>
-  <h2>Häufige Fragen zu Auto und Felge</h2>
+  <h2>Häufige Fragen zu Auto und <em>Felge</em></h2>
   <div>
     <details><summary>Was gehört zu einer Fahrzeugaufbereitung?</summary><p>Außen Handwäsche, Politur und Versiegelung, innen Polster, Leder, Kunststoffe und Scheiben. Den Umfang legen wir vorher gemeinsam fest, einzelne Arbeiten bekommen Sie auch für sich.</p></details>
     <details><summary>Gehen Kratzer aus dem Lack wieder raus?</summary><p>Feine Kratzer im Klarlack lassen sich auspolieren. Bleibt der Fingernagel hängen, ist der Kratzer zu tief für die Politur. Dann prüfen wir Smart Repair.</p></details>
@@ -127,16 +134,16 @@
 </div></section>
 
 <section class="index"><div class="rand">
-  <h2>Alle Leistungen</h2>
+  <p class="dach">Übersicht</p><h2>Alle <em>Leistungen</em></h2>
   <div class="spalten">{{INDEX}}</div>
 </div></section>
 
 <section class="kontakt" id="kontakt"><div class="rand">
-  <div class="wege"><h2>Termin anfragen</h2>
+  <div class="wege"><p class="dach">Kontakt</p><h2>Termin <em>anfragen</em></h2>
     <p>Am schnellsten geht es mit einem Foto per WhatsApp. Sie bekommen eine Einschätzung und einen Terminvorschlag. Felgen holen wir auch ab.</p>
     <a class="nummer" href="tel:+4917664605068">0176 64605068</a>
     <div class="rufe"><a class="knopf gross linie anruf" href="tel:+4917664605068">{{TEL}}Anrufen</a><a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{{WA}}WhatsApp<span class="lang-text">öffnen</span></a></div>
-    <dl><dt>E-Mail</dt><dd><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></dd><dt>Werkstatt</dt><dd>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="https://www.google.com/maps/dir/?api=1&destination=Nordring+48+67069+Ludwigshafen" target="_blank" rel="noopener">Route planen</a></dd><dt>Öffnungszeiten</dt><dd>werden noch ergänzt</dd></dl>
+    <dl><dt>E-Mail</dt><dd><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></dd><dt>Anfahrt</dt><dd>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="https://www.google.com/maps/dir/?api=1&destination=Nordring+48+67069+Ludwigshafen" target="_blank" rel="noopener">Route planen</a></dd><dt>Öffnungszeiten</dt><dd>werden noch ergänzt</dd></dl>
   </div>
   <form novalidate>
     <h3>Kurz anfragen</h3>
@@ -156,15 +163,19 @@
 </div></section>
 </main>
 
-<footer><div class="rand">
-  <img src="https://www.hc-autokosmetik.de/wp-content/uploads/2026/12/weiss-rot-scaled.png" width="2560" height="333" alt="HC Autokosmetik" loading="lazy">
-  <p>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="tel:+4917664605068">0176 64605068</a>, <a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></p>
-  <div class="netz">{{NETZ}}</div>
-  <ul><li><a href="#" data-folgt>Impressum</a></li><li><a href="#" data-folgt>Datenschutz</a></li></ul>
-</div></footer>
+<footer>
+  <div class="rand aufruf"><p>Schicken Sie uns ein Foto von Auto oder Felge, wir melden uns mit einer Einschätzung.</p><a class="knopf gross" href="#kontakt">Termin anfragen</a></div>
+  <div class="rand sitz">
+    <div><img src="https://www.hc-autokosmetik.de/wp-content/uploads/2026/12/weiss-rot-scaled.png" width="2560" height="333" alt="HC Autokosmetik" loading="lazy">
+      <p>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="tel:+4917664605068">0176 64605068</a><br><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></p>
+      <div class="netz">{{NETZ}}</div></div>
+    {{ORTE}}
+  </div>
+  <ul class="rand recht"><li><a href="#" data-folgt>Impressum</a></li><li><a href="#" data-folgt>Datenschutz</a></li></ul>
+</footer>
 
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=18" defer></script>
+<script src="js/seite.js?v=19" defer></script>
 </body>
 </html>
