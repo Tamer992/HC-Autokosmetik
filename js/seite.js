@@ -11,7 +11,7 @@ const TEXTE = window.hcSeite?.texte || {
 if ($('.start .film') && window.hcSeite?.film.length !== 0) {
   // In WordPress kommen die Szenen aus den Einstellungen: [Datei am PC, Datei am Handy, Anfang, Ende, Tempo, Bildmitte]
   const pexels = (id, bilder) => ['1920_1080', '1280_720'].map(g => `https://videos.pexels.com/video-files/${id}/${id}-hd_${g}_${bilder}fps.mp4`);
-  const SZENEN = window.hcSeite?.film || [[...pexels('6872081', 25), .6, 5.6, .7, '50% 60%'], [...pexels('6157907', 30), .3, 4.3, .7, '50% 50%'], [...pexels('13643108', 24), 1.6, 4.6, .5, '50% 45%']];
+  const SZENEN = window.hcSeite?.film || [['bilder/film-auto.mp4', '', 0, 0, 1, '30% 50%'], [...pexels('6157907', 30), .3, 4.3, .7, '50% 50%'], [...pexels('13643108', 24), 1.6, 4.6, .5, '50% 45%']];
   const BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause'), anhalten = pause.textContent;
   let vorn = 0, szene = 0, steht = ruhig;
   const [erster, zweiter] = filme;
