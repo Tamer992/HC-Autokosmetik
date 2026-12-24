@@ -51,7 +51,8 @@ nav = "".join(f'<li class="hat"><a {ziel("Übersicht " + k)} aria-haspopup="true
 foto = SB.foto
 szenen = "".join(f'<img class="szene" data-b="{k}" src="{foto(a[0], 1920)}" srcset="{foto(a[0], 1100)} 1100w, {foto(a[0], 1920)} 1920w" sizes="100vw" style="object-position:{a[1]}" alt="" loading="lazy">' for k, a in AUTO.items() if a[0])
 punkte = "".join(f'<label for="b{i}" style="left:{a[2].split()[0]};top:{a[2].split()[1]}"><span>{k}</span></label>' for i, (k, a) in enumerate(AUTO.items()) if k in ("Wäsche", "Lack", "Scheiben", "Innenraum", "Dellen und Kratzer"))
-wahl = "".join(f'<label><input type="radio" name="b" id="b{i}" value="{k}" data-ziel="{a[2]}" data-text="{a[3]}" data-leistungen="{"|".join(a[4])}"{" checked" if not i else ""}><span>{k}</span></label>' for i, (k, a) in enumerate(AUTO.items()))
+wahl = "".join(f'<label><input type="radio" name="b" id="b{i}" value="{k}" data-ziel="{a[2]}"{" checked" if not i else ""}><span>{k}</span></label>' for i, (k, a) in enumerate(AUTO.items()))
+tafeln = "".join(f'<div class="tafel{" an" if not i else ""}" data-b="{k}"><p class="rund-satz">{a[3]}</p><ul class="rund-liste{" lang" if len(a[4]) > 3 else ""}">{li(a[4])}</ul></div>' for i, (k, a) in enumerate(AUTO.items()))
 mobil = "".join(f'<details name="m"><summary>{k}</summary><ul><li><a {ziel("Übersicht " + k)}>Alle Leistungen im Überblick</a></li>{li(v)}</ul></details>' for k, v in L.items())
 index = "".join(f'<details open><summary><h3>{k}</h3></summary><ul>{li([LANG.get(x, x) for x in v])}</ul></details>' for k, v in L.items())
 wand = "".join(f'<li class="{a}"><img loading="lazy" src="{foto(n, 640)}&h=427&fit=crop" width="640" height="427" alt="{t}"></li>' for a, n, t in WAND)
@@ -64,7 +65,7 @@ TELEFON = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="c
 TIKTOK = '<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>'
 netz = "".join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}">{s}</a>' for n, u, s in [("WhatsApp", "https://wa.me/4917664605068", WA), ("Instagram", "https://www.instagram.com/hcautokosmetik/", INSTAGRAM), ("TikTok", "https://www.tiktok.com/@hc.autokosmetik", TIKTOK)])
 t = (W / "vorlage.html").read_text(encoding="utf8")
-for k, v in {"{{NAV}}": nav, "{{MOBIL}}": mobil, "{{INDEX}}": index, "{{WAND}}": wand, "{{ORTE}}": orte, "{{INSTA}}": INSTAGRAM, "{{SZENEN}}": szenen, "{{PUNKTE}}": punkte, "{{BEREICHE}}": wahl, "{{NETZ}}": netz, "{{WA}}": WA, "{{TEL}}": TELEFON, "{{ANZAHL}}": str(BEWERTUNGEN), "{{STAND}}": STAND}.items():
+for k, v in {"{{NAV}}": nav, "{{MOBIL}}": mobil, "{{INDEX}}": index, "{{WAND}}": wand, "{{ORTE}}": orte, "{{INSTA}}": INSTAGRAM, "{{SZENEN}}": szenen, "{{PUNKTE}}": punkte, "{{BEREICHE}}": wahl, "{{TAFELN}}": tafeln, "{{NETZ}}": netz, "{{WA}}": WA, "{{TEL}}": TELEFON, "{{ANZAHL}}": str(BEWERTUNGEN), "{{STAND}}": STAND}.items():
     assert k in t; t = t.replace(k, v)
 t = re.sub(r'data-l="(.+?)"', lambda m: ziel(m[1]), t)
 

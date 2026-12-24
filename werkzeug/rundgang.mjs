@@ -37,7 +37,7 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
     if (i) assert(min > .99, `Auto scheint durch beim Wechsel zu ${n}: ${min}`);
     assert.equal(await p.locator('.szene.an').getAttribute('data-b'), n); assert((await p.textContent('.buehne .knopf')).startsWith(n));
     assert(await p.locator('.szene.an').evaluate(e => e.naturalWidth > 0), 'Bild fehlt: ' + n);
-    const ueber = await p.evaluate(() => document.querySelector('.rund-liste').getBoundingClientRect().bottom - document.querySelector('.buehne .knopf').getBoundingClientRect().top);
+    const ueber = await p.evaluate(() => document.querySelector('.tafel.an .rund-liste').getBoundingClientRect().bottom - document.querySelector('.buehne .knopf').getBoundingClientRect().top);
     assert(ueber < 0, 'Text läuft in den Knopf: ' + n); await p.screenshot({ path: `${ziel}/r-${w}-${i + 1}.png` });
   }
   await p.locator('.reiter label').first().click(); await p.waitForTimeout(1200);

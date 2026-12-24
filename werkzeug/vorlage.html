@@ -12,7 +12,7 @@
 <!-- shortcut: Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preload" href="schrift/lato-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="schrift/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/stil.css?v=30">
+<link rel="stylesheet" href="css/stil.css?v=31">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 4000); }</script>
 </head>
@@ -70,7 +70,7 @@
   </div>
   <div class="rand">
     <div class="rund-text"><p class="dach">Fahrzeugaufbereitung</p><h2>Was braucht Ihr <em>Auto?</em></h2>
-      <div class="wechsel" aria-live="polite"><p class="rund-satz"></p><ul class="rund-liste"></ul></div>
+      <div class="wechsel" aria-live="polite">{{TAFELN}}</div>
       <a class="knopf gross" href="#kontakt">Termin anfragen</a></div>
     <fieldset class="reiter"><legend class="weg">Bereich wählen</legend>{{BEREICHE}}</fieldset>
   </div>
@@ -84,11 +84,12 @@
     <p class="dach">Felgenveredelung</p><h2>Dieselbe Felge, vier <em>Oberflächen</em></h2>
     <p class="satz">Tippen Sie auf eine Oberfläche und sehen Sie, wie sich das Rad verändert.</p>
     <fieldset><legend class="weg">Oberfläche wählen</legend>
-      <label><input type="radio" name="o" value="glanzgedreht" data-text="Eine feine Schicht Aluminium wird auf der CNC-Drehmaschine abgenommen. Zurück bleiben die typischen Rillen, die das Licht im Kreis tragen." checked><i style="--f:linear-gradient(135deg,#f5f6f7,#6d7278)"></i>Glanzgedreht</label>
-      <label><input type="radio" name="o" value="schwarz" data-text="Pulver wird elektrostatisch aufgetragen und im Ofen eingebrannt. Schwarz glänzend passt zu fast jedem Lack."><i style="--f:linear-gradient(135deg,#565a60,#08090a)"></i>Pulver Schwarz</label>
-      <label><input type="radio" name="o" value="bronze" data-text="Ein warmer Metallton als Pulverbeschichtung, besonders stark an dunklen Fahrzeugen."><i style="--f:linear-gradient(135deg,#e3bd8b,#6a4320)"></i>Pulver Bronze</label>
-      <label><input type="radio" name="o" value="chrom" data-text="Mehrschichtige Pulverbeschichtung mit spiegelnder Wirkung in Chromoptik."><i style="--f:linear-gradient(135deg,#fff 20%,#8f99a3 50%,#fff 75%)"></i>Chromoptik</label>
+      <label><input type="radio" name="o" value="glanzgedreht" checked><i style="--f:linear-gradient(135deg,#f5f6f7,#6d7278)"></i>Glanzgedreht</label>
+      <label><input type="radio" name="o" value="schwarz"><i style="--f:linear-gradient(135deg,#565a60,#08090a)"></i>Pulver Schwarz</label>
+      <label><input type="radio" name="o" value="bronze"><i style="--f:linear-gradient(135deg,#e3bd8b,#6a4320)"></i>Pulver Bronze</label>
+      <label><input type="radio" name="o" value="chrom"><i style="--f:linear-gradient(135deg,#fff 20%,#8f99a3 50%,#fff 75%)"></i>Chromoptik</label>
     </fieldset>
+    <div class="vorrat"><div><img loading="lazy" src="bilder/felge-glanzgedreht.webp" width="955" height="955" alt="Felge in der Oberfläche Glanzgedreht"><p>Eine feine Schicht Aluminium wird auf der CNC-Drehmaschine abgenommen. Zurück bleiben die typischen Rillen, die das Licht im Kreis tragen.</p></div><div><img loading="lazy" src="bilder/felge-schwarz.webp" width="955" height="955" alt="Felge in der Oberfläche Pulver Schwarz"><p>Pulver wird elektrostatisch aufgetragen und im Ofen eingebrannt. Schwarz glänzend passt zu fast jedem Lack.</p></div><div><img loading="lazy" src="bilder/felge-bronze.webp" width="955" height="955" alt="Felge in der Oberfläche Pulver Bronze"><p>Ein warmer Metallton als Pulverbeschichtung, besonders stark an dunklen Fahrzeugen.</p></div><div><img loading="lazy" src="bilder/felge-chrom.webp" width="955" height="955" alt="Felge in der Oberfläche Chromoptik"><p>Mehrschichtige Pulverbeschichtung mit spiegelnder Wirkung in Chromoptik.</p></div></div>
     <p class="text" aria-live="polite"></p>
     <a class="knopf gross" href="#kontakt" data-anfrage>Glanzgedreht anfragen</a>
     <small>Beispieldarstellung. Die Wirkung hängt von Form und Zustand Ihrer Felge ab.</small>
@@ -158,7 +159,7 @@
     <div class="feld"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="e-name"><small class="fehler" id="e-name" role="alert"></small></div>
     <div class="feld"><label for="f-kontakt">Telefon oder E-Mail</label><input id="f-kontakt" name="kontakt" maxlength="120" required aria-describedby="e-kontakt"><small class="fehler" id="e-kontakt" role="alert"></small></div>
     <div class="feld breit"><label for="f-text">Nachricht (freiwillig)</label><textarea id="f-text" name="text" rows="2" maxlength="2000"></textarea></div>
-    <ul class="fotos breit"></ul><small class="fehler breit" id="e-fotos" role="alert"></small>
+    <ul class="fotos breit"></ul><small class="fehler breit" id="e-fotos" role="alert"></small><small class="fehler breit" id="e-senden" role="alert"></small>
     <label class="datei"><input type="file" name="fotos" accept="image/*" multiple aria-describedby="e-fotos"><b>Fotos hinzufügen</b><span>bis zu 6</span></label>
     <button class="knopf gross">Anfrage senden</button>
     <small class="breit">Wir nutzen Ihre Angaben nur für Ihre Anfrage. Mehr in der <a data-l="Datenschutz">Datenschutzerklärung</a>.</small>
@@ -178,6 +179,6 @@
 </footer>
 
 <button class="hoch" aria-label="Nach oben"></button>
-<script src="js/seite.js?v=21" defer></script>
+<script src="js/seite.js?v=22" defer></script>
 </body>
 </html>

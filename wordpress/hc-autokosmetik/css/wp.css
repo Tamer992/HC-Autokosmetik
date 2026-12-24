@@ -1,0 +1,8 @@
+/* Ergänzungen für WordPress */
+.hc-honig { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.admin-bar .kopf { top: 32px; } .admin-bar .mobil { top: calc(var(--kopf) + 32px); }
+@media (max-width: 782px) { .admin-bar .mobil { top: calc(var(--kopf) + 46px); } .admin-bar .kopf { top: 46px; } }
+@media (max-width: 600px) { .admin-bar .kopf { top: 0; } .admin-bar #wpadminbar { position: absolute; } }
+/* Seiten aus dem normalen WordPress-Editor */
+.rechtstext :is(ul, ol) { margin: .6rem 0 0 1.3rem; list-style: revert; } .rechtstext li { margin-top: .3rem; }
+.rechtstext :is(h3, h4) { margin-top: 1.4rem; } .rechtstext img { height: auto; } .rechtstext table { width: 100%; border-collapse: collapse; } .rechtstext td, .rechtstext th { padding: .5rem; border: 1px solid var(--linie-h); text-align: left; }

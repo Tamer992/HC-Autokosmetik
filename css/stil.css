@@ -219,7 +219,7 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .rund-satz { max-width: 22em; }
 .rund-liste { margin-top: 1rem; font-weight: 700; line-height: 1.7; }
 .rund-liste.lang { columns: 2; column-gap: 1.6rem; }
-.wechsel.neu > * { animation: auf 420ms var(--aus) backwards; } .wechsel.neu > * + * { animation-delay: 60ms; }
+.tafel:not(.an), .vorrat { display: none; } .wechsel.neu .tafel > * { animation: auf 420ms var(--aus) backwards; } .wechsel.neu .tafel > * + * { animation-delay: 60ms; }
 .reiter { display: flex; flex-wrap: wrap; gap: .4rem; }
 .reiter input { position: absolute; opacity: 0; }
 .reiter span { display: flex; align-items: center; min-height: 48px; padding: 0 1.15rem; border-radius: 12px; background: #1b1e22; font-weight: 700; cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 160ms var(--aus); }
@@ -392,7 +392,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
   .rad .oben.dreht { animation: none; } .flaeche img, .logo img, .rahmen { transition: none; } .nah .rahmen { transform: none; }
   .halle img, .halle::after, .anzahl i { transition: none; } .js .betrieb:not(.an) .halle img { transform: none; }
   .trenner p::before, .trenner p::after { transition: none; }
-  .szene, .szene.an { transform: none; transition: opacity 200ms ease; } .wechsel.neu > * { animation: none; }
+  .szene, .szene.an { transform: none; transition: opacity 200ms ease; } .wechsel.neu .tafel > * { animation: none; }
 }
 
 /* ---- Unterseiten ---- */
@@ -474,7 +474,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
 /* Kosten */
 .preis .rand { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.4rem, 7vw, 8rem); align-items: start; } .preis [data-teil] > p:not(.dach) { margin-top: 1rem; max-width: 38em; } .preis [data-teil] .knopf { margin-top: 1.6rem; }
 .zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; } .zwei > p, .zwei .knopf { grid-column: 1 / -1; } .zwei > p { font-size: var(--h3); } .zwei :is(img, i) { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 14px; background-color: var(--tief); }
-.zwei i { background: url(../bilder/felge-schaden.webp) 45% 103% / 330%; } .zwei figcaption { margin-top: .5rem; color: var(--leise); } .zwei .knopf { justify-self: start; }
+.zwei i { background: var(--bild, url(../bilder/felge-schaden.webp)) var(--x, 45%) var(--y, 103%) / var(--zoom, 330%); } .zwei figcaption { margin-top: .5rem; color: var(--leise); } .zwei .knopf { justify-self: start; }
 
 .gebiet { background: var(--schwarz); color: #fff; } .gebiet p:last-child { margin-top: 1rem; max-width: 52em; color: #e3e6e9; } .gebiet p:last-child { line-height: 2; } .gebiet a { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-color: var(--rot-hell); text-underline-offset: 5px; }
 
@@ -486,7 +486,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
 @media (hover: hover) and (pointer: fine) { .anfahrt li a:hover::after { translate: 6px 0; } .verzeichnis h3 a:hover { color: var(--rot); } }
 
 /* Drei Schäden durch die Lupe */
-.lupe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 4.5rem); margin-bottom: 1.8rem; font-weight: 700; } .lupe i { display: block; width: min(100%, 300px); aspect-ratio: 1; margin-bottom: 1rem; border-radius: 50%; background: var(--tief) url(../bilder/felge-schaden.webp) var(--x) var(--y) / 420%; filter: brightness(1.55); }
+.lupe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 4.5rem); margin-bottom: 1.8rem; font-weight: 700; } .lupe i { display: block; width: min(100%, 300px); aspect-ratio: 1; margin-bottom: 1rem; border-radius: 50%; background: var(--tief) var(--bild, url(../bilder/felge-schaden.webp)) var(--x) var(--y) / var(--zoom, 420%); filter: brightness(1.55); }
 .vorteile .bildhinweis, .bildhinweis { margin-top: 1.4rem; } .vorteile .bildhinweis { color: var(--leise); }
 
 /* Ablauf als Strecke von Mannheim nach Oppau und zurück */
@@ -592,3 +592,5 @@ form h2 { grid-column: 1 / -1; margin-bottom: .2rem; font-size: var(--h3); }
 .fotohilfe { background: #fff; } .fotohilfe h2 em { color: var(--rot); } .fotohilfe .rand > p:not(.dach) { max-width: 36em; margin-top: 1rem; } .vier { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; } .vier img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; background: var(--tief); } .vier .nah div { overflow: hidden; border-radius: 14px; background: var(--tief); } .vier .nah img { transform: scale(2.6); transform-origin: 45% 97%; } .vier figcaption { margin-top: .6rem; font-weight: 700; }
 @media (min-width: 861px) { .spalten details:last-of-type > img { aspect-ratio: 3.2/1; } }
 @media (max-width: 860px) { .ueberblick .rand { padding-inline: 0; } .ueberblick b { display: none; } .ueberblick ul { flex-wrap: nowrap; gap: 1.5rem; overflow-x: auto; padding-inline: var(--seite); scrollbar-width: none; -webkit-mask: linear-gradient(90deg, #000 86%, transparent); mask: linear-gradient(90deg, #000 86%, transparent); } .ueberblick li:last-child { padding-right: 12vw; } .breitbild img { aspect-ratio: 3/2; } .spalten .hinweis { display: none; } .vier { grid-template-columns: 1fr 1fr; } }
+/* Eigene Fotos in anderem Format füllen den Platz, ohne sich zu verzerren */
+.grenzen img, .verfahren img { aspect-ratio: 1; object-fit: cover; } .dreher img, .patient img, .scheibe img, .ueberfahrt figure img, .rad img { object-fit: cover; }

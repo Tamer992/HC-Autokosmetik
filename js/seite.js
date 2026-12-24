@@ -3,14 +3,16 @@ const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.documentElement.classList.add('js');
 
 // Film: Auto, Innenraum, Felge. Zwei Ebenen blenden ineinander über, die hintere lädt schon die nächste Szene
-if ($('.start')) {
-  const SZENEN = [['6872081', 25, .6, 5.6, .7, '50% 60%'], ['6157907', 30, .3, 4.3, .7, '50% 50%'], ['13643108', 24, 1.6, 4.6, .5, '50% 45%']];
+if ($('.start .film') && window.hcSeite?.film.length !== 0) {
+  // In WordPress kommen die Szenen aus den Einstellungen: [Datei am PC, Datei am Handy, Anfang, Ende, Tempo, Bildmitte]
+  const pexels = (id, bilder) => ['1920_1080', '1280_720'].map(g => `https://videos.pexels.com/video-files/${id}/${id}-hd_${g}_${bilder}fps.mp4`);
+  const SZENEN = window.hcSeite?.film || [[...pexels('6872081', 25), .6, 5.6, .7, '50% 60%'], [...pexels('6157907', 30), .3, 4.3, .7, '50% 50%'], [...pexels('13643108', 24), 1.6, 4.6, .5, '50% 45%']];
   const BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause');
   let vorn = 0, szene = 0, steht = ruhig;
   const [erster, zweiter] = filme;
   const laden = (v, n) => {
-    const [id, bilder, anfang, , tempo, mitte] = SZENEN[n];
-    v.src = `https://videos.pexels.com/video-files/${id}/${id}-hd_${innerWidth > 860 ? '1920_1080' : '1280_720'}_${bilder}fps.mp4`;
+    const [pc, handy, anfang, , tempo, mitte] = SZENEN[n];
+    v.src = innerWidth > 860 ? pc : handy || pc;
     v.preload = 'auto'; v.playbackRate = v.defaultPlaybackRate = tempo; v.style.objectPosition = innerWidth > 860 ? mitte : '';
     v.addEventListener('loadedmetadata', () => { v.currentTime = anfang; }, { once: true });
   };
@@ -33,7 +35,7 @@ if ($('.start')) {
   if (!steht) laden(zweiter, 1);
   let wechselt = false;
   filme.forEach((v, i) => v.addEventListener('timeupdate', () => {
-    if (i !== vorn || steht || wechselt || v.currentTime < SZENEN[szene][3] - BLENDE) return;
+    if (i !== vorn || steht || wechselt || v.currentTime < Math.min(SZENEN[szene][3] || Infinity, v.duration) - BLENDE) return;
     const neu = filme[1 - i];
     wechselt = true;
     // play() lädt auch dort, wo das Vorladen gesperrt ist. Bis die nächste Szene läuft, bleibt diese stehen
@@ -78,8 +80,8 @@ matchMedia('(min-width: 1241px)').addEventListener('change', e => e.matches && m
 const name = r => r.parentElement.textContent.trim();
 const form = $('form'), nachricht = $('textarea'); let vorschlag = '', zeigeArbeiten;
 const uebernehmen = (leistung, text) => {
-  if (!form.elements.leistung) return; // schon abgeschickt
-  if (leistung) $(`form [value="${leistung}"]`).checked = true;
+  if (!form?.elements.leistung) return; // schon abgeschickt
+  const kreuz = leistung && $(`form [value="${CSS.escape(leistung)}"]`); if (kreuz) kreuz.checked = true;
   zeigeArbeiten();
   if (!text || (nachricht.value && nachricht.value !== vorschlag)) return; // eigenen Text nie überschreiben
   nachricht.value = vorschlag = text;
@@ -88,24 +90,25 @@ const uebernehmen = (leistung, text) => {
 // Veredelungs-Wähler
 if ($('.waehler')) {
   const oben = $('.rad .oben'), unten = $('.rad .unten'), beschreibung = $('.wahl .text'), anfrage = $('[data-anfrage]');
-  $$('.wahl input').forEach(r => {
-    new Image().src = `bilder/felge-${r.value}.webp`;
+  oben.removeAttribute('srcset'); unten.removeAttribute('srcset'); // WordPress ergänzt srcset, das hätte Vorrang vor src
+  const vorrat = $$('.vorrat > div').map(d => [$('img', d), $('p', d).textContent]);
+  $$('.wahl input').forEach((r, i) => {
+    if (!vorrat[i]) return;
+    const [bild, text] = vorrat[i]; new Image().src = bild.src; if (r.checked) { oben.src = unten.src = bild.src; beschreibung.textContent = text; }
     r.addEventListener('change', () => {
       unten.src = oben.src;
-      oben.src = `bilder/felge-${r.value}.webp`; oben.alt = `Felge in der Oberfläche ${name(r)}`;
+      oben.src = bild.src; oben.alt = bild.alt;
       oben.classList.remove('dreht'); void oben.offsetWidth; oben.classList.add('dreht');
-      beschreibung.textContent = r.dataset.text; anfrage.textContent = `${name(r)} anfragen`;
+      beschreibung.textContent = text; anfrage.textContent = `${name(r)} anfragen`;
     });
   });
-  beschreibung.textContent = $('.wahl :checked').dataset.text;
   anfrage.addEventListener('click', () => uebernehmen('Veredelung', `Gewünschte Oberfläche: ${name($('.wahl :checked'))}`));
 }
 
 // Rundgang ums Auto
 if ($('.buehne')) {
-  const buehne = $('.buehne'), wechsel = $('.wechsel'), rundKnopf = $('.buehne .knopf');
+  const buehne = $('.buehne'), wechsel = $('.wechsel'), rundKnopf = $('.buehne .knopf'), termin = rundKnopf.textContent;
   let bildStapel = 0, bildWeg;
-  const wege = new Map($$('header a[href]').map(a => [a.textContent, a.getAttribute('href')]));
   // Das alte Nahbild bleibt liegen, bis das neue geladen ist und es ganz verdeckt, sonst blitzt dazwischen das Auto durch
   const zeigeBild = async b => {
     const alle = $$('.szene'), neu = alle.find(s => s.dataset.b === b.value);
@@ -117,18 +120,12 @@ if ($('.buehne')) {
     neu.style.zIndex = ++bildStapel; neu.classList.add('an'); bildWeg = setTimeout(raeumen, 900);
   };
   const zeigeBereich = b => {
-    const liste = b.dataset.leistungen.split('|'), ganz = b.id === 'b0';
+    const ganz = b.id === 'b0';
     buehne.classList.toggle('nah', !ganz);
     if (!ganz) $('.rahmen').style.setProperty('--ziel', b.dataset.ziel);
     zeigeBild(b);
-    $('.rund-satz').textContent = b.dataset.text;
-    $('.rund-liste').classList.toggle('lang', liste.length > 3);
-    $('.rund-liste').replaceChildren(...liste.map(l => {
-      const li = document.createElement('li');
-      li.append(Object.assign(document.createElement('a'), { textContent: l, href: wege.get(l) }));
-      return li;
-    }));
-    rundKnopf.textContent = ganz ? 'Termin anfragen' : `${b.value} anfragen`;
+    $$('.tafel').forEach(t => t.classList.toggle('an', t.dataset.b === b.value));
+    rundKnopf.textContent = ganz ? termin : `${name(b)} anfragen`;
     wechsel.classList.remove('neu'); void wechsel.offsetWidth; wechsel.classList.add('neu');
   };
   $$('.buehne .reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
@@ -136,7 +133,7 @@ if ($('.buehne')) {
   rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(b.id === 'b0' ? '' : b.value); });
 }
 
-// Anfrage auf einen Blick: Arbeiten im Klappfeld ankreuzen, das Feld nennt die Auswahl. Versendet in der Demo nichts
+// Anfrage auf einen Blick: Arbeiten im Klappfeld ankreuzen, das Feld nennt die Auswahl. Versendet nur in WordPress
 // Impressum, Datenschutz und Fehlerseite haben kein Formular
 if (form) {
   const auswahl = $('.datei input'), feld = $('.arbeiten summary'), haken = $$('[name=leistung]');
@@ -187,9 +184,21 @@ if (form) {
     if (t === 'drop') nimm(e.dataTransfer.files);
   }));
 
+  const TEXTE = window.hcSeite?.texte || {
+    name: 'Bitte tragen Sie Ihren Namen ein.', kontakt: 'Bitte tragen Sie eine Telefonnummer oder E-Mail-Adresse ein.', leistung: 'Bitte wählen Sie etwas aus, auch „Weiß ich noch nicht“ geht.',
+    danke: 'Danke für Ihre Anfrage', danach: 'Demo: Es wurde noch nichts verschickt. Auf der fertigen Seite gehen Ihre Angaben und Fotos an HC-Autokosmetik.' };
+  // Handyfotos vor dem Senden auf 2000 px verkleinern. Was der Browser nicht lesen kann (HEIC), geht im Original raus
+  const kleiner = async f => {
+    try {
+      const b = await createImageBitmap(f), z = Math.min(1, 2000 / Math.max(b.width, b.height)), c = document.createElement('canvas');
+      c.width = b.width * z; c.height = b.height * z; c.getContext('2d').drawImage(b, 0, 0, c.width, c.height);
+      const neu = await new Promise(r => c.toBlob(r, 'image/jpeg', .85));
+      return neu && neu.size < f.size ? new File([neu], f.name.replace(/\.\w+$/, '') + '.jpg', { type: 'image/jpeg' }) : f;
+    } catch { return f; }
+  };
   const PRUEFEN = {
-    name: v => v.length > 1 ? '' : 'Bitte tragen Sie Ihren Namen ein.',
-    kontakt: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || (/^[0-9 +()\/-]+$/.test(v) && v.replace(/\D/g, '').length > 5) ? '' : 'Bitte tragen Sie eine Telefonnummer oder E-Mail-Adresse ein.',
+    name: v => v.length > 1 ? '' : TEXTE.name,
+    kontakt: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || (/^[0-9 +()\/-]+$/.test(v) && v.replace(/\D/g, '').length > 5) ? '' : TEXTE.kontakt,
   };
   const felder = Object.keys(PRUEFEN).map(n => form.elements[n]);
   const falsch = f => { const text = PRUEFEN[f.name](f.value.trim()); f.setAttribute('aria-invalid', !!text); $(`#e-${f.name}`).textContent = text; return !!text; };
@@ -197,12 +206,23 @@ if (form) {
     f.addEventListener('blur', () => f.value && falsch(f));
     f.addEventListener('input', () => f.getAttribute('aria-invalid') === 'true' && falsch(f));
   });
-  form.addEventListener('submit', e => {
-    e.preventDefault();
+  form.addEventListener('submit', async e => {
+    e.preventDefault(); const knopf = $('button.gross', form); if (knopf.disabled) return;
     const fehler = felder.filter(falsch);
-    if (!haken.some(k => k.checked)) { $('#e-leistung').textContent = 'Bitte wählen Sie etwas aus, auch „Weiß ich noch nicht“ geht.'; fehler.unshift(feld); }
+    if (!haken.some(k => k.checked)) { $('#e-leistung').textContent = TEXTE.leistung; fehler.unshift(feld); }
     if (fehler.length) { fehler[0].focus(); return; }
-    const danke = Object.assign(document.createElement('div'), { className: 'danke', tabIndex: -1, innerHTML: '<h3>Danke für Ihre Anfrage</h3><p>Demo: Es wurde noch nichts verschickt. Auf der fertigen Seite gehen Ihre Angaben und Fotos an HC-Autokosmetik.</p>' });
+    if (window.hcSeite) {
+      const vorher = knopf.textContent, daten = new FormData(form);
+      knopf.disabled = true; knopf.textContent = TEXTE.sendet; $('#e-senden').textContent = '';
+      daten.set('action', 'hc_anfrage'); daten.set('seite', location.href); daten.delete('fotos');
+      daten.set('leistung', $('b', feld).textContent); daten.set('wann', $('.zeit b').textContent); // die sichtbaren Namen
+      for (const f of await Promise.all(fotos.map(kleiner))) daten.append('fotos[]', f);
+      const ok = await fetch(window.hcSeite.ajax, { method: 'POST', body: daten }).then(r => r.json()).then(a => a.ok, () => false);
+      knopf.disabled = false; knopf.textContent = vorher;
+      if (!ok) { $('#e-senden').textContent = TEXTE.senden; return; }
+    }
+    const danke = Object.assign(document.createElement('div'), { className: 'danke', tabIndex: -1 });
+    danke.append(Object.assign(document.createElement('h3'), { textContent: TEXTE.danke }), Object.assign(document.createElement('p'), { textContent: TEXTE.danach }));
     form.replaceChildren(danke); danke.focus();
   });
 }
@@ -225,7 +245,7 @@ zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 if ($('.halle')) {
   const halle = $('.halle');
   const gesehen = new IntersectionObserver((l, o) => { if (l.some(e => e.isIntersecting)) { $('.betrieb').classList.add('an'); o.disconnect(); } }, { threshold: .4 });
-  gesehen.observe(halle); gesehen.observe($('.google')); // auch wer schnell am Foto vorbeiwischt, sieht leuchtende Sterne
+  gesehen.observe(halle); if ($('.google')) gesehen.observe($('.google')); // auch wer schnell am Foto vorbeiwischt, sieht leuchtende Sterne
 }
 
 // Effekte mit der Maus: Licht, Neigung, sanftes Scrollen
