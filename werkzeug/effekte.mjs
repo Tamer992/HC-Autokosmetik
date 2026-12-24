@@ -32,9 +32,14 @@ await p.mouse.wheel(0, 950); await p.waitForTimeout(1500);
 const k = await p.evaluate(() => { const s = getComputedStyle(document.querySelector('.kopf'), '::before'); return [s.transform, s.backdropFilter]; });
 assert(k[0].includes('0.79') && k[1].includes('blur'), k.join()); assert.equal((await p.locator('.kopf').boundingBox()).height, h0);
 // Karte neigt sich unter 10 Grad, Kante leuchtet
+await p.locator('.flaeche.b').evaluate(e => scrollTo({ top: e.getBoundingClientRect().top + scrollY - 200, behavior: 'instant' })); await p.waitForTimeout(1300);
 let kr = await p.locator('.flaeche.b').boundingBox();
-await p.mouse.move(kr.x + kr.width - 8, kr.y + 12, { steps: 6 }); await p.waitForTimeout(900);
-const grad = parseFloat((await stil('.flaeche.b', 'rotate')).match(/([\d.]+)deg/)[1]); assert(grad > 3 && grad < 10, 'Neigung ' + grad);
+const neigung = () => p.locator('.flaeche.b').evaluate(e => { const s = getComputedStyle(e).transform; return s === 'none' ? 0 : Math.acos(Math.min(1, new DOMMatrix(s).m33)) * 180 / Math.PI; });
+let grad = 0;
+for (const [x, y0] of [[4, 4], [4, -4], [-4, -4], [-4, 4]]) { // alle Ecken: bleibt ruhig geneigt
+  await p.mouse.move(700, 100); await p.waitForTimeout(500); await p.mouse.move((x > 0 ? kr.x : kr.x + kr.width) + x, (y0 > 0 ? kr.y : kr.y + kr.height) + y0); await p.waitForTimeout(700);
+  grad = await neigung(); assert(grad > 3 && grad < 10, 'Neigung ' + grad); await p.waitForTimeout(150); assert(Math.abs(grad - await neigung()) < .3, 'Kachel zittert');
+}
 await p.screenshot({ path: `${ziel}/e-karte.png` });
 await p.locator('.waehler').evaluate(e => scrollTo({ top: e.offsetTop - 60, behavior: 'instant' })); await p.waitForTimeout(1300);
 // Jede Farbe reagiert auf der ganzen Zeile: Farbpunkt, Name, rechter Rand

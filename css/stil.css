@@ -25,15 +25,15 @@ p { text-wrap: pretty; }
 .sprung { position: fixed; top: -100px; left: 1rem; z-index: 99; background: #fff; color: #000; padding: .8rem 1.2rem; }
 .sprung:focus { top: 1rem; }
 
-/* Knöpfe: rund wie die Felge, feine Lackkante oben. Überfahren ändert nur Farbe und Schatten */
-.knopf { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 46px; padding: 0 1.45rem; border: 0; border-radius: 99px; background: linear-gradient(rgb(255 255 255 / .07), rgb(0 0 0 / .1)) var(--rot); box-shadow: inset 0 1px 0 rgb(255 255 255 / .25), 0 1px 2px rgb(0 0 0 / .3); color: #fff; font: 700 1rem/1 "Sofia Sans", sans-serif; cursor: pointer; white-space: nowrap; transition: transform 160ms var(--aus), background-color 180ms ease, box-shadow 180ms ease; }
+/* Knöpfe: eine Hauptaktion in Rot, alles andere ruhig in Anthrazit. Flach, 12px Rundung wie Felder und Menü */
+.knopf { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 48px; padding: 0 1.4rem; border: 0; border-radius: 12px; background: var(--rot); color: #fff; font: 700 1rem/1 "Sofia Sans", sans-serif; cursor: pointer; white-space: nowrap; transition: transform 160ms var(--aus), background-color 180ms ease; }
 .knopf svg { width: 1.3em; height: 1.3em; flex: none; }
-.knopf.gross { min-height: 56px; padding-inline: 2rem; font-size: 1.06rem; }
-.knopf.linie { background: rgb(255 255 255 / .13); box-shadow: inset 0 1px 0 rgb(255 255 255 / .16); }
+.knopf.gross { min-height: 58px; padding-inline: 1.9rem; font-size: 1.06rem; }
+.knopf.linie { background: #2a2e34; }
 .knopf:active { transform: scale(.97); }
 @media (hover: hover) and (pointer: fine) {
-  .knopf:hover { background-color: #e3101b; box-shadow: inset 0 1px 0 rgb(255 255 255 / .3), 0 8px 20px rgb(0 0 0 / .32); }
-  .knopf.linie:hover { background: rgb(255 255 255 / .22); box-shadow: inset 0 1px 0 rgb(255 255 255 / .24); }
+  .knopf:hover { background: var(--rot-tief); }
+  .knopf.linie:hover { background: #3a4048; }
 }
 
 /* Kopf */
@@ -48,26 +48,31 @@ p { text-wrap: pretty; }
 .kopf.fest:not(:has(.burger[aria-expanded=true]))::before { transform: scaleY(.79); background: rgb(13 14 16 / .86); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4); }
 .kopf.fest:not(:has(.burger[aria-expanded=true])) .rand { transform: translateY(calc(var(--kopf) * -.105)); }
 .kopf.fest:not(:has(.burger[aria-expanded=true])) .logo { transform: scale(.88); }
-.kopf.fest .klapp { top: calc(100% - 8px); }
+.kopf.fest .klapp { top: calc(100% - 18px); }
 .kopf .rand { display: flex; align-items: center; gap: 2rem; height: var(--kopf); }
 .logo { flex: none; transform-origin: left; transition: transform 300ms var(--aus); }
 .logo img { width: clamp(190px, 17vw, 272px); height: auto; transition: transform 500ms var(--aus); }
 .kopf nav { margin-left: auto; }
-.menue { display: flex; gap: clamp(1rem, 1.9vw, 2.2rem); font-weight: 600; }
-.menue > li > a { display: flex; align-items: center; height: var(--kopf); transition: color 180ms ease; }
+.menue { display: flex; gap: .2rem; font-weight: 600; }
+.menue > li { display: flex; align-items: center; height: var(--kopf); }
+/* Alle Punkte bleiben immer weiß. Der gewählte bekommt eine ruhige Fläche, offen und beim Überfahren gleich */
+.menue > li > a { display: flex; align-items: center; gap: .5rem; min-height: 44px; padding: 0 .95rem; border-radius: 10px; transition: background-color 160ms ease; }
+.hat > a::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid; border-width: 0 2px 2px 0; opacity: .75; transform: rotate(45deg); transition: transform 200ms var(--aus); }
 .hat { position: relative; }
-.klapp { position: absolute; top: 100%; left: -1.6rem; background: var(--weiss); color: var(--text); padding: 1.3rem 1.6rem; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity 160ms ease, transform 200ms var(--aus), visibility 0s 160ms; border-radius: 14px; box-shadow: 0 18px 40px rgb(0 0 0 / .3); }
+.klapp { position: absolute; top: calc(100% - 12px); left: 0; background: #1b1e22; color: #fff; padding: .7rem; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity 140ms ease 90ms, transform 200ms var(--aus) 90ms, visibility 0s 230ms; border: 1px solid #33383f; border-radius: 14px; box-shadow: 0 22px 50px rgb(0 0 0 / .45); }
 .klapp ul { width: max-content; }
-.klapp.breit { left: auto; right: -12rem; }
-.klapp.breit ul { columns: 3; column-gap: 2.6rem; }
-.klapp a { display: block; padding: .38rem 0; font-weight: 400; white-space: nowrap; transition: color 150ms ease; }
+.klapp.breit { left: auto; right: -13rem; display: grid; grid-template-columns: repeat(4, max-content); gap: .6rem; padding: 1.1rem .9rem 1rem; }
+.klapp b { display: block; padding: 0 .75rem .3rem; font: 800 1.25rem/1.2 var(--titel); }
+.klapp ul + b { margin-top: 1.1rem; }
+.klapp a { display: flex; align-items: center; min-height: 38px; padding: 0 .75rem; border-radius: 8px; font-weight: 400; color: #e3e6e9; white-space: nowrap; transition: background-color 140ms ease; }
 .hat:focus-within .klapp { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
+.hat:focus-within > a { background: #2a2e34; }
 @media (hover: hover) and (pointer: fine) {
   .leiste a:hover { color: #fff; }
   .logo:hover img { transform: translateX(5px) skewX(-3deg); }
-  .menue:hover > li:not(:hover) > a { color: #8d949c; }
+  .menue > li:hover > a { background: #2a2e34; } .hat:hover > a::after { transform: translateY(3px) rotate(225deg); }
   .hat:hover .klapp { opacity: 1; visibility: visible; transform: none; transition-delay: 0s; }
-  .klapp a:hover { color: var(--rot); }
+  .klapp a:hover { background: #33383f; color: #fff; }
 }
 .burger { display: none; width: 48px; height: 48px; margin-right: -10px; background: none; border: 0; color: #fff; position: relative; cursor: pointer; }
 .burger i { position: absolute; left: 11px; right: 11px; top: 50%; height: 2.5px; margin-top: -1px; background: currentColor; transition: transform 260ms var(--aus), opacity 150ms ease; }
@@ -110,15 +115,15 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .hell > .rand, .index > .rand { padding-block: clamp(4rem, 8vw, 8.5rem); }
 .kopfzeile { display: grid; grid-template-columns: 7fr 5fr; gap: 2rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3.8rem); }
 .kopfzeile p { max-width: 40em; color: var(--leise); font-size: 1.12rem; }
-.flaechen { display: grid; grid-template-columns: 5fr 7fr; grid-template-rows: repeat(2, clamp(260px, 25vw, 470px)); gap: 14px; }
+.flaechen { display: grid; grid-template-columns: 7fr 5fr; grid-template-rows: repeat(2, clamp(260px, 25vw, 470px)); gap: 14px; }
 .flaeche { position: relative; overflow: hidden; background: var(--schwarz); color: #fff; }
 .flaeche.a { grid-row: span 2; }
 .flaeche img { width: 100%; height: 100%; object-fit: cover; transition: transform 900ms var(--aus); }
-.flaeche.a img { object-position: 60% 50%; } .flaeche.b img { object-position: 50% 24%; } .flaeche.c img { object-position: 50% 45%; }
+.flaeche.a img { object-position: 62% 50%; } .flaeche.b img { object-position: 60% 50%; } .flaeche.c img { object-position: 50% 24%; }
 .flaeche span { position: absolute; left: 0; bottom: 0; background: var(--schwarz); padding: 1.15rem 2.6rem 1.2rem 1.5rem; max-width: 92%; clip-path: polygon(0 0, calc(100% - 26px) 0, 100% 100%, 0 100%); transition: background-color 250ms ease; }
 .flaeche b { display: block; font: 800 clamp(1.7rem, 2.3vw, 2.5rem)/1.05 var(--titel); }
 .flaeche em { font-style: normal; color: var(--auf-dunkel); font-size: 1rem; line-height: 1.4; display: block; margin-top: .3rem; transition: color 250ms ease; }
-.flaeche:active { transform: scale(.99); }
+.flaeche:active { scale: .99; }
 @media (hover: hover) and (pointer: fine) { .flaeche:hover img { transform: scale(1.045); } .flaeche:hover span { background: var(--rot); } .flaeche:hover em { color: #fff; } }
 
 /* Veredelungs-Wähler: neue Oberfläche läuft in einer Umdrehung ein */
@@ -144,43 +149,37 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .text { margin: 1.4rem 0 1.6rem; min-height: 5em; max-width: 34em; color: #e3e6e9; }
 .wahl small { display: block; margin-top: 1rem; color: #969da5; font-size: .92rem; }
 
-/* Ablauf: Kamerafahrt an vier Rädern vorbei. --u läuft beim Scrollen von 0 bis 3, alle Abstände hängen am Raddurchmesser --d */
-.ablauf { background: var(--tief); color: #fff; --d: min(40vw, 64svh); --x: 75%; --versatz: -.7; }
-.buehne { position: relative; overflow: hidden; min-height: 100svh; display: flex; align-items: center; padding-block: calc(var(--kopf) + 1.5rem) 3rem; }
-.tiefe { position: absolute; inset: 0; perspective: calc(var(--d) * 2.1); perspective-origin: 56% 40%; }
-.welt { position: absolute; left: var(--x); top: 52%; width: 0; height: 0; transform-style: preserve-3d; transform: translate3d(calc(var(--u, 0) * var(--versatz) * var(--d) * -1), 0, calc(var(--u, 0) * var(--d) * 1.7)); }
-.rad3d { position: absolute; width: var(--d); height: var(--d); left: calc(var(--d) / -2); top: calc(var(--d) / -2); transform-style: preserve-3d; transform: translate3d(calc(var(--i) * var(--versatz) * var(--d)), 0, calc(var(--i) * var(--d) * -1.7)) rotateY(24deg); }
-/* Sieben Scheiben hintereinander geben dem Reifen seine Breite */
-.rad3d i { position: absolute; inset: 0; border-radius: 50%; background: #0b0c0e; box-shadow: inset 0 0 0 2px #1b1e22; }
-.rad3d i:nth-child(1) { transform: translateZ(calc(var(--d) * -.24)); } .rad3d i:nth-child(2) { transform: translateZ(calc(var(--d) * -.2)); }
-.rad3d i:nth-child(3) { transform: translateZ(calc(var(--d) * -.16)); } .rad3d i:nth-child(4) { transform: translateZ(calc(var(--d) * -.12)); }
-.rad3d i:nth-child(5) { transform: translateZ(calc(var(--d) * -.08)); } .rad3d i:nth-child(6) { transform: translateZ(calc(var(--d) * -.04)); }
-.rad3d i:nth-child(7) { background: radial-gradient(closest-side, #08090a 80%, #1d2024 82%, #15171a 88%, #23272b 90%, #121417 96%, #2b2f34); }
-.rad3d img { position: absolute; inset: 4.4%; width: 91.2%; max-width: none; height: auto; clip-path: circle(45.4% at 49.6% 50.7%); transform-origin: 49.6% 50.7%; transform: translateZ(1px) rotate(calc(var(--u, 0) * -120deg + var(--i) * 40deg)); filter: brightness(var(--hell, 1)); }
-.rad3d:last-child::before { content: ""; position: absolute; inset: -55%; transform: translateZ(calc(var(--d) * -.4)); background: radial-gradient(closest-side, rgb(217 10 20 / .62), transparent); }
-.boden { position: absolute; width: calc(var(--d) * 4); height: calc(var(--d) * 4); left: calc(var(--d) * -2); top: calc(var(--d) * -2); will-change: transform; transform: translate3d(calc(3 * var(--versatz) * var(--d)), calc(var(--d) * .51), calc(var(--d) * -5.1)) rotateX(90deg) scale(2.25); background: repeating-radial-gradient(circle, transparent 0 17px, rgb(255 255 255 / .2) 17px 18px); -webkit-mask: radial-gradient(closest-side, #000, transparent); mask: radial-gradient(closest-side, #000, transparent); }
-.buehne::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, var(--tief) 12%, rgb(8 9 10 / .7) 30%, transparent 44%); }
-.buehne .rand { position: relative; z-index: 2; width: 100%; }
-.ablauf h2 { max-width: 7em; }
-.ablauf ol { margin-top: 2.6rem; max-width: 27rem; display: grid; gap: 1.6rem; }
-.ablauf h3 { font: 800 clamp(1.75rem, 2.3vw, 2.5rem)/1.08 var(--titel); }
-.ablauf li p { margin-top: .7rem; font-size: 1.15rem; color: var(--auf-dunkel); }
-/* Mit Fahrt: Bühne bleibt stehen, die Schritte wechseln sich ab */
-.fahrt { height: 420svh; }
-.fahrt .buehne { position: sticky; top: 0; height: 100svh; }
-.fahrt ol { gap: 0; }
-.fahrt li { grid-area: 1 / 1; opacity: 0; transform: translateY(18px); transition: opacity 180ms ease, transform 180ms ease; }
-.fahrt li.dran { opacity: 1; transform: none; transition: opacity 420ms var(--aus) 120ms, transform 520ms var(--aus) 120ms; }
-.fahrt li.war { transform: translateY(-18px); }
 
-/* Fahrzeug */
-.fahrzeug { display: grid; grid-template-columns: 8fr 5fr; grid-template-rows: auto auto; }
-.fahrzeug .gross { grid-row: span 2; } .fahrzeug img { width: 100%; height: 100%; object-fit: cover; }
-.fahrzeug .gross { min-height: 640px; max-height: 1000px; } .fahrzeug .klein { height: clamp(260px, 24vw, 440px); }
-.fahrzeug-text { padding: clamp(3rem, 5vw, 5.5rem) var(--seite) clamp(2.5rem, 4vw, 4rem) clamp(1.5rem, 4vw, 4.5rem); }
-.fahrzeug-text p { color: var(--leise); margin-top: 1.2rem; max-width: 34em; }
-.pfeil { display: inline-block; margin-top: 1.8rem; padding: .6rem 0; font-weight: 700; text-decoration: underline; text-decoration-color: var(--rot); text-decoration-thickness: 2px; text-underline-offset: 7px; transition: color 180ms ease; }
-@media (hover: hover) and (pointer: fine) { .pfeil:hover { color: var(--rot); } }
+/* Rundgang: Kamera fährt am ganzen Auto auf die Stelle zu, dann öffnet sich das Nahbild */
+.rundgang { background: var(--tief); color: #fff; }
+.buehne { position: relative; overflow: hidden; }
+.bilder { position: absolute; inset: 0; overflow: hidden; container-type: size; }
+/* Rahmen deckt die Bühne im festen Verhältnis 16:9, damit die Punkte immer auf derselben Stelle am Auto sitzen */
+.rahmen { position: absolute; left: 50%; bottom: 0; width: max(100cqw, 177.8cqh); aspect-ratio: 16/9; translate: -50% 0; transform-origin: var(--ziel, 50% 50%); transition: transform 900ms cubic-bezier(.6, 0, .2, 1); }
+.rahmen img, .szene { width: 100%; height: 100%; object-fit: cover; }
+.nah .rahmen { transform: scale(2.3); }
+.szene { position: absolute; inset: 0; pointer-events: none; opacity: 0; transform: scale(1.12); transition: opacity 380ms ease, transform 1100ms var(--aus); }
+.szene.an { opacity: 1; transform: none; transition: opacity 520ms ease 260ms, transform 1300ms var(--aus) 200ms; }
+.punkte label { position: absolute; width: 44px; height: 44px; margin: -22px; display: grid; place-items: center; cursor: pointer; transition: opacity 200ms ease; }
+.punkte label::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 6px rgb(255 255 255 / .25); transition: transform 200ms var(--aus); }
+.punkte span { position: absolute; bottom: 100%; padding: .35rem .7rem; border-radius: 8px; background: var(--schwarz); font-weight: 600; white-space: nowrap; opacity: 0; transform: translateY(4px); transition: opacity 150ms ease, transform 180ms var(--aus); pointer-events: none; }
+.nah .punkte { opacity: 0; visibility: hidden; }
+.buehne::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgb(8 9 10 / .82), rgb(8 9 10 / .5) 32%, transparent 56%), linear-gradient(0deg, rgb(8 9 10 / .85), transparent 30%); }
+.buehne .rand { position: relative; z-index: 1; min-height: clamp(660px, 92svh, 1080px); display: flex; flex-direction: column; justify-content: space-between; gap: 2rem; padding-block: clamp(3.5rem, 6vw, 6rem) 2.2rem; pointer-events: none; }
+.buehne .knopf, .reiter label { pointer-events: auto; }
+.rund-text { max-width: 31rem; }
+.wechsel { min-height: 13rem; padding-block: 1.2rem 1.5rem; }
+.rund-satz { font-size: 1.2rem; }
+.rund-liste { margin-top: 1rem; font-weight: 700; line-height: 1.7; }
+.rund-liste.lang { columns: 2; column-gap: 1.6rem; }
+.wechsel.neu > * { animation: auf 420ms var(--aus) backwards; } .wechsel.neu > * + * { animation-delay: 60ms; }
+.reiter { display: flex; flex-wrap: wrap; gap: .4rem; }
+.reiter input { position: absolute; opacity: 0; }
+.reiter span { display: flex; align-items: center; min-height: 48px; padding: 0 1.15rem; border-radius: 12px; background: #1b1e22; font-weight: 600; cursor: pointer; transition: background-color 160ms ease, color 160ms ease, transform 160ms var(--aus); }
+.reiter :checked + span { background: #fff; color: var(--schwarz); }
+.reiter :focus-visible + span { outline: 2px solid #fff; outline-offset: 3px; }
+.reiter label:active span { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .reiter input:not(:checked) + span:hover { background: #343a41; } .punkte label:hover::before { transform: scale(1.25); } .punkte label:hover span { opacity: 1; transform: none; } }
 
 /* Betrieb */
 .betrieb .rand { display: grid; grid-template-columns: 4fr 7fr; gap: clamp(2rem, 7vw, 8rem); align-items: center; }
@@ -220,7 +219,7 @@ form [aria-invalid=true] { border-color: #ff5a5f !important; }
 ::placeholder { color: #a4abb2; opacity: 1; }
 .chips { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .7rem; }
 .chips input { position: absolute; opacity: 0; }
-.chips span { display: flex; align-items: center; min-height: 48px; padding: 0 1.25rem; border: 1px solid #6b727a; border-radius: 99px; cursor: pointer; transition: background-color 180ms ease, border-color 180ms ease, transform 160ms var(--aus); }
+.chips span { display: flex; align-items: center; min-height: 48px; padding: 0 1.15rem; border: 1px solid #6b727a; border-radius: 12px; cursor: pointer; transition: background-color 180ms ease, border-color 180ms ease, transform 160ms var(--aus); }
 .chips :checked + span { background: #fff; color: var(--schwarz); border-color: #fff; } .chips span:active { transform: scale(.97); }
 .chips :focus-visible + span { outline: 2px solid var(--rot); outline-offset: 3px; }
 .datei { border: 1px dashed #6b727a; border-radius: 12px; padding: 1rem 1.15rem; cursor: pointer; } .datei input { position: absolute; opacity: 0; width: 1px; } .datei span { display: block; font-weight: 400; color: #a4abb2; }
@@ -255,8 +254,8 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
 .licht { position: relative; }
 .licht::after { content: ""; position: absolute; inset: 0; padding: 2px; pointer-events: none; background: radial-gradient(300px circle at var(--lx, -999px) var(--ly, -999px), #fff, transparent); -webkit-mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
 .strahl { background-image: radial-gradient(520px circle at var(--lx, -999px) var(--ly, -999px), rgb(255 255 255 / .07), transparent); }
-.flaechen { perspective: 1400px; }
-.js .flaeche.zeig.da { transition: opacity 900ms var(--aus), transform 900ms var(--aus), rotate 400ms var(--aus); }
+.js .flaeche.zeig.da { transition: opacity 900ms var(--aus), transform 900ms var(--aus); }
+.js .flaeche.zeig.kippt { transition: transform 400ms var(--aus); }
 @media (min-width: 861px) { .spalten { gap: 14px; } .spalten details { border: 1px solid var(--linie-d); padding: 1.5rem 1.5rem 1.7rem; } }
 @media (hover: hover) and (pointer: fine) { .hoch:hover::after { translate: 0 -3px; } }
 
@@ -271,15 +270,14 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .film::after { background: linear-gradient(0deg, var(--tief) 2%, rgb(8 9 10 / .5) 45%, transparent 75%); }
   .start-in { padding-block: clamp(3rem, 9svh, 8rem) 4.7rem; } h1 span { font-size: 1.1rem; margin-top: .7rem; } .start p { font-size: 1.04rem; margin: 1rem 0 1.3rem; }
   h1 strong { font-size: clamp(2.4rem, 12.6vw, 5rem); } .knoepfe { gap: .6rem; } .knoepfe .knopf { flex: 1 1 auto; padding-inline: .8rem; font-size: 1rem; } .pause { right: auto; left: 0; bottom: .2rem; text-decoration: underline; text-underline-offset: 5px; font-size: .88rem; padding-inline: var(--seite); background: none; }
-  .kopfzeile, .waehler .rand, .betrieb .rand, .fragen .rand, .kontakt .rand, .spalten, .fahrzeug { grid-template-columns: 1fr; }
+  .kopfzeile, .waehler .rand, .betrieb .rand, .fragen .rand, .kontakt .rand, .spalten { grid-template-columns: 1fr; }
   .flaechen { grid-template-columns: 1fr; grid-template-rows: 420px 280px 280px; margin-inline: calc(var(--seite) * -1); gap: 8px; } .flaeche.a { grid-row: auto; }
   .rad { margin: 0 -8%; } .wahl fieldset { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; } .wahl label { font-size: 1.25rem; gap: .7rem; } .wahl i { width: 26px; height: 26px; } .wahl label:nth-of-type(5) { border-bottom: 1px solid var(--linie-d); }
   .fragen .rand { gap: 2rem; }
-  .ablauf { --d: min(74vw, 40svh); --x: 60%; --versatz: -.5; } .tiefe { perspective-origin: 45% 30%; } .welt { top: 34%; }
-  .buehne { align-items: flex-end; padding-bottom: calc(150px + env(safe-area-inset-bottom)); }
-  .buehne::before { background: linear-gradient(0deg, var(--tief) 34%, rgb(8 9 10 / .7) 48%, transparent 66%); }
-  .ablauf ol { margin-top: 1.1rem; } .ablauf li p { font-size: 1.04rem; margin-top: .4rem; max-width: calc(100% - 3.6rem); } .fahrt { height: 380svh; }
-  .fahrzeug .gross { min-height: 0; height: 300px; grid-row: auto; } .fahrzeug-text { padding: 3rem var(--seite); }
+  .bilder { height: 66vw; inset: 0 0 auto; } .buehne::after { height: 66vw; inset: 0 0 auto; background: linear-gradient(0deg, var(--tief), transparent 34%); }
+  .buehne .rand { min-height: 0; justify-content: flex-start; gap: 0; padding-block: calc(66vw + .6rem) 3.5rem; } .rund-text { display: contents; }
+  .reiter { order: 1; margin-top: 1.2rem; } .wechsel { order: 2; min-height: 14rem; max-width: calc(100% - 3.6rem); } .rund-liste.lang { columns: 1; } .buehne .knopf { order: 3; }
+  .reiter span { min-height: 44px; padding: 0 .9rem; } .rund-satz { font-size: 1.08rem; }
   .betrieb figure { aspect-ratio: 4/3; }
   .spalten { gap: 0; } .spalten h3 { border: 0; margin: 0; padding: 0; } .spalten details { border-bottom: 1px solid var(--linie-d); } .spalten details ul { padding-bottom: 1rem; }
   .spalten summary { display: flex; justify-content: space-between; align-items: center; min-height: 64px; cursor: pointer; padding-right: 6px; }
@@ -292,12 +290,12 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
 }
 /* Am Handy übernimmt das mitlaufende Symbol, der zweite WhatsApp-Knopf läge direkt darunter */
 @media (max-width: 480px) { .knoepfe .linie { display: none; } .zwei, .spalten details:last-child ul { grid-template-columns: 1fr; columns: 1; } form .knopf { justify-self: stretch; } }
-@media (max-height: 499px) and (orientation: landscape) { .ablauf { --d: 34vw; --x: 80%; --versatz: -.45; } .ablauf ol { max-width: 46vw; } .tiefe { perspective-origin: 70% 40%; } .buehne::before { background: linear-gradient(90deg, var(--tief) 40%, transparent 62%); } }
 @media (min-width: 861px) and (max-width: 1240px) { .start p { max-width: 25em; } }
 @media (min-width: 861px) and (orientation: portrait) { .start { min-height: 0; aspect-ratio: 1.15; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .auf, .js .zeig, .js .zeig.da { animation: none; transition: opacity 200ms ease; transform: none; opacity: 1; }
   .kopf::before, .kopf .rand, .logo, .hoch { transition: none; }
-  .rad .oben.dreht { animation: none; } .flaeche img, .logo img { transition: none; }
+  .rad .oben.dreht { animation: none; } .flaeche img, .logo img, .rahmen { transition: none; } .nah .rahmen { transform: none; }
+  .szene, .szene.an { transform: none; transition: opacity 200ms ease; } .wechsel.neu > * { animation: none; }
 }

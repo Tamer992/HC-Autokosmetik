@@ -1,0 +1,34 @@
+// Prüft Menü und Rundgang ums Auto. Aufruf: node werkzeug/rundgang.mjs <Zielordner>, Vorschau muss auf Port 8880 laufen
+import { createRequire } from 'node:module';
+import assert from 'node:assert';
+const { chromium } = createRequire('C:/Users/TK/Desktop/Kunden/MM-Cleaner/node_modules/')('playwright-core');
+const ziel = process.argv[2], b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
+const namen = ['Wäsche', 'Lack', 'Versiegelung', 'Dellen und Kratzer', 'Scheiben', 'Innenraum', 'Leder'];
+await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
+  const p = await b.newPage({ viewport: { width: w, height: h }, isMobile: w < 500, hasTouch: w < 500 }), fehler = [];
+  p.on('pageerror', e => fehler.push(e.message)); await p.goto('http://127.0.0.1:8880/'); await p.waitForTimeout(1500);
+  if (w > 500) { // Menü: alle Punkte bleiben weiß, egal wo die Maus steht
+    for (const n of [1, 2, 3, 4, 5]) {
+      await p.hover(`.menue > li:nth-child(${n}) > a`); await p.waitForTimeout(400);
+      assert.deepEqual(await p.$$eval('.menue > li > a', l => [...new Set(l.map(a => getComputedStyle(a).color))]), ['rgb(255, 255, 255)']);
+      if (n === 3) { const k = await p.locator('.klapp.breit').boundingBox(); assert(k.x >= 0 && k.x + k.width <= w, 'Menü ragt hinaus'); }
+      if (n === 1 || n === 3) await p.screenshot({ path: `${ziel}/r-menue${n}.png` });
+    }
+    await p.mouse.move(5, 700);
+  }
+  await p.locator('.buehne').evaluate(e => scrollTo({ top: e.getBoundingClientRect().top + scrollY - (innerWidth > 500 ? 60 : 50), behavior: 'instant' })); await p.waitForTimeout(1500);
+  await p.screenshot({ path: `${ziel}/r-${w}-0.png` });
+  for (const [i, n] of namen.entries()) {
+    await p.locator('.reiter label').nth(i + 1).click(); await p.waitForTimeout(1700);
+    assert.equal(await p.locator('.szene.an').getAttribute('data-b'), n); assert((await p.textContent('.buehne .knopf')).startsWith(n));
+    assert(await p.locator('.szene.an').evaluate(e => e.naturalWidth > 0), 'Bild fehlt: ' + n);
+    const ueber = await p.evaluate(() => document.querySelector('.rund-liste').getBoundingClientRect().bottom - document.querySelector('.buehne .knopf').getBoundingClientRect().top);
+    assert(ueber < 0, 'Text läuft in den Knopf: ' + n); await p.screenshot({ path: `${ziel}/r-${w}-${i + 1}.png` });
+  }
+  await p.locator('.reiter label').first().click(); await p.waitForTimeout(1200);
+  await p.locator('.punkte label[for=b6]').click(); assert.equal(await p.inputValue('.reiter :checked'), 'Innenraum');
+  await p.click('.buehne .knopf'); await p.waitForTimeout(900);
+  assert.equal(await p.inputValue('textarea'), 'Es geht um: Innenraum'); assert(await p.isChecked('form [value=Innenraum]'));
+  assert.deepEqual(fehler, []); console.log(w, 'Rundgang ok'); await p.close();
+}));
+await b.close();

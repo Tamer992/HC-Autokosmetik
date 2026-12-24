@@ -2,26 +2,37 @@ const $ = (s, w = document) => w.querySelector(s), $$ = (s, w = document) => [..
 const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.documentElement.classList.add('js');
 
-// Film: zwei Ebenen blenden ineinander über, so entsteht eine Schleife ohne Sprung
-const FILM = 'https://videos.pexels.com/video-files/13643108/13643108-hd_';
-const ANFANG = 1.6, ENDE = 4.6, BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause');
-let vorn = 0, steht = ruhig;
+// Film: Auto, Innenraum, Felge. Zwei Ebenen blenden ineinander über, die hintere lädt schon die nächste Szene
+const SZENEN = [['6872081', 25, .6, 5.6, .7, '50% 60%'], ['6157907', 30, .3, 4.3, .7, '50% 50%'], ['13643108', 24, 1.6, 4.6, .5, '50% 45%']];
+const BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause');
+let vorn = 0, szene = 0, steht = ruhig;
 const [erster, zweiter] = filme;
-filme.forEach(v => { v.src = FILM + (innerWidth > 860 ? '1920_1080' : '1280_720') + '_24fps.mp4'; v.playbackRate = v.defaultPlaybackRate = 0.5; v.addEventListener('loadedmetadata', () => { v.currentTime = ANFANG; }, { once: true }); });
+const laden = (v, n) => {
+  const [id, bilder, anfang, , tempo, mitte] = SZENEN[n];
+  v.src = `https://videos.pexels.com/video-files/${id}/${id}-hd_${innerWidth > 860 ? '1920_1080' : '1280_720'}_${bilder}fps.mp4`;
+  v.preload = 'auto'; v.playbackRate = v.defaultPlaybackRate = tempo; v.style.objectPosition = innerWidth > 860 ? mitte : '';
+  v.addEventListener('loadedmetadata', () => { v.currentTime = anfang; }, { once: true });
+};
+laden(erster, 0);
+if (!steht) laden(zweiter, 1);
+let wechselt = false;
 filme.forEach((v, i) => v.addEventListener('timeupdate', () => {
-  if (i !== vorn || steht || v.currentTime < ENDE - BLENDE) return;
+  if (i !== vorn || steht || wechselt || v.currentTime < SZENEN[szene][3] - BLENDE) return;
   const neu = filme[1 - i];
-  vorn = 1 - i;
-  neu.currentTime = ANFANG;
-  neu.play().catch(() => {});
-  zweiter.classList.toggle('an', neu === zweiter);
-  setTimeout(() => { if (filme[vorn] !== v) v.pause(); }, 1100);
+  wechselt = true;
+  // play() lädt auch dort, wo das Vorladen gesperrt ist. Bis die nächste Szene läuft, bleibt diese stehen
+  neu.play().then(() => {
+    if (steht) { neu.pause(); wechselt = false; return; }
+    vorn = 1 - i; szene = (szene + 1) % SZENEN.length;
+    zweiter.classList.toggle('an', neu === zweiter);
+    setTimeout(() => { laden(v, (szene + 1) % SZENEN.length); wechselt = false; }, 1100);
+  }, () => { wechselt = false; });
 }));
 const filmZustand = () => {
   pause.textContent = steht ? 'Film abspielen' : 'Film anhalten';
   steht ? filme.forEach(v => v.pause()) : filme[vorn].play().catch(() => {});
 };
-pause.addEventListener('click', () => { steht = !steht; filmZustand(); });
+pause.addEventListener('click', () => { steht = !steht; if (!steht && !zweiter.src) laden(zweiter, 1); filmZustand(); });
 filmZustand();
 new IntersectionObserver(([e]) => { if (!steht) e.isIntersecting ? filme[vorn].play().catch(() => {}) : filme.forEach(v => v.pause()); }).observe($('.start'));
 
@@ -63,36 +74,30 @@ $$('.wahl input').forEach(r => {
   });
 });
 beschreibung.textContent = $('.wahl :checked').dataset.text;
-anfrage.addEventListener('click', () => {
-  $('[value=Veredelung]').checked = true;
+const uebernehmen = (bereich, text) => {
+  $(`form [value=${bereich}]`).checked = true;
   if (nachricht.value && nachricht.value !== vorschlag) return; // eigenen Text nie überschreiben
-  nachricht.value = vorschlag = `Gewünschte Oberfläche: ${name($('.wahl :checked'))}`;
-});
+  nachricht.value = vorschlag = text;
+};
+anfrage.addEventListener('click', () => uebernehmen('Veredelung', `Gewünschte Oberfläche: ${name($('.wahl :checked'))}`));
 
-// Ablauf: Scrollweg in Fahrt durch die Tiefe übersetzen, an jedem Rad kurz halten
-const ablauf = $('.ablauf'), welt = $('.welt'), schritte = $$('.ablauf li'), raeder = $$('.rad3d');
-const licht3d = u => raeder.forEach((r, i) => {
-  const vor = i - u; // Abstand zur Kamera in Rädern, negativ heißt vorbeigefahren
-  r.style.opacity = Math.max(0, Math.min(1, 1 + (vor + .25) * 2.2));
-  r.style.visibility = vor < -.75 ? 'hidden' : '';
-  r.style.setProperty('--hell', Math.max(i === 3 ? .85 : .4, 1 - Math.max(0, vor) * .4).toFixed(3));
-});
-licht3d(0);
-if (!ruhig) {
-  const hoch = matchMedia('(min-height: 500px)'); // auf quer gehaltenen Handys stehen alle Schritte untereinander
-  const fahren = () => {
-    ablauf.classList.toggle('fahrt', hoch.matches);
-    if (!hoch.matches) { welt.style.setProperty('--u', 0); licht3d(0); return; }
-    const r = ablauf.getBoundingClientRect();
-    if (r.bottom < 0 || r.top > innerHeight) return;
-    const p = Math.max(0, Math.min(1, -r.top / (r.height - innerHeight))) * 3.7, n = Math.min(3, Math.floor(p));
-    const f = n === 3 ? 0 : Math.max(0, Math.min(1, (p - n - .3) / .7)), u = n + f * f * (3 - 2 * f);
-    welt.style.setProperty('--u', u.toFixed(4)); licht3d(u);
-    schritte.forEach((s, i) => { s.classList.toggle('dran', i === Math.round(u)); s.classList.toggle('war', i < Math.round(u)); });
-  };
-  addEventListener('scroll', fahren, { passive: true }); addEventListener('resize', fahren); fahren();
-  schritte[0].classList.add('dran');
-}
+// Rundgang ums Auto
+const buehne = $('.buehne'), wechsel = $('.wechsel'), rundKnopf = $('.buehne .knopf');
+const IM_FORMULAR = { Lack: 'Lack', Versiegelung: 'Lack', 'Dellen und Kratzer': 'Lack', Innenraum: 'Innenraum', Leder: 'Innenraum' };
+const zeigeBereich = b => {
+  const liste = b.dataset.leistungen.split('|'), ganz = b.id === 'b0';
+  buehne.classList.toggle('nah', !ganz);
+  if (!ganz) $('.rahmen').style.setProperty('--ziel', b.dataset.ziel);
+  $$('.szene').forEach(s => s.classList.toggle('an', s.dataset.b === b.value));
+  $('.rund-satz').textContent = b.dataset.text;
+  $('.rund-liste').classList.toggle('lang', liste.length > 3);
+  $('.rund-liste').replaceChildren(...liste.map(l => Object.assign(document.createElement('li'), { textContent: l })));
+  rundKnopf.textContent = ganz ? 'Termin anfragen' : `${b.value} anfragen`;
+  wechsel.classList.remove('neu'); void wechsel.offsetWidth; wechsel.classList.add('neu');
+};
+$$('.reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
+zeigeBereich($('.reiter :checked'));
+rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(IM_FORMULAR[b.value] || 'Fahrzeug', b.id === 'b0' ? '' : `Es geht um: ${b.value}`); });
 
 // Formular: prüft Pflichtfelder, versendet in der Demo nichts
 const form = $('form');
@@ -111,7 +116,7 @@ klappen(); schmal.addEventListener('change', klappen);
 listen.forEach(d => $('summary', d).addEventListener('click', e => { if (!schmal.matches) e.preventDefault(); }));
 
 // Einblenden beim Scrollen
-const zeigen = $$('.kopfzeile, .flaeche, .rad, .wahl, .index h2, .fragen h2, .fragen details, .fahrzeug-text, .betrieb .rand > *, .spalten, .wege, form');
+const zeigen = $$('.kopfzeile, .flaeche, .rad, .wahl, .index h2, .fragen h2, .fragen details, .betrieb .rand > *, .spalten, .wege, form');
 const io = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .05 });
 zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 
@@ -140,9 +145,10 @@ if (!ruhig && matchMedia('(hover: hover) and (pointer: fine)').matches) {
   karten.forEach(k => {
     k.addEventListener('pointermove', e => {
       const r = k.getBoundingClientRect(), qx = (e.clientX - r.left) / r.width - .5, qy = (e.clientY - r.top) / r.height - .5;
-      k.style.rotate = `${-qy} ${qx} 0 ${Math.hypot(qx, qy) * 9}deg`; // höchstens 6,4 Grad in der Ecke
+      // die Ecke unter der Maus kommt nach vorn, sonst kippt sie am Rand unter der Maus weg und die Kachel zittert. Höchstens 6,4 Grad
+      k.style.transform = `perspective(1400px) rotate3d(${qy}, ${-qx}, 0, ${Math.hypot(qx, qy) * 9}deg)`; k.classList.add('kippt');
     });
-    k.addEventListener('pointerleave', () => { k.style.rotate = ''; });
+    k.addEventListener('pointerleave', () => { k.style.transform = ''; k.classList.remove('kippt'); });
   });
 
   let ziel = null, ort = 0, zeit = 0;
