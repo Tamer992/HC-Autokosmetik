@@ -18,12 +18,12 @@ const fall = async (name, { sperre, von = 0, bis, bilder, ...o }) => {
   if (name === 'handy') { await p.click('.burger'); await p.click('#mobil > div > a[href="#kontakt"]', { timeout: 3000 }); await p.waitForTimeout(1500); assert(await p.evaluate(() => scrollY > 2000), 'Menü reagiert nicht'); }
   assert.deepEqual(fehler, []); console.log(name, dauer, 'ms ok'); await c.close();
 };
-await fall('handy', { von: 2500, bis: 7500, bilder: [500, 1000, 1500, 2100], deviceScaleFactor: 2 });
-await fall('desktop', { von: 2500, bis: 7500, viewport: { width: 1440, height: 900 } });
+await fall('handy', { von: 1500, bis: 3800, bilder: [300, 700, 1100], deviceScaleFactor: 2 });
+await fall('desktop', { von: 1500, bis: 3500, viewport: { width: 1440, height: 900 } });
 // nacheinander, unter Last lehnt der Vorschau-Server Dateien ab
-await fall('ohne Film', { sperre: '**/*.mp4', von: 2500, bis: 7500 });
-await fall('ohne seite.js', { sperre: '**/seite.js*', von: 5500, bis: 8000 });
-await fall('ohne seite.js und CSS', { sperre: /seite\.js|stil\.css/, von: 5500, bis: 8000 });
+await fall('ohne Film', { sperre: '**/*.mp4', von: 1500, bis: 3500 });
+await fall('ohne seite.js', { sperre: '**/seite.js*', von: 3500, bis: 6000 });
+await fall('ohne seite.js und CSS', { sperre: /seite\.js|stil\.css/, von: 3500, bis: 6000 });
 await fall('wenig Bewegung', { reducedMotion: 'reduce', bis: 2500 });
 const c = await b.newContext({ javaScriptEnabled: false }), p = await c.newPage();
 await p.goto('http://127.0.0.1:8880/'); assert(!await p.locator('.lader').isVisible(), 'ohne JavaScript'); console.log('ohne JavaScript ok');

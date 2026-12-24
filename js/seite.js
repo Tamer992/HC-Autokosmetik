@@ -15,18 +15,18 @@ const laden = (v, n) => {
 };
 laden(erster, 0);
 
-// Ladeanimation: der Ring läuft einmal gleichmäßig herum, danach wartet sie noch auf Schrift und Startfilm, höchstens 4,5 s
+// Ladeanimation: der Ring läuft einmal gleichmäßig herum, danach wartet sie noch auf Schrift und Startfilm, höchstens 2 s
 const lader = $('.lader'), warte = ms => new Promise(r => setTimeout(r, ms));
 if (!document.documentElement.classList.contains('laedt')) lader?.remove();
-else Promise.race([warte(4500), Promise.all([
+else Promise.race([warte(2000), Promise.all([
   $('.lauf').decode().catch(() => {}),
   ...$('.bahn b').getAnimations().map(a => a.finished.catch(() => {})),
   document.fonts.ready,
   new Promise(r => ['canplay', 'error'].forEach(t => erster.addEventListener(t, r, { once: true }))),
 ])]).then(async () => {
-  lader.classList.add('offen'); await warte(420);
+  lader.classList.add('offen'); await warte(250);
   document.documentElement.classList.remove('laedt'); // jetzt blendet der Text ein
-  await warte(930); lader.remove();
+  await warte(550); lader.remove();
 });
 
 if (!steht) laden(zweiter, 1);

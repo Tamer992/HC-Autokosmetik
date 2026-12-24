@@ -30,22 +30,22 @@ p { text-wrap: pretty; }
 .lader { --rad: min(64vw, 44svh, 360px); display: none; position: fixed; inset: 0; z-index: 100; overflow: hidden; place-items: center; touch-action: none; background: #121418; }
 .laedt .lader, .lader.offen { display: grid; }
 .lader::before { content: ""; position: absolute; left: 50%; top: 50%; width: 130vmax; height: 130vmax; margin: -65vmax 0 0 -65vmax; background: radial-gradient(circle, transparent calc(var(--rad) * .06), #121418 calc(var(--rad) * .1), #060708 calc(var(--rad) * 1.5)); will-change: transform; }
-.lader-rad { position: relative; width: var(--rad); aspect-ratio: 1; display: grid; place-items: center; animation: auftauchen 1100ms var(--aus) backwards; }
+.lader-rad { position: relative; width: var(--rad); aspect-ratio: 1; display: grid; place-items: center; animation: auftauchen 450ms var(--aus) backwards; }
 .lader-rad > * { grid-area: 1 / 1; }
 .glanz { width: 90%; -webkit-mask: conic-gradient(from -84deg, rgb(0 0 0 / .3), #000 32deg, #000 62deg, rgb(0 0 0 / .3) 112deg, rgb(0 0 0 / .2) 170deg, rgb(0 0 0 / .8) 218deg, rgb(0 0 0 / .8) 232deg, rgb(0 0 0 / .22) 284deg, rgb(0 0 0 / .3)); mask: conic-gradient(from -84deg, rgb(0 0 0 / .3), #000 32deg, #000 62deg, rgb(0 0 0 / .3) 112deg, rgb(0 0 0 / .2) 170deg, rgb(0 0 0 / .8) 218deg, rgb(0 0 0 / .8) 232deg, rgb(0 0 0 / .22) 284deg, rgb(0 0 0 / .3)); }
-.schwung { animation: rollen 3400ms cubic-bezier(.12, .62, .2, 1) backwards; --von: -420deg; }
+.schwung { animation: rollen 1900ms cubic-bezier(.12, .62, .2, 1) backwards; --von: -420deg; }
 .lauf { width: 100%; height: auto; animation: rollen 16s linear infinite; --von: -360deg; }
 .nabe { position: relative; z-index: 1; width: 21%; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(circle at 50% 30%, #24272c, #0a0b0d 70%); box-shadow: 0 0 0 1px rgb(255 255 255 / .3), 0 0 0 4px #08090a, 0 0 0 5px rgb(255 255 255 / .14); }
 .nabe img { width: 66%; height: auto; }
 /* Der Ring schließt sich gleichmäßig: zwei Halbkreise drehen nacheinander hinter ihren Fenstern hervor, ein Lichtpunkt läuft vorn mit */
 .bahn { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .1); }
 .bahn i { position: absolute; top: 0; bottom: 0; right: 0; width: 50%; overflow: hidden; } .bahn i + i { right: auto; left: 0; }
-.bahn i::before { content: ""; position: absolute; top: 0; right: 0; box-sizing: border-box; width: 200%; height: 100%; border: 1.5px solid transparent; border-top-color: var(--rot); border-right-color: var(--rot); border-radius: 50%; --von: -135deg; --nach: 45deg; animation: rollen 1200ms linear both; }
-.bahn i + i::before { right: auto; left: 0; --von: 45deg; --nach: 225deg; animation-delay: 1200ms; }
-.bahn b { position: absolute; inset: 0; --von: 0deg; --nach: 360deg; animation: rollen 2400ms linear both; } .bahn b::after { content: ""; position: absolute; left: 50%; top: -1.75px; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #ff4a52; box-shadow: 0 0 10px 2px rgb(217 10 20 / .75); }
+.bahn i::before { content: ""; position: absolute; top: 0; right: 0; box-sizing: border-box; width: 200%; height: 100%; border: 1.5px solid transparent; border-top-color: var(--rot); border-right-color: var(--rot); border-radius: 50%; --von: -135deg; --nach: 45deg; animation: rollen 600ms linear both; }
+.bahn i + i::before { right: auto; left: 0; --von: 45deg; --nach: 225deg; animation-delay: 600ms; }
+.bahn b { position: absolute; inset: 0; --von: 0deg; --nach: 360deg; animation: rollen 1200ms linear both; } .bahn b::after { content: ""; position: absolute; left: 50%; top: -1.75px; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #ff4a52; box-shadow: 0 0 10px 2px rgb(217 10 20 / .75); }
 .lader.offen { pointer-events: none; }
-.lader.offen { background: none; } .lader.offen::before { animation: oeffnen 1150ms cubic-bezier(.7, 0, .84, .3) forwards; }
-.lader.offen .lader-rad { opacity: 0; transform: scale(1.5); transition: opacity 420ms ease, transform 800ms cubic-bezier(.4, 0, .3, 1); }
+.lader.offen { background: none; } .lader.offen::before { animation: oeffnen 700ms cubic-bezier(.7, 0, .84, .3) forwards; }
+.lader.offen .lader-rad { opacity: 0; transform: scale(1.5); transition: opacity 260ms ease, transform 500ms cubic-bezier(.4, 0, .3, 1); }
 .laedt .auf { animation-play-state: paused; }
 @keyframes auftauchen { from { opacity: 0; transform: scale(.94); } }
 @keyframes rollen { from { transform: rotate(var(--von)); } to { transform: rotate(var(--nach, 0deg)); } }
