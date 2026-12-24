@@ -107,7 +107,7 @@ Ein einzelner Felgenschaden am Rand ist ein Fall für die Felgenreparatur. Treff
 Fotografieren Sie jede beschädigte Stelle einmal aus der Nähe und das ganze Rad von vorn. Wir schauen uns die Bilder an und melden uns mit einer Einschätzung.
 
 === felgenaufbereitung/bordsteinschaden/ | Felgenaufbereitung bei Bordsteinschäden
-titel Bordsteinschaden: Sichere Reparatur in 5 Schritten | HC
+titel Bordsteinschaden: Direkte Reparatur in 5 Schritten | HC
 text Bordsteinschaden nach dem Einparken? Was am Felgenrand passiert ist, was wir reparieren dürfen und wie die Kante wieder glatt wird.
 worte Bordsteinschaden, Felgenrand, Felgenhorn, Felgenreparatur, Bordsteinkratzer
 h1 Bordsteinschaden an der Felge: *Die Kante* wird wieder glatt
@@ -161,7 +161,7 @@ Ein Bordsteinkratzer sitzt im Lack, ein Bordsteinschaden reicht bis ins Metall a
 Ein Foto vom ganzen Rad, eines von der Kante mit einer Münze daneben. Mehr brauchen wir für den Anfang nicht, die Einschätzung kommt per Nachricht.
 
 === felgenaufbereitung/felgenkratzer-entfernen/ | Felgenkratzer entfernen
-titel Felgenkratzer entfernen: Der sichere Weg in 5 Schritten
+titel Felgenkratzer entfernen: Der klare Weg in 5 Schritten
 text Felgenkratzer auf der Speiche lassen sich gut behandeln, solange sie flach sind. So testen Sie die Tiefe selbst und so entfernen wir die Spur.
 worte Felgenkratzer, Kratzer, Felgenlack, Felgenpolitur, Lackstift
 h1 Felgenkratzer entfernen, bevor *Wasser und Salz* hineinkriechen
@@ -215,7 +215,7 @@ Sitzt die Spur nur in der obersten Schicht, nimmt die Felgenpolitur sie weg. Ist
 Schreiben Sie dazu, ob der Fingernagel hängen bleibt, und schicken Sie ein Foto im schrägen Licht. Wir antworten mit einer Einschätzung und einem Termin.
 
 === felgenaufbereitung/felgen-entlacken/ | Felgen entlacken
-titel Felgen entlacken: In 5 Schritten sicher zum Metall | HC
+titel Felgen entlacken: In 5 Schritten direkt zum Metall | HC
 text Felgen entlacken bei Blasen, Abplatzern und mehreren Farbschichten: Wann es nötig ist, wie es danach weitergeht und was für Pkw-Räder gilt.
 worte Entlacken, Felgenentlackung, Lackschichten, Abbeizen, Neulackierung
 h1 Felgen entlacken: *Alte Schichten* runter, neue Farbe drauf

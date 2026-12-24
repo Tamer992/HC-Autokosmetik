@@ -383,7 +383,7 @@ Metallteile mit fest verbauten Dichtungen, Kunststoff oder Elektronik scheiden a
 Stückzahl, Maße, Material und Farbe: Mit diesen vier Angaben und einem Foto können wir rechnen. Eine kurze Liste erspart uns beiden die Rückfragen.
 
 === felgenveredelung/entlackung/ | Entlackung von Motorrad- und Kleinteilen bis 1 m²
-titel Sichere Entlackung von Motorrad- und Kleinteilen bis 1 m²
+titel Komplette Entlackung: Motorrad- und Kleinteile bis 1 m²
 text Entlackung von Metallteilen bis 1 m²: Alter Lack, Rost und Pulver müssen herunter. Das sollten Sie vorher ausbauen und so geht es danach weiter.
 worte Entlackung, Entlacken, Motorradteile, Kleinteile, Rostentfernung
 h1 Entlackung von Motorrad- und Kleinteilen *bis 1 m²*

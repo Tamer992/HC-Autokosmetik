@@ -150,7 +150,7 @@ SPALTENBILD = {"Felgenaufbereitung": (5661690, "Dunkle Felgen im Regal"), "Felge
 def ortsindex(o, pfad):
     wort = KEYWORDS[pfad][0]; hier = "" if pfad in FEST.values() else bereich(pfad)
     zeile = lambda x: f'<li><a {ziel(x + " " + o)}>{x} {o}</a></li>' if o in ORTSSEITEN.get(x, []) else f"<li><a {ziel(x)}>{html.escape(x)}</a></li>"
-    return "".join(f'<details open><summary><h3>{k}</h3></summary><img loading="lazy" src="{foto(SPALTENBILD[k][0], 900)}" width="900" height="600" alt="{wort if k == hier else k}, Beispielbild: {SPALTENBILD[k][1]}"><ul>{"".join(zeile(LANG.get(x, x)) for x in v)}</ul></details>' for k, v in L.items())
+    return "".join(f'<details open><summary><h3>{k}</h3></summary><img loading="lazy" src="{foto(SPALTENBILD[k][0], 900)}" width="900" height="600" alt="{wort if k == hier else k}, Beispielbild: {SPALTENBILD[k][1]}"><ul>{"".join(zeile(LANG.get(x, x)) for x in v)}</ul></details>' for k, v in L.items()) + '<p class="hinweis">Beispielbilder</p>'
 rundgang = stueck('<section class="rundgang"', '<div class="trenner">')
 rundgang = einmal(r'<p class="dach">.*?</h2>', '{{WEG}}<h1>Fahrzeugaufbereitung: <em>Was braucht Ihr Auto?</em></h1><p class="ein" data-teil="Einleitung">Tippen Sie auf eine Stelle am Auto oder wählen Sie einen Bereich. Sie sehen, was wir dort machen, und kommen mit einem Klick zur passenden Leistung. Alle 21 Leistungen stehen darunter in einer Liste. Gearbeitet wird in unserer Werkstatt in Oppau.</p>', rundgang)
 fehler = []

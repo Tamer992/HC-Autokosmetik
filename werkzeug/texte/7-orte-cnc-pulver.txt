@@ -100,7 +100,7 @@ Schicken Sie zwei Bilder und die Teilenummer von der Rückseite Ihrer Felge. Wir
 
 === cnc-glanzdrehen-frankenthal/ | CNC-Glanzdrehen Frankenthal
 ort Frankenthal
-titel CNC-Glanzdrehen Frankenthal: Sicher in 5 Schritten | HC
+titel CNC-Glanzdrehen Frankenthal: 5 Schritte klar erklärt | HC
 text CNC-Glanzdrehen für Frankenthal: Salz und Splitt setzen der Glanzfläche zu. Was wir für Ihre Räder tun und wie sie den nächsten Winter überstehen.
 worte Glanzdrehen, Frankenthal, Winterschäden, Streusalz, Felgenpflege
 h1 CNC-Glanzdrehen für *Frankenthal*: Hilfe nach dem Winter
