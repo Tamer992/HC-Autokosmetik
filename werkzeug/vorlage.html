@@ -11,7 +11,7 @@
 <!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=6">
+<link rel="stylesheet" href="css/stil.css?v=7">
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
@@ -25,11 +25,11 @@
 
 <header class="kopf"><div class="rand">
   <a class="logo" href="#start" aria-label="HC Autokosmetik, Startseite"><img src="https://www.hc-autokosmetik.de/wp-content/uploads/2026/12/weiss-rot-scaled.png" width="2560" height="333" alt="HC Autokosmetik"></a>
-  <nav aria-label="Hauptmenü"><ul class="menue">{{NAV}}<li><a href="#betrieb">Über uns</a></li><li><a href="#kontakt">Kontakt</a></li></ul></nav>
+  <nav aria-label="Hauptmenü"><ul class="menue">{{NAV}}<li><a href="#" data-folgt>Über uns</a></li><li><a href="#kontakt">Kontakt</a></li></ul></nav>
   <a class="knopf" href="#kontakt">Termin anfragen</a>
   <button class="burger" aria-expanded="false" aria-controls="mobil" aria-label="Menü"><i></i><i></i><i></i></button>
 </div></header>
-<div class="mobil" id="mobil" inert><div class="mobil-in">{{MOBIL}}<a href="#betrieb">Über uns</a><a href="#kontakt">Kontakt</a>
+<div class="mobil" id="mobil" inert><div class="mobil-in">{{MOBIL}}<a href="#" data-folgt>Über uns</a><a href="#kontakt">Kontakt</a>
   <p><a href="tel:+4917664605068">0176 64605068</a><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></p></div></div>
 
 <main id="inhalt">
@@ -68,14 +68,6 @@
   </div>
 </div></section>
 
-<section class="betrieb hell" id="betrieb"><div class="rand">
-  <figure><img loading="lazy" src="https://images.pexels.com/photos/29922284/pexels-photo-29922284.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Eingeschäumtes Fahrzeug in einer Waschhalle"></figure>
-  <div><h2>HC-Autokosmetik in Oppau</h2>
-    <p>Unsere Werkstatt liegt im Nordring 48, im Norden von Ludwigshafen. Hier waschen, polieren, drehen und beschichten wir, und hier übergeben wir Ihnen Ihr Fahrzeug persönlich.</p>
-    <p>Unser Einzugsgebiet reicht über Mannheim, Frankenthal und Speyer bis nach Worms und Heidelberg.</p>
-    <p class="notiz">Platz für den Inhaber mit Foto und Namen, eigene Bilder aus der Werkstatt und echte Google-Bewertungen.</p></div>
-</div></section>
-
 <section class="waehler" id="oberflaeche"><div class="rand">
   <div class="rad"><div class="rillen" aria-hidden="true"></div><img class="unten" src="bilder/felge-glanzgedreht.webp" width="955" height="955" alt=""><img class="oben" src="bilder/felge-glanzgedreht.webp" width="955" height="955" alt="Felge in der Oberfläche Glanzgedreht"></div>
   <div class="wahl">
@@ -92,6 +84,16 @@
     <p class="text" aria-live="polite"></p>
     <a class="knopf gross" href="#kontakt" data-anfrage>Glanzgedreht anfragen</a>
     <small>Beispieldarstellung. Die Wirkung hängt von Form und Zustand Ihrer Felge ab.</small>
+  </div>
+</div></section>
+
+<section class="bewertungen hell" id="bewertungen"><div class="rand">
+  <div class="kopfzeile"><h2>{{SUMME}} von {{SUMME}} Sternen</h2><p>Auf Google stehen {{ANZAHL}} Rezensionen, jede mit fünf Sternen. Am häufigsten geht es darin um Preis, Lack, Innenraum und Sorgfalt.</p></div>
+  <div class="sterne" role="img" aria-label="{{ANZAHL}} Google-Bewertungen mit je fünf Sternen">{{STERNE}}</div>
+  <div class="stimme">
+    <figure><blockquote>„Der Chef ist super nett, sehr kompetent und immer freundlich gewesen.“</blockquote><figcaption>Aus einer Google-Rezension</figcaption></figure>
+    <div><a class="knopf gross linie" href="https://www.google.com/maps?cid=16977670567434882055" target="_blank" rel="noopener">Bewertungen auf Google lesen</a>
+    <small>Stand: {{STAND}}. Google überprüft Rezensionen nicht.</small></div>
   </div>
 </div></section>
 
@@ -117,7 +119,7 @@
     <p>Am schnellsten geht es mit einem Foto per WhatsApp. Sie bekommen eine Einschätzung und einen Terminvorschlag. Felgen holen wir auch ab.</p>
     <a class="nummer" href="tel:+4917664605068">0176 64605068</a>
     <a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp öffnen</a>
-    <dl><dt>E-Mail</dt><dd><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></dd><dt>Werkstatt</dt><dd>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="https://www.google.com/maps/dir/?api=1&destination=Nordring+48+67069+Ludwigshafen" target="_blank" rel="noopener">Route planen</a></dd><dt>Öffnungszeiten</dt><dd>werden noch ergänzt</dd></dl>
+    <dl><dt>E-Mail</dt><dd><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></dd><dt>Werkstatt</dt><dd>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="https://www.google.com/maps/dir/?api=1&destination=Nordring+48+67069+Ludwigshafen" target="_blank" rel="noopener">Route planen</a></dd><dt>Einzugsgebiet</dt><dd>Mannheim, Frankenthal, Speyer, Worms und Heidelberg</dd><dt>Öffnungszeiten</dt><dd>werden noch ergänzt</dd></dl>
   </div>
   <form novalidate>
     <fieldset><legend>Worum geht es?</legend><div class="chips"><label><input type="radio" name="bereich" value="Fahrzeug" checked><span>Ganzes Auto</span></label><label><input type="radio" name="bereich" value="Lack"><span>Lack und Dellen</span></label><label><input type="radio" name="bereich" value="Innenraum"><span>Innenraum und Leder</span></label><label><input type="radio" name="bereich" value="Felgen"><span>Felgen aufbereiten</span></label><label><input type="radio" name="bereich" value="Veredelung"><span>Felgen veredeln</span></label><label><input type="radio" name="bereich" value="Anderes"><span>Etwas anderes</span></label></div></fieldset>
@@ -139,6 +141,6 @@
 <aside aria-label="WhatsApp"><a class="whatsapp" href="https://wa.me/4917664605068" target="_blank" rel="noopener" aria-label="Per WhatsApp schreiben"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></aside>
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=6" defer></script>
+<script src="js/seite.js?v=7" defer></script>
 </body>
 </html>

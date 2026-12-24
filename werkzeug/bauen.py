@@ -30,8 +30,11 @@ punkte = "".join(f'<label for="b{i}" style="left:{a[2].split()[0]};top:{a[2].spl
 wahl = "".join(f'<label><input type="radio" name="b" id="b{i}" value="{k}" data-ziel="{a[2]}" data-text="{a[3]}" data-leistungen="{"|".join(a[4])}"{" checked" if not i else ""}><span>{k}</span></label>' for i, (k, a) in enumerate(AUTO.items()))
 mobil = "".join(f'<details name="m"><summary>{k}</summary><ul>{li(v)}</ul></details>' for k, v in L.items())
 index = "".join(f'<details open><summary><h3>{k}</h3></summary><ul>{li(v)}</ul></details>' for k, v in L.items())
+# Stand des Google-Profils, alle Bewertungen mit fünf Sternen. Kommt eine mit weniger dazu, stimmt die Überschrift nicht mehr
+BEWERTUNGEN, STAND = 20, "24. Dezember 2026"
+sterne = "".join(f'<i style="--n:{n}"></i>' for n in range(BEWERTUNGEN))
 t = (W / "vorlage.html").read_text(encoding="utf8")
-for k, v in {"{{NAV}}": nav, "{{MOBIL}}": mobil, "{{INDEX}}": index, "{{SZENEN}}": szenen, "{{PUNKTE}}": punkte, "{{BEREICHE}}": wahl}.items():
+for k, v in {"{{NAV}}": nav, "{{MOBIL}}": mobil, "{{INDEX}}": index, "{{SZENEN}}": szenen, "{{PUNKTE}}": punkte, "{{BEREICHE}}": wahl, "{{STERNE}}": sterne, "{{ANZAHL}}": str(BEWERTUNGEN), "{{SUMME}}": str(BEWERTUNGEN * 5), "{{STAND}}": STAND}.items():
     assert k in t; t = t.replace(k, v)
 (W.parent / "index.html").write_text(t, encoding="utf8", newline="\n")
 print("index.html gebaut")
