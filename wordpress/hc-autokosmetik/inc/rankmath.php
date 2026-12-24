@@ -10,7 +10,8 @@ function hc_rankmath(): bool {
 /** Trägt Keywords, Titel und Beschreibungen in leere Rank-Math-Felder ein. Eigene Eingaben bleiben */
 function hc_rankmath_seiten(): int {
     $geaendert = 0;
-    foreach (hc_seiten() as $s) {
+    // auch Impressum und Datenschutz, die nicht zu hc_seiten() gehören
+    foreach (get_posts(['post_type' => 'page', 'post_status' => ['publish', 'draft', 'private'], 'numberposts' => -1, 'meta_key' => 'hc_seo_titel']) as $s) {
         $neu = false;
         foreach (['focus_keyword' => 'keywords', 'title' => 'seo_titel', 'description' => 'seo_text'] as $rm => $hc) {
             $w = (string) get_post_meta($s->ID, "hc_$hc", true);
