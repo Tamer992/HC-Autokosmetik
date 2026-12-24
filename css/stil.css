@@ -531,6 +531,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
 .schieber i::before { content: "‹ ›"; position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 48px; height: 48px; margin: -24px; padding-bottom: 4px; border-radius: 50%; background: #fff; color: var(--schwarz); font: 700 24px/1 Lato, sans-serif; box-shadow: 0 4px 24px rgb(0 0 0 / .5); }
 .schieber input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; } .schieber:has(:focus-visible) i::before { outline: 3px solid var(--rot-hell); outline-offset: 3px; }
 .schieber p { position: absolute; left: 0; right: 0; bottom: -.4rem; display: flex; justify-content: space-between; color: #c9ced3; font-weight: 700; pointer-events: none; }
+.schieber small { font-size: 1em; font-weight: 400; }
 .schieber.nah { border-radius: 14px; overflow: hidden; width: min(100%, 760px, 76svh); } .schieber.nah i { top: 0; bottom: 0; } .schieber.nah .scheibe { clip-path: none; }
 .schieber.nah .teil { position: absolute; inset: 0; } .schieber.nah .nachher { clip-path: inset(0 0 0 var(--teil)); } .schieber.nah .teil img { transform: scale(var(--gross)); transform-origin: var(--x) var(--y); }
 .schieber.nah p { bottom: 0; padding: 3rem 1.2rem .9rem; background: linear-gradient(0deg, rgb(8 9 10 / .85), transparent); color: #fff; }
@@ -556,7 +557,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
 @media (min-width: 861px) { .spiegel .rand { grid-template-columns: 6fr 5fr; } }
 @media (min-width: 861px) and (max-width: 1240px) { .auftakt.foto .rand { min-height: 520px; } }
 @media (max-width: 860px) {
-  .schieber { width: 100%; margin: 1.4rem 0 .6rem; }
+  .schieber { width: 100%; margin: 1.4rem 0 1.8rem; } .schieber:not(.nah) p { bottom: -1.3rem; }
   .motiv { position: relative; left: 0; right: 0; width: 100vw; height: 82vw; max-height: 60svh; margin: 1.4rem calc(-1 * var(--seite)) -2rem; } .motiv::before { background: linear-gradient(180deg, var(--tief), transparent 26%); }
   .karte { width: 100%; margin-top: 1.4rem; } .karte:not(.alle) li:not(.da, .oppau) span, .karte.alle .eng span, .karte.alle small { display: none; } .karte .unten:nth-last-child(3) span, .karte .da.unten span { left: auto; right: -8px; } .karte .unten:nth-child(9) span, .karte .unten:nth-child(11) span { left: -4px; right: auto; } .karte figcaption { text-align: center; } .spiegel figure { order: 0; }
 }

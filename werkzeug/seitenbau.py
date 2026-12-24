@@ -41,8 +41,8 @@ def karte(orte, alle=False):
 
 def schieber(angabe):
     vor, nach, *lage = angabe.split(); stil = f' style="--x:{lage[0]}%;--y:{lage[1]}%;--gross:{lage[2]}"' if lage else ""
-    return f'''<div class="schieber{" nah" if lage else ""}"{stil}><div class="scheibe"><div class="teil"><img src="bilder/felge-{vor}.webp" width="955" height="955" alt="Felge vorher"></div><div class="teil nachher"><img src="bilder/felge-{nach}.webp" width="955" height="955" alt="Dieselbe Felge nachher"></div></div>
-    <i aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Vorher und nachher vergleichen"><p aria-hidden="true"><span>Vorher</span><span>Nachher</span></p></div>'''
+    return f'''<div class="schieber{" nah" if lage else ""}"{stil}><div class="scheibe"><div class="teil"><img src="bilder/felge-{vor}.webp" width="955" height="955" alt="Beispieldarstellung: Felge vorher"></div><div class="teil nachher"><img src="bilder/felge-{nach}.webp" width="955" height="955" alt="Beispieldarstellung: dieselbe Felge nachher"></div></div>
+    <i aria-hidden="true"></i><input type="range" min="0" max="100" value="50" aria-label="Vorher und nachher vergleichen"><p aria-hidden="true"><span>Vorher</span><small>Beispieldarstellung</small><span>Nachher</span></p></div>'''
 
 ORTSFOTO = {"Speyer": (38696264, "Dom zu Speyer von der Chorseite"), "Heidelberg": (37726347, "Heidelberger Schloss und Alte Brücke über dem Neckar"), "Bad Dürkheim": (37519371, "Blick über die Dächer von Bad Dürkheim")}
 def baue(s, nr, ziel, bereich, knopf):
