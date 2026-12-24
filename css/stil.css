@@ -132,6 +132,7 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 /* Veredelungs-Wähler: neue Oberfläche läuft in einer Umdrehung ein */
 /* Kleine Trennung: zwei Linien wachsen vom Text nach außen */
 .trenner { background: var(--tief); color: #fff; padding-top: clamp(2.8rem, 4.5vw, 4.5rem); }
+.waehler + .trenner { padding-block: 0 clamp(2.8rem, 4.5vw, 4.5rem); }
 .trenner p { display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2.2rem); font: 800 clamp(1.25rem, 1.5vw, 1.6rem)/1.1 var(--titel); white-space: nowrap; }
 .trenner p::before, .trenner p::after { content: ""; flex: 1; height: 1px; background: linear-gradient(270deg, rgb(255 255 255 / .55), rgb(255 255 255 / .06)); transform-origin: 100% 50%; transition: transform 1100ms var(--aus) 200ms; }
 .trenner p::after { background: linear-gradient(90deg, rgb(255 255 255 / .55), rgb(255 255 255 / .06)); transform-origin: 0 50%; }
