@@ -7,6 +7,7 @@ motiv schieber schaden chrom
 objekt 17192357 | Silberne Felge mit vielen schmalen Speichen | 56 90, 40 37, 54 51, 77 44
 nah 30474839 | Dunkle Felge mit feinen Speichen aus der Nähe | 50% 45%
 bilder 37112139 3894037 8986102 5661690 17207531
+aufbau start_regler streifen versetzt treppe rotband doppel fragen_spalte
 ## Einleitung
 Bremsstaub, Salz und kleine Rempler setzen einer Felge jeden Tag zu. Bei der Aufbereitung reinigen wir das Rad gründlich, bessern Schäden im Lack und am Rand aus und tragen eine neue Schicht auf. Danach passt die Felge wieder zum Auto.
 ## Beschreibung | Vier Stellen, *vier Aufgaben*
@@ -61,6 +62,9 @@ motiv schieber schaden glanzgedreht
 objekt 8712281 | Silberne Felge mit breiten, kantigen Speichen | 49 94, 30 34, 51 51, 73 62
 nah 17192357 | Speichen einer silbernen Felge im Streiflicht | 50% 55%
 bilder 3894037 17207531 28293775 8986102 17192357
+aufbau start_links pfeiler mosaik kosten_fotos regler zeile warum fragen_zwei
+start 17192357 | Speichen einer silbernen Felge im Streiflicht | 50% 55%
+regler schaden glanzgedreht
 ## Einleitung
 Eine Kerbe am Rand, zwei Kratzer auf der Speiche, dazu Lack, der sich an der Nabe löst: Viele Räder kommen mit mehr als einem Problem zu uns. Wir nehmen das ganze Rad auf und bringen es in einem Auftrag in Ordnung.
 ## Beschreibung | Erst die Diagnose, dann die *Reparatur*
@@ -173,6 +177,9 @@ motiv schieber schaden chrom 9 41 2.5
 objekt 17207531 | Schwarz glänzende Felge mit schlanken Speichen | 66 27, 80 47, 38 68, 50 49
 nah 5661690 | Dunkle Felgen in einem Regal | 60% 40%
 bilder 28293775 17207531 3894037 30474839 8712281
+aufbau start_breit rillen regler weg kosten_warum zeile fragen_karten
+start 17207531 | Schwarz glänzende Felge mit schlanken Speichen | 50% 45%
+regler schaden chrom 9 41 2.5
 ## Einleitung
 Ein Kratzer auf der Speiche fängt das Licht und zieht jeden Blick auf sich. Oft sitzt er nur im Klarlack. Wir finden heraus, wie tief er geht, schleifen die Stelle fein an und bauen die Schicht wieder auf.
 ## Beschreibung | Der Fingernagel verrät die *Tiefe*
@@ -227,6 +234,10 @@ motiv schieber schwarz glanzgedreht
 objekt 5684803 | Blau lackiertes Metall, von dem der Lack abplatzt | 41 17, 76 21, 40 76, 86 50
 nah 27866004 | Gelber Lack, der sich an einer Metallkante löst | 50% 50%
 bilder 5684803 17207531 21050460 8986102 8712281
+aufbau start_kante quadrate platten paar rotband warum_gebiet fragen_linien
+start 5684803 | Blau lackiertes Metall, von dem der Lack abplatzt | 50% 45%
+bild 17207531 | Schwarz glänzende Felge | 50% 45%
+platten ab
 ## Einleitung
 Neue Farbe hält nur so gut wie das, was darunter liegt. Löst sich der alte Lack oder liegen schon mehrere Schichten übereinander, nehmen wir sie herunter. Übrig bleibt eine saubere Felge als Grundlage für den neuen Aufbau.
 ## Beschreibung | Wann der alte Lack *weg muss*
@@ -283,6 +294,9 @@ motiv karte
 objekt 37002235 | Zwei Stapel Reifen nebeneinander | 60 30, 22 48, 72 62, 45 85
 nah 36202185 | Felgen in verschiedenen Farben an einer dunklen Wand | 50% 40%
 bilder 37002235 15392185 5661690 17192357 16023877
+aufbau start_rahmen weg fenster pfeiler zettel warum_mitte gebiet_karte fragen_karten
+start 37002235 | Zwei Stapel Reifen nebeneinander | 50% 45%
+bild 5661690 | Dunkle Felgen in einem Regal | 60% 40%
 ## Einleitung
 Vier Räder sind schwer, schmutzig und passen selten bequem in den Kofferraum. Deshalb kommen wir zu Ihnen. Sie nennen uns Adresse und Uhrzeit, wir nehmen die Felgen mit nach Oppau und melden uns, sobald sie geprüft sind.
 ## Beschreibung | So liegen die Räder *bereit*

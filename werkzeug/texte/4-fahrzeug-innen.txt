@@ -7,6 +7,8 @@ motiv 17079839 | Aufgeräumter Innenraum mit Ledersitzen und Lenkrad | 50% 55%
 objekt 17079839 | Blick durch die Fahrertür in einen gepflegten Innenraum | 65 32, 50 65, 65 72, 25 25
 nah 33825776 | Lüftungsdüse im Armaturenbrett | 50% 34%
 bilder 17079839 13850014 35449175 17791133 38439406
+aufbau start_karte streifen stapel spalten doppel zettel fragen_spalte
+bild 33825776 | Lüftungsdüse im Armaturenbrett | 50% 34%
 ## Einleitung
 Im Auto wird gegessen, telefoniert, gewartet und gespielt. Entsprechend sieht es nach einem Jahr aus. Wir räumen jede Ablage aus, holen den Staub aus Fugen und Düsen und reinigen Teppich, Himmel und Verkleidungen, bis das Einsteigen wieder Freude macht.
 ## Beschreibung | Vier Zonen mit *eigenem Schmutz*
@@ -61,6 +63,8 @@ motiv 10316820 | Schwarzer Ledersitz mit perforierter Fläche | 50% 45%
 objekt 10316820 | Perforierter Ledersitz mit Seitenwange | 25 40, 40 60, 18 63, 62 30
 nah 7343052 | Leder mit gelben Ziernähten | 45% 60%
 bilder 17632031 10316820 7343052 37055105 17079839
+aufbau start_spalte pfeiler fenster treppe kosten_foto doppel fragen_zwei
+bild 35449175 | Dunkle Türverkleidung mit farbiger Ziernaht | 60% 50%
 ## Einleitung
 Neues Autoleder ist matt. Glänzt Ihr Sitz, liegt ein Film aus Hautfett, Schweiß und Staub darauf. Wir nehmen diesen Film schonend ab und geben dem Leder eine Pflege, die es geschmeidig hält und nicht klebt.
 ## Beschreibung | Wo Leder *zuerst altert*
@@ -117,6 +121,7 @@ motiv 17791133 | Autositze in dunklem Innenraum | 50% 55%
 objekt 11790383 | Beiger Stoffsitz mit rotem Gurt | 55 70, 22 30, 6 90, 75 20
 nah 17632031 | Sitz mit orangen Streifen | 60% 50%
 bilder 11790383 17632031 17791133 17079839 35449175
+aufbau start_mitte weg kreuz band kosten_warum zeile fragen_linien
 ## Einleitung
 Der Becher kippt, die Kurve kommt zu schnell, und schon ist der Fleck im Polster. Was oben trocken aussieht, sitzt darunter im Schaumstoff. Wir spülen Stoffsitze aus und saugen den Schmutz mit dem Wasser wieder heraus.
 ## Beschreibung | Was ein Sitz *alles aufnimmt*
@@ -171,6 +176,8 @@ motiv 28844461 | Hund sitzt auf dem Rücksitz eines Autos | 50% 45%
 objekt 28844461 | Hund auf dem Rücksitz | 60 85, 40 50, 16 74, 82 30
 nah 17079839 | Sitz und Teppich im Innenraum | 60% 80%
 bilder 28844461 17791133 11790383 17079839 13850014
+aufbau start_links quadrate filmband rotband geteilt warum_gebiet fragen_karten
+bild 17079839 | Sitz und Teppich im Innenraum | 60% 80%
 ## Einleitung
 Ihr Hund liebt Autofahren, und man sieht es dem Auto an. Kurze Haare bohren sich wie kleine Nadeln in Stoff und Teppich, der Staubsauger fährt darüber hinweg. Wir lösen sie mit Bürste, Gummi und Druckluft, Faser für Faser.
 ## Beschreibung | Wo Haare *hängen bleiben*
@@ -227,6 +234,8 @@ motiv 13850014 | Lüftungsdüse in einem dunklen Armaturenbrett | 50% 47%
 objekt 17791133 | Innenraum mit Sitzen und Mittelkonsole | 50 62, 24 34, 70 40, 40 84
 nah 13850014 | Runde Lüftungsdüse | 50% 47%
 bilder 17791133 11790383 13850014 33825776 17079839
+aufbau start_kante streifen treppe fenster kosten_fotos warum zeile fragen_zwei
+breit 17791133 | Innenraum mit Sitzen und Mittelkonsole | 50% 55%
 ## Einleitung
 Duftbäume überdecken, was stört. Nach ein paar Tagen riecht das Auto nach Vanille und Rauch zugleich. Wir suchen die Ursache, reinigen sie weg und behandeln die Luft danach mit Ozon, das auch in Ritzen und Lüftungskanäle gelangt.
 ## Beschreibung | Vier Orte, an denen *Geruch wohnt*
@@ -281,6 +290,7 @@ motiv 38439406 | Türgriff und Verkleidung im Auto | 65% 60%
 objekt 35449175 | Dunkle Türverkleidung mit roter Naht | 60 55, 50 78, 28 30, 78 25
 nah 13850014 | Lüftungsdüse aus der Nähe | 50% 47%
 bilder 17791133 35449175 13850014 11790383 38439406
+aufbau start_rahmen kreuz stapel spalten kosten_warum zeile fragen_linien
 ## Einleitung
 Klebrige Getränkehalter, Fett an den Schaltern, Limonade im Gurtschloss: Wo Bürste und Reiniger schlecht hinkommen, hilft Dampf. Er dringt in schmale Ritzen, weicht Verkrustetes auf und hinterlässt nur wenig Feuchtigkeit, die das Tuch gleich aufnimmt.
 ## Beschreibung | Wo Dampf *seine Stärke* zeigt
@@ -337,6 +347,7 @@ motiv 33825776 | Lüftungsdüsen im Armaturenbrett | 50% 34%
 objekt 13850014 | Runde Lüftungsdüse in dunklem Leder | 50 47, 22 26, 78 66, 30 82
 nah 33825776 | Düse und Bedienknöpfe der Lüftung | 50% 34%
 bilder 33825776 17079839 13850014 17791133 35449175
+aufbau start_spalte luftweg mosaik geteilt rotband doppel fragen_karten
 ## Einleitung
 Sie schalten die Klimaanlage ein, und es riecht nach feuchtem Keller. Der Grund sitzt tief im Armaturenbrett am Verdampfer: Dort ist es dunkel, feucht und staubig. Wir reinigen diese Stelle und die Wege, durch die Ihre Atemluft kommt.
 ## Beschreibung | Der Weg der *Luft*

@@ -156,6 +156,10 @@ titel Fahrzeugaufbereitung Bad Dürkheim: Cabrio, 5 klare Schritte
 text Verdeck, Leder, Lack: Fahrzeugaufbereitung für Cabrios und Sonntagsautos aus Bad Dürkheim. Vor der Saison oder vor der Winterpause, in Oppau.
 worte Fahrzeugaufbereitung, Dürkheim, Cabrio, Verdeckpflege, Lederpflege
 h1 Fahrzeugaufbereitung für *Bad Dürkheim*: Pflege für offene Autos
+aufbau start_rahmen halb weg fenster warum_mitte rotband ortsliste gebiet_karte fragen_linien
+start 37519371 | Blick über die Dächer von Bad Dürkheim | 50% 50%
+bild 10316820 | Braune Ledersitze in einem Sportwagen | 40% 50%
+breit 7343052 | Ledersitz mit gelber Ziernaht | 50% 50%
 ## Einleitung
 Offen durch Kallstadt und Wachenheim, die Sonne im Gesicht: Dafür kauft man ein Cabrio. Staub, Pollen und Sonnencreme fahren mit. Wir pflegen Verdeck, Leder und Lack von Autos aus Bad Dürkheim, damit der nächste schöne Tag sofort beginnen kann.
 ## Beschreibung | Drei Materialien, *drei Methoden*

@@ -7,6 +7,7 @@ motiv 28995189 | Eingeschäumtes Auto bei der Handwäsche | 50% 50%
 objekt 37112139 | Eingeschäumtes Auto mit Rad | 50 62, 30 34, 72 30, 18 80
 nah 15469368 | Scheinwerfer unter Schaum | 50% 47%
 bilder 15469368 37112139 28995189 4870737 17216298
+aufbau start_breit weg streifen paar zettel doppel fragen_spalte
 ## Einleitung
 Schmutz auf dem Lack besteht zum Teil aus Sand. Wer ihn mit Bürsten verreibt, kratzt. Wir weichen ihn mit Schaum ein, spülen ihn ab und waschen den Rest mit weichem Handschuh von Hand, Fläche für Fläche und mit sauberem Wasser.
 ## Beschreibung | Vier Stellen, die *Handarbeit brauchen*
@@ -61,6 +62,8 @@ motiv 9694215 | Kalter weißer Nebel vor dunklem Hintergrund | 50% 50%
 objekt 37826614 | Schwarzer Oldtimer aus der Nähe | 55 22, 66 58, 14 72, 84 30
 nah 27866004 | Metallteile eines Motors | 50% 50%
 bilder 37826614 9694215 27866004 9694183 21050460
+aufbau start_mitte pfeiler fenster stapel kosten_foto warum_mitte gebiet_karte fragen_linien
+bild 5111316 | Motorblock mit Metalldeckeln aus der Nähe | 50% 50%
 ## Einleitung
 Trockeneis ist gefrorenes Kohlendioxid, minus 78 Grad kalt. Kleine Körner treffen mit Druckluft auf Öl, Wachs und Straßenschmutz, kühlen ihn schlagartig ab und lösen ihn. Das Eis wird sofort zu Gas. Zurück bleibt nur, was vorher am Auto klebte.
 ## Beschreibung | Wo Eis *mehr kann* als Wasser
@@ -117,6 +120,7 @@ motiv 18437082 | Nasse graue Karosserie mit scharfer Radlaufkante | 45% 50%
 objekt 18437082 | Graues Auto mit Radlauf und Türgriff | 35 40, 58 73, 5 33, 84 26
 nah 6873177 | Weiße Fläche unter Lichtstreifen | 60% 40%
 bilder 18437082 24960483 6873177 32692329 10905352
+aufbau start_links mosaik quadrate spalten kosten_fotos warum_gebiet fragen_spalte
 ## Einleitung
 Eine Schramme an der Ecke, ein Steinschlag auf der Haube: Dafür muss kein ganzes Teil lackiert werden. Beim Smart Repair bearbeiten wir nur die Stelle und ihre nächste Umgebung. Der Rest Ihres Autos behält seinen Werkslack.
 ## Beschreibung | Typische Fälle für die *kleine Reparatur*
@@ -171,6 +175,8 @@ motiv 6873177 | Lichtstreifen spiegeln sich auf einer weißen Karosserie | 60% 4
 objekt 6873177 | Weiße Karosserie unter Lichtstreifen | 80 23, 12 72, 85 87, 35 45
 nah 32692329 | Lichtkante auf grünem Metalliclack | 45% 20%
 bilder 6873177 18437082 32692329 10905352 6873177
+aufbau start_breit linien weg zettel versetzt warum zeile fragen_zwei
+bild 18437082 | Graue Karosserie mit scharfer Radlaufkante | 45% 50%
 ## Einleitung
 Eine fremde Autotür, ein Ball, ein Hagelkorn: Das Blech ist eingedrückt, der Lack aber heil. Dann lässt sich die Delle mit langen Hebeln von innen herausmassieren. Kein Spachtel, kein Lackieren, der Originalzustand Ihres Autos bleibt erhalten.
 ## Beschreibung | Dellen zeigen sich *im Streiflicht*
@@ -225,6 +231,7 @@ motiv 20036216 | Dunkel getönte Seitenscheibe eines Autos | 45% 40%
 objekt 20036216 | Auto mit getönten hinteren Scheiben | 35 45, 60 25, 75 70, 18 28
 nah 19129759 | Heckscheibe eines grünen Autos | 45% 42%
 bilder 19129759 20036216 41466032 31735831 20036216
+aufbau start_karte filmband toenung kreuz rotband doppel fragen_karten
 ## Einleitung
 Im Sommer brennt die Sonne auf die Rückbank, Kinder kneifen die Augen zusammen, und jeder Passant sieht die Einkaufstaschen. Eine Tönungsfolie an den hinteren Scheiben nimmt Hitze und Blendung heraus und gibt dem Auto ein ruhigeres Aussehen.
 ## Beschreibung | Welche Scheiben *Folie bekommen*
@@ -281,6 +288,8 @@ motiv 9702325 | Autos in einem hellen Ausstellungsraum | 50% 55%
 objekt 24960483 | Dunkles Auto mit Gebrauchsspuren am Kotflügel | 50 52, 75 60, 20 38, 60 26
 nah 11790383 | Sitz und Gurt im Innenraum | 50% 70%
 bilder 9702325 24960483 6873177 17791133 28995189
+aufbau start_rahmen pfeiler zettel treppe fenster doppel fragen_linien
+bild 6873177 | Weiße Karosserie unter Lichtstreifen | 60% 45%
 ## Einleitung
 Am Ende des Vertrags schaut ein Gutachter genau hin. Er unterscheidet zwischen normalen Spuren und Schäden, für die Sie bezahlen. Wir gehen das Auto vorher mit Ihnen durch, reinigen es gründlich und beheben, was sich vor der Rückgabe lohnt.
 ## Beschreibung | Worauf Gutachter *zuerst schauen*
@@ -335,6 +344,7 @@ motiv 30905268 | Autos in einem dunklen Ausstellungsraum | 50% 55%
 objekt 29566906 | Mehrere Fahrzeuge nebeneinander auf einem Platz | 48 78, 84 50, 20 42, 55 46
 nah 9702325 | Fahrzeuge im Verkaufsraum | 50% 55%
 bilder 30905268 28995189 10905352 17791133 29566906
+aufbau start_streifen quadrate spalten mosaik kosten_warum zeile fragen_spalte
 ## Einleitung
 Ein Gebrauchter, der nicht aufbereitet ist, steht auf dem Hof und verdient nichts. Ein schmutziger Firmenwagen macht beim Kunden keinen guten Eindruck. Wir übernehmen die Aufbereitung für Händler, Handwerker, Pflegedienste und Fuhrparks, einzeln oder in Serie.
 ## Beschreibung | Für wen wir *arbeiten*

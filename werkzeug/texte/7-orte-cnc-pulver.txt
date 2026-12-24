@@ -205,6 +205,10 @@ titel Pulverbeschichtung Mannheim: 5 Schritte zur neuen Farbe | HC
 text Neue Farbe für Ihre Räder in Mannheim: Welcher Ton zu welchem Lack passt und was bei der Pulverbeschichtung von Felgen zu beachten ist.
 worte Pulverbeschichtung, Mannheim, Felgenfarbe, Mattschwarz, Autolack
 h1 Felgen-Pulverbeschichtung für *Mannheim*: Welche Farbe steht Ihrem Auto?
+aufbau start_farben platten drei kosten_warum ortsliste spalten gebiet_foto fragen_zwei
+start schwarz bronze chrom candy-rot
+drei 26873593 17207531 36202185
+ortsfoto bilder/mannheim-wasserturm.webp | Mannheimer Wasserturm
 objekt 26873593 | Goldfarbene Felge mit poliertem Rand
 ## Einleitung
 Neue Räder verändern ein Auto stärker als jede andere Farbe. Oft reicht es, den vorhandenen Satz umzufärben. Wir beraten Autofahrer aus Mannheim zu Ton, Glanz und Verfahren, und wir sagen Ihnen, ob Pulver bei Ihren Felgen in Frage kommt.

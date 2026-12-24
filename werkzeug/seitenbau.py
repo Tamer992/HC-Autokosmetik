@@ -66,9 +66,13 @@ def baue(s, nr, ziel, bereich, knopf):
     fragen = "\n    ".join(f"<details><summary>{html.escape(q[2:])}</summary><p>{i(a)}</p></details>" for q, a in zip(t["Fragen"][1][::2], t["Fragen"][1][1::2]))
     assert all(z.startswith("? ") for z in t["Fragen"][1][::2]) and 5 <= len(t["Fragen"][1]) // 2 <= 8, s["name"]
     if "aufbau" in s:
+        ERSATZ = {"start": "motiv", "bild": "objekt", "breit": "nah"}
+        def feld(k):  # fehlt start, bild oder breit, gilt das Foto aus motiv, objekt oder nah
+            f = [x.strip() for x in s[k if k in s else ERSATZ[k]].split("|")]; assert f[0].split()[0] not in ("schieber", "karte"), (s["name"], k)
+            return f[:2] + ["50% 50%"] if k in ERSATZ and len(f) > 2 and "," in f[2] else f
         text_p = lambda k: f'<p data-teil="{k}">{i(" ".join(t[k][1]))}</p>'
         return aufbauten.baue(SimpleNamespace(s=s, i=i, h2=h2, absaetze=absaetze, punkte=punkte, foto=foto, schieber=schieber, fragen=fragen, ort=ort, wort=s["worte"].split(", ")[0],
-            feld=lambda k: [x.strip() for x in s[k].split("|")], karte=lambda o: karte(o) if o else karte([x for x in LAGE if x != "Oppau"], True), zweifotos=zweifotos(bereich, knopf),
+            feld=feld, karte=lambda o: karte(o) if o else karte([x for x in LAGE if x != "Oppau"], True), zweifotos=zweifotos(bereich, knopf),
             h1=f'<h1><strong class="auf">{i(s["h1"])}</strong></h1>', einleitung=text_p("Einleitung").replace("<p ", '<p class="auf" ', 1),
             knoepfe=f'<div class="knoepfe auf"><a class="knopf gross" href="#kontakt">Termin anfragen</a><a class="knopf gross linie" href="{WHATSAPP}" target="_blank" rel="noopener">{knopf}Foto per WhatsApp</a></div>',
             fotoknopf=f'<a class="knopf gross linie" href="{WHATSAPP}" target="_blank" rel="noopener">{knopf}Fotos per WhatsApp schicken</a>'))

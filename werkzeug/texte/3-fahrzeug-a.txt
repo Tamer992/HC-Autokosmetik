@@ -7,6 +7,8 @@ motiv bilder/auto-rot-2400.webp | Roter Sportwagen von der Seite in dunkler Hall
 objekt 37826614 | Schwarzer Oldtimer mit Regentropfen auf dem Kotflügel | 55 22, 66 58, 14 72, 84 30
 nah 10905352 | Dunkelblauer Lack mit Spiegelungen auf der Motorhaube | 50% 40%
 bilder 28995189 32692329 17216298 17791133 11908415
+aufbau start_karte kreuz weg spalten warum_mitte kosten_foto zeile fragen_zwei
+bild 10905352 | Dunkelblauer Lack mit Spiegelungen auf der Motorhaube | 50% 40%
 ## Einleitung
 Eine Wäsche nimmt den Staub vom Auto. Eine Aufbereitung kümmert sich um das, was darunter liegt: stumpfen Lack, Flecken im Polster, Schmutz in Fugen und Falzen. Wir gehen Ihr Fahrzeug einmal komplett durch und geben es Ihnen sauber, glatt und geschützt zurück.
 ## Beschreibung | Vier Bereiche, *ein Auto*
@@ -30,7 +32,7 @@ Ein Kleinwagen ohne Tierhaare ist schneller fertig als ein Familienbus nach dem 
 Schicken Sie uns ein Bild von außen und zwei aus dem Innenraum. Damit können wir den Aufwand einordnen. Das verbindliche Angebot machen wir, wenn das Auto vor uns steht und wir den Zustand gesehen haben.
 ## Warum | Alles an *einer Adresse*
 Wäsche hier, Leder dort, Felgen beim dritten Betrieb: Diese Fahrten sparen Sie sich. Im Nordring 48 bekommen Sie Lack, Innenraum und Räder aus einer Hand.
-Sie entscheiden, wie weit die Aufbereitung gehen soll. Lohnt sich ein Schritt bei Ihrem Fahrzeug nicht, raten wir davon ab. Was andere Kunden über unsere Arbeit schreiben, lesen Sie gleich darunter im Original.
+Sie entscheiden, wie weit die Aufbereitung gehen soll. Lohnt sich ein Schritt bei Ihrem Fahrzeug nicht, raten wir davon ab. Was andere Kunden über unsere Arbeit schreiben, lesen Sie auf der Seite [[Über uns]].
 ## Einzugsgebiet | Aufbereitung für *elf Orte*
 Eine eigene Seite gibt es für [[Professionelle Fahrzeugaufbereitung Ludwigshafen|Ludwigshafen]], [[Professionelle Fahrzeugaufbereitung Mannheim|Mannheim]], [[Professionelle Fahrzeugaufbereitung Frankenthal|Frankenthal]], [[Professionelle Fahrzeugaufbereitung Mutterstadt|Mutterstadt]], [[Professionelle Fahrzeugaufbereitung Speyer|Speyer]], [[Professionelle Fahrzeugaufbereitung Worms|Worms]], [[Professionelle Fahrzeugaufbereitung Viernheim|Viernheim]], [[Professionelle Fahrzeugaufbereitung Bad Dürkheim|Bad Dürkheim]], [[Professionelle Fahrzeugaufbereitung Heidelberg|Heidelberg]], [[Professionelle Fahrzeugaufbereitung Grünstadt|Grünstadt]] und [[Professionelle Fahrzeugaufbereitung Maxdorf|Maxdorf]]. Dort finden Sie die Route zu uns und Antworten, die zu Ihrer Strecke passen. Gearbeitet wird immer in der Werkstatt in Ludwigshafen-Oppau. Wer aus einem Nachbarort kommt, wählt die nächstgelegene Stadt aus der Liste.
 ## Fragen | Fragen zur *Fahrzeugaufbereitung*
@@ -63,6 +65,7 @@ motiv 32692329 | Grüner Metalliclack mit scharfen Lichtkanten | 60% 50%
 objekt 10905352 | Motorhaube eines dunkelblauen Autos mit Spiegelungen | 58 38, 82 57, 37 82, 47 12
 nah 32692329 | Lichtverlauf auf grünem Metalliclack | 50% 55%
 bilder 28995189 2127044 10905352 32692329 37826614
+aufbau start_mitte lackbild treppe kosten_foto versetzt warum_gebiet fragen_karten
 ## Einleitung
 Lack altert leise. Waschanlagen, Sonne und Straßenschmutz legen einen Schleier darüber, bis Schwarz nur noch grau wirkt. Bei der Lackaufbereitung nehmen wir diese verwitterte Schicht in kontrollierten Stufen ab und holen den Glanz zurück, der darunter liegt.
 ## Beschreibung | Was Licht über Ihren Lack *verrät*
@@ -119,6 +122,8 @@ motiv 10905352 | Dunkelblaue Motorhaube, in der sich Bäume spiegeln | 50% 45%
 objekt 32692329 | Grüner Kotflügel mit scharfer Lichtkante | 50 25, 58 47, 22 68, 88 40
 nah 37826614 | Glänzender schwarzer Kotflügel mit Tropfen | 50% 35%
 bilder 4870737 10905352 32692329 2127044 17216298
+aufbau start_kante filmband geteilt kreuz kosten_fotos doppel fragen_spalte
+bild 37826614 | Glänzender schwarzer Kotflügel mit Tropfen | 50% 35%
 ## Einleitung
 Der Lack ist in Ordnung, nur der Glanz fehlt. Für diesen Fall ist die Politur da. Eine Maschine führt eine weiche Scheibe mit feiner Paste über die Fläche, glättet kleinste Spuren und bringt das Spiegelbild zurück.
 ## Beschreibung | Was unter der Scheibe *passiert*
@@ -235,6 +240,8 @@ motiv 32081745 | Wasser läuft in Bahnen über eine blaugrüne Motorhaube | 50% 
 objekt 32081745 | Motorhaube mit Regentropfen im Tageslicht | 30 30, 66 45, 55 66, 28 84
 nah 17210495 | Wassertropfen auf hellem und dunklem Lack | 50% 50%
 bilder 28995189 10905352 17216298 32081745 37826614
+aufbau start_breit tropfen paar mosaik rotband doppel fragen_linien
+bild 10905352 | Motorhaube mit klaren Spiegelungen | 50% 45%
 ## Einleitung
 Sauberer, polierter Lack ist schön und empfindlich zugleich. Eine Versiegelung legt einen dünnen, durchsichtigen Film darüber. Wasser zieht sich zu Perlen zusammen und nimmt Staub mit, Salz und Insekten kommen schlechter an die Farbe heran.
 ## Beschreibung | Ein Film mit *vier Eigenschaften*
@@ -291,6 +298,8 @@ motiv 17210495 | Hohe Wassertropfen auf weißem und schwarzem Lack | 60% 50%
 objekt 17216298 | Runde Wassertropfen auf dunklem Lack | 46 62, 72 46, 26 38, 32 88
 nah 37826614 | Schwarzer Lack mit klaren Reflexen | 50% 40%
 bilder 28995189 32692329 10905352 17210495 17216298
+aufbau start_links pfeiler platten versetzt zettel warum_mitte gebiet_karte fragen_zwei
+bild 32692329 | Lichtkante auf grünem Metalliclack | 50% 45%
 ## Einleitung
 Eine Keramikversiegelung basiert auf Quarz, dem Grundstoff von Glas. Flüssig und dünn aufgetragen, härtet sie auf dem Lack zu einer dichten Schicht aus. Wasser perlt in runden Tropfen ab, Schmutz haftet schlechter und die Farbe bekommt sichtbar mehr Tiefe.
 ## Beschreibung | Was die Schicht *kann*
@@ -347,6 +356,7 @@ motiv 31968459 | Dunkles Auto mit leuchtenden Scheinwerfern in der Dämmerung | 
 objekt 29566906 | Reihe neuer Autos auf einem Platz | 84 50, 55 46, 48 78, 20 42
 nah 2127044 | Scheinwerfer und roter Lack eines neuen Autos | 50% 50%
 bilder 29566906 28995189 10905352 17216298 31968459
+aufbau start_rahmen fenster quadrate filmband kosten_warum zeile fragen_karten
 ## Einleitung
 Bis ein Neuwagen bei Ihnen steht, war er auf Schiff, Zug, Lkw und mehreren Parkplätzen. Er wurde entwachst, gewaschen und umgestellt. Wir entfernen die Spuren dieser Reise und schützen den Lack, solange er so gut ist wie nie wieder.
 ## Beschreibung | Neu heißt nicht *unberührt*

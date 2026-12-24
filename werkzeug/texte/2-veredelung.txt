@@ -7,6 +7,8 @@ motiv schieber schaden bronze
 objekt 30474839 | Seidenmatt schwarze Felge mit feinen Speichen | 47 27, 74 47, 20 60, 56 50
 nah 17207531 | Schwarz beschichtete Speichen aus der Nähe | 50% 40%
 bilder 8712281 28293775 36202185 17207531 30474839
+aufbau start_farbe kreuz weg spalten kosten_fotos warum zeile fragen_zwei
+start bronze | Felge mit bronzefarbener Beschichtung
 ## Einleitung
 Beim Pulverbeschichten haftet fein gemahlener Lack elektrisch am Metall und verschmilzt im Ofen zu einer glatten Fläche. Das Ergebnis ist zäh, gleichmäßig und in vielen Farbtönen zu haben. Wir zeigen Ihnen, ob das Verfahren für Ihr Rad infrage kommt.
 ## Beschreibung | Was das Pulver *anders macht*
@@ -61,6 +63,9 @@ motiv schieber schwarz chrom
 objekt 27696673 | Hochglänzende Felge mit fünf Speichen an einem Oldtimer | 41 52, 57 66, 33 78, 50 25
 nah 38195055 | Silberne Kreuzspeichenfelge im Streiflicht | 50% 45%
 bilder 8712281 35088426 28293775 36202185 27696673
+aufbau start_regler platten lichtspiel fenster rotband doppel fragen_spalte
+start chrom | Felge in Chromoptik
+lupen 50 50 2.6 | 30 30 2.6 | 78 68 2.6 | 62 22 2.6
 ## Einleitung
 Chromoptik wirft das Licht hart und hell zurück, fast wie ein Spiegel. Erreicht wird der Effekt mit einem silbernen Speziallack und einer klaren Deckschicht. Ein galvanisches Bad braucht es dafür nicht, und die Felge behält ihr Gewicht.
 ## Beschreibung | Woher der *Spiegel* kommt
@@ -173,6 +178,9 @@ motiv schieber bronze chrom
 objekt 35088426 | Goldene Felge mit breitem, spiegelndem Rand | 62 31, 70 47, 45 68, 34 14
 nah 27696673 | Spiegelnde Felge an einem goldfarbenen Klassiker | 40% 55%
 bilder 8712281 21050460 12951626 35088426 27696673
+aufbau start_mitte streifen stapel rotband geteilt warum_gebiet fragen_linien
+start 35088426 | Goldene Felge mit breitem, spiegelndem Rand | 50% 60%
+bild 27696673 | Spiegelnde Felge an einem goldfarbenen Klassiker | 40% 55%
 ## Einleitung
 Unter dem Lack jeder Alufelge steckt Metall, das spiegeln kann. Beim Hochglanzverdichten reiben viele kleine Schleifkörper die Oberfläche so lange glatt, bis sie das Licht klar zurückwirft. Farbe kommt dabei keine zum Einsatz, der Glanz stammt vom Aluminium selbst.
 ## Beschreibung | Glatt bis in die *Poren*
@@ -227,6 +235,8 @@ motiv schieber schaden glanzgedreht 80 78 2.1
 objekt 17207531 | Glänzend schwarze Felge mit Wassertropfen | 66 27, 30 63, 50 49, 82 87
 nah 17216298 | Wassertropfen auf versiegeltem Lack | 50% 50%
 bilder 37112139 8712281 17207531 17216298 30474839
+aufbau start_kante tropfen versetzt filmband kosten_fotos warum zeile fragen_spalte
+start 17207531 | Glänzend schwarze Felge mit Wassertropfen | 50% 45%
 ## Einleitung
 Bremsstaub ist heiß, scharfkantig und voller Eisen. Auf ungeschütztem Lack frisst er sich fest. Eine Keramikversiegelung legt eine harte, glatte Schicht dazwischen. Der Staub bleibt außen liegen und geht bei der nächsten Wäsche leichter herunter.
 ## Beschreibung | Eine dünne Schicht mit *vier Aufgaben*
@@ -283,6 +293,7 @@ motiv 1410448 | Vergaser mit goldenem Ansaugtrichter an einem Motorrad | 45% 50%
 objekt 26616676 | Heck eines alten Motorrads mit Federbein und Auspuff | 28 38, 30 72, 60 44, 57 17
 nah 5111316 | Motorgehäuse aus blankem Aluminium | 60% 55%
 bilder 26616676 5111316 21050460 28293775 1410448
+aufbau start_links quadrate mosaik paar zettel doppel fragen_karten
 ## Einleitung
 Verkratzte Deckel, rostige Halter und ausgeblichene Abdeckungen lassen ein Motorrad alt aussehen. Mit einer Pulverbeschichtung bekommen die Teile eine zähe, gleichmäßige Farbe. Sie bauen aus, wir beschichten, und beim Zusammenbau wirkt Ihre Maschine wie frisch aus der Kiste.
 ## Beschreibung | Was sich am Motorrad *beschichten* lässt
@@ -339,6 +350,7 @@ motiv 10665635 | Bunt beschichtete Metallhaken in Rot, Blau, Grün und Gelb | 50
 objekt 12951626 | Viele kleine Metallringe übereinander | 38 30, 66 52, 25 66, 72 82
 nah 39994421 | Kugellager und Ringe aus Metall von oben | 50% 50%
 bilder 21050460 5684803 12951626 28293775 10665635
+aufbau start_streifen pfeiler fenster treppe kosten_warum zeile fragen_linien
 ## Einleitung
 Ein Halter, sechs Griffe, eine Handvoll Abdeckungen: Auch kleine Teile verdienen eine ordentliche Oberfläche. Wir beschichten Einzelstücke und kleine Serien aus Metall. Sie suchen die Farbe aus und bekommen Teile zurück, die alle gleich aussehen.
 ## Beschreibung | Vier Fragen vor dem *ersten Teil*
@@ -395,6 +407,8 @@ motiv 5684803 | Abplatzender blauer Lack auf rostigem Metall | 50% 40%
 objekt 27866004 | Gelb lackiertes Blech mit abgeplatzter Kante | 30 28, 72 45, 50 57, 24 86
 nah 5684803 | Rostige Stelle unter abgeplatztem Lack | 40% 74%
 bilder 27866004 26616676 5684803 21050460 5111316
+aufbau start_breit platten kosten_fotos kreuz band warum_gebiet fragen_zwei
+platten ab
 ## Einleitung
 Bevor ein altes Teil neu glänzt, muss die Vergangenheit herunter. Wir lösen Lack, Pulver und Rost von Motorradteilen und Metallteilen bis zu einem Quadratmeter Fläche. Zurück bekommen Sie blankes Metall, bereit für den nächsten Schritt.
 ## Beschreibung | Was unter der Farbe *zum Vorschein* kommt

@@ -133,6 +133,7 @@ class Zaehler(HTMLParser):
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag not in ("img", "input", "br", "meta", "link", "path", "source"): self.offen.append((tag, a.get("data-teil"), tag == "h2" or bool({"dach", "knopf"} & set((a.get("class") or "").split()))))
+    def handle_startendtag(self, tag, attrs): pass  # <path …/> schließt sich selbst
     def handle_endtag(self, tag):
         while self.offen and self.offen.pop()[0] != tag: pass
     def handle_data(self, d):

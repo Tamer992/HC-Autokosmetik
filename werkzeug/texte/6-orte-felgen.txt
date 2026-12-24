@@ -4,6 +4,9 @@ titel Felgenaufbereitung in Ludwigshafen: 5 klare Schritte | HC
 text Werkstatt im Stadtteil Oppau: Felgenaufbereitung für Ludwigshafen, vom Bordsteinschaden bis zum neuen Farbton. Bringen, zeigen, Angebot bekommen.
 worte Felgenaufbereitung, Ludwigshafen, Bordsteinschaden, Felgenreparatur, Felgenlackierung
 h1 Felgenaufbereitung in *Ludwigshafen*: Ihre Werkstatt im Norden der Stadt
+aufbau start_weg rolle treppe rotband ortsliste regler doppel fragen_spalte
+rolle schaden schwarz glanzgedreht
+regler schaden schwarz
 ## Einleitung
 Unsere Werkstatt steht im Nordring 48 in Oppau. Wer in Ludwigshafen wohnt oder arbeitet, zeigt uns die beschädigte Felge direkt am Auto. Sie bekommen eine Einschätzung am Rad, einen Vorschlag für den Ablauf und einen Termin für ein Rad oder den ganzen Satz.
 ## Beschreibung | Vom Bordstein bis zum *neuen Lack*
