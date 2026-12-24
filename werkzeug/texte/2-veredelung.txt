@@ -62,12 +62,12 @@ worte Chromoptik, Chromfelgen, Pulverbeschichtung, Felgenveredelung, Spiegelglan
 h1 Felgen in Chromoptik: *Heller Spiegelglanz* aus der Beschichtung
 motiv schieber schwarz chrom
 objekt 27696673 | Hochglänzende Felge mit fünf Speichen an einem Oldtimer | 41 52, 57 66, 33 78, 50 25
-nah 38195055 | Silberne Kreuzspeichenfelge im Streiflicht | 50% 45%
+nah rad-chrom-breit | Glänzendes Rad vor dunklem Hintergrund | 15% 50%
 bilder 8712281 35088426 28293775 36202185 27696673
 aufbau start_regler randbild lichtspiel fenster rotband doppel fragen_spalte
-schritt 27696673 | Spiegelnde Felge an einem Oldtimer | 40% 52%
+schritt rad-chrom | Silbern glänzende Felge an einem schwarzen Auto | 50% 50%
 start chrom | Felge in Chromoptik
-lupen 50 50 2.6 | 30 30 2.6 | 78 68 2.6 | 62 22 2.6
+lupen rad-chrom-mitte | rad-chrom-speichen | rad-chrom-rand | rad-chrom-umgebung
 ## Einleitung
 Chromoptik wirft das Licht hart und hell zurück, fast wie ein Spiegel. Erreicht wird der Effekt mit einem silbernen Speziallack und einer klaren Deckschicht. Ein galvanisches Bad braucht es dafür nicht, und die Felge behält ihr Gewicht.
 ## Beschreibung | Woher der *Spiegel* kommt
@@ -125,7 +125,7 @@ bilder 36202185 28293775 35088426 6503529 17192357
 aufbau start_farbe schichtrad lichtspiel geteilt farbkosten zeile fragen_zwei
 start candy-rot | Beispieldarstellung: Felge in Candy-Rot
 lupen 33 68 2.6 | 42 24 2.6 | 78 68 2.6 | 50 51 2.6
-bild 6503529 | Rot schimmernde Felge im Dunkeln | 70% 50%
+bild rad-candy | Rot schimmernde Felge an einem grauen Auto | 50% 60%
 ## Einleitung
 Im Schatten dunkel wie Kirschsaft, in der Sonne plötzlich leuchtend: Candy-Farben ändern sich mit dem Licht. Der Trick liegt im Aufbau. Unter der Farbe sitzt ein glänzender Metallton, den die durchscheinende Schicht einfärbt. So entsteht Farbe mit sichtbarer Tiefe.
 ## Beschreibung | Farbe wie *gefärbtes Glas*
@@ -179,11 +179,11 @@ h1 Felgen-Hochglanzverdichtung: *Aluminium*, das von selbst glänzt
 motiv schieber bronze chrom
 objekt 35088426 | Goldene Felge mit breitem, spiegelndem Rand | 62 31, 70 47, 45 68, 34 14
 nah 27696673 | Spiegelnde Felge an einem goldfarbenen Klassiker | 40% 55%
-bilder 8712281 37809250 14963318 35088426 27696673
-flaechen 35088426 24403519 13387441 27696673
+bilder rad-hg-beurteilen rad-hg-freilegen rad-hg-glaetten rad-hg-verdichten rad-hg-fertig
+flaechen rad-hg-schrauben rad-hg-aussenbett rad-hg-rand rad-hg-speichen
 aufbau start_mitte streifen stapel rotband geteilt warum_gebiet fragen_linien
-start 35088426 | Goldene Felge mit breitem, spiegelndem Rand | 50% 60%
-bild 27696673 | Spiegelnde Felge an einem goldfarbenen Klassiker | 40% 55%
+start rad-start-hochglanz | Breiter, glänzender Felgenrand mit kleinen Schrauben | 50% 30%
+bild rad-hg-auto | Glänzende Alufelge an einem dunkelblauen Sportwagen | 45% 60%
 ## Einleitung
 Unter dem Lack jeder Alufelge steckt Metall, das spiegeln kann. Beim Hochglanzverdichten reiben viele kleine Schleifkörper die Oberfläche so lange glatt, bis sie das Licht klar zurückwirft. Farbe kommt dabei keine zum Einsatz, der Glanz stammt vom Aluminium selbst.
 ## Beschreibung | Glatt bis in die *Poren*
@@ -236,10 +236,10 @@ worte Keramikversiegelung, Felgenversiegelung, Bremsstaub, Felgenschutz, Keramik
 h1 Felgen-Keramikversiegelung: *Bremsstaub* findet weniger Halt
 motiv schieber stumpf glanzgedreht
 objekt 17207531 | Glänzend schwarze Felge mit Wassertropfen | 66 27, 30 63, 50 49, 82 87
-nah 17216298 | Wassertropfen auf versiegeltem Lack | 50% 50%
-bilder 37112139 36542654 17207531 17785018 30474839
+nah rad-wasser | Wassertropfen auf einer schwarzen Speiche | 50% 50%
+bilder rad-ke-reinigung rad-hg-beurteilen rad-ke-entfetten rad-ke-auftragen rad-ke-aushaerten
 aufbau start_kante tropfen versetzt filmband kosten_fotos warum zeile fragen_spalte
-start 17207531 | Glänzend schwarze Felge mit Wassertropfen | 50% 45%
+start rad-start-keramik | Dunkelgraue Felge mit Wassertropfen | 50% 55%
 ## Einleitung
 Bremsstaub ist heiß, scharfkantig und voller Eisen. Auf ungeschütztem Lack frisst er sich fest. Eine Keramikversiegelung legt eine harte, glatte Schicht dazwischen. Der Staub bleibt außen liegen und geht bei der nächsten Wäsche leichter herunter.
 ## Beschreibung | Eine dünne Schicht mit *vier Aufgaben*
@@ -294,11 +294,13 @@ worte Motorradteile, Pulverbeschichtung, Motorrad, Anbauteile, Umbau
 h1 Pulverbeschichtung von Motorradteilen: *Neue Farbe* für Ihren Umbau
 motiv 1410448 | Vergaser mit goldenem Ansaugtrichter an einem Motorrad | 45% 50%
 objekt 37811512 | Motordeckel und Fußraste an einem Motorrad | 28 38, 30 72, 60 44, 57 17
-nah 5111316 | Motorgehäuse aus blankem Aluminium | 60% 55%
-bilder 28529942 5111316 14562088 38023619 21563632
-flaechen 26616676 8811516 5450163 37986590
-bild 36678620 | Motorradscheinwerfer mit Rost am Gehäuse | 60% 62%
+nah moto-deckel | Seidenmatt schwarzer Motordeckel mit vier Schrauben | 50% 50%
+bilder moto-zeigen:50%:15% moto-zerlegen:50%:25% moto-entlacken:50%:25% moto-beschichten:50%:20% moto-abholen:50%:10%
+flaechen moto-halter moto-raste:15%:75% moto-abdeckung moto-kleinteile
+bild moto-lampe | Scheinwerfer mit seidenmatt schwarzem Gehäuse | 50% 50%
 aufbau start_links quadrate mosaik paar zettel doppel fragen_karten
+start moto-start | Motor mit seidenmatt schwarzen Deckeln | 45% 60%
+zettel moto-kosten | Drei gebrauchte Halter in verschiedenen Größen | 45% 50%
 ## Einleitung
 Verkratzte Deckel, rostige Halter und ausgeblichene Abdeckungen lassen ein Motorrad alt aussehen. Mit einer Pulverbeschichtung bekommen die Teile eine zähe, gleichmäßige Farbe. Sie bauen aus, wir beschichten, und beim Zusammenbau wirkt Ihre Maschine wie frisch aus der Kiste.
 ## Beschreibung | Was sich am Motorrad *beschichten* lässt

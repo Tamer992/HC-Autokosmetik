@@ -43,9 +43,10 @@ def start_spalte(c):
 
 # --- Beschreibung ---
 def lichtspiel(c):
-    """Vier hohe Ausschnitte derselben Felge, unterschiedlich lang"""
+    """Vier hohe Ausschnitte, unterschiedlich lang: eigene Fotos (rad-…) oder Stellen derselben gerechneten Felge"""
+    def stelle(x, lage): return f'<img class="ganz" loading="lazy" src="bilder/{lage}.webp" width="600" height="1000" alt="{c.wort}, Beispielbild: {x}">' if lage.startswith("rad-") else lupe(f"bilder/felge-{ton}.webp", f"{c.wort}, Beispieldarstellung: {x}", *lage.split())
     ton = c.feld("start")[0]
-    teile = "\n    ".join(f"<li>{lupe(f'bilder/felge-{ton}.webp', f'{c.wort}, Beispieldarstellung: {x}', *lage.split())}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>" for (_, x, y), lage in zip(c.punkte("Beschreibung"), c.feld("lupen"), strict=True))
+    teile = "\n    ".join(f"<li>{stelle(x, lage)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>" for (_, x, y), lage in zip(c.punkte("Beschreibung"), c.feld("lupen"), strict=True))
     return f'''<section class="m-licht hell"><div class="rand" data-teil="Beschreibung">
   <div class="kopfzeile"><div>{c.h2("Beschreibung", "Die Leistung")}</div>
     {c.absaetze("Beschreibung")}</div>
@@ -337,11 +338,10 @@ def linien(c):
     delle = lambda y, tief, breit: f"M0 {y}C{120 - breit} {y} {120 - breit * .5} {y + tief * (1 - abs(y - 90) / 90):.0f} 120 {y + tief * (1 - abs(y - 90) / 90):.0f}S{120 + breit} {y} 240 {y}"
     return _zeichnungen(c, "m-dunkel", [feld(lambda y: f"M0 {y}L240 {y}"), feld(lambda y: delle(y, 26, 70)), feld(lambda y: f"M0 {y}L118 {y}L132 {y + 16}L240 {y + 16}"), feld(lambda y: f"M0 {y}L240 {y}") .replace("</svg>", '<path fill="#08090a" fill-opacity=".72" d="M60 0H180V180H60Z"/><path fill="none" stroke="#f5323c" stroke-width="3" stroke-dasharray="7 6" d="M60 0V180M180 0V180"/></svg>')], "Schematische Darstellung: Lichtstreifen auf dem Blech")
 def tropfen(c):
-    """Fünf Wassertropfen, flach auf ungeschütztem und rund auf geschütztem Lack"""
-    t = "".join(f'<path d="M{x - b} 150C{x - b - a} {150 - h * .8:.0f} {x - b * .62:.0f} {150 - h} {x} {150 - h}S{x + b + a} {150 - h * .8:.0f} {x + b} 150Z"/>' for x, b, h, a in ((110, 88, 20, 0), (320, 72, 38, 2), (510, 56, 60, 10), (690, 42, 82, 26), (870, 26, 98, 44)))
+    """Wasser auf rotem Lack: links ein flacher Film, rechts runde Tropfen"""
     return f'''<section class="m-tropfen m-dunkel m-raum"><div class="rand" data-teil="Beschreibung">
   {_kopf(c, "Beschreibung", "Die Leistung")}
-  <figure><svg viewBox="0 0 1000 176" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="nass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f4fb"/><stop offset=".55" stop-color="#6f8fa3"/><stop offset="1" stop-color="#22303a"/></linearGradient></defs><path class="grund" d="M0 150H1000V176H0Z"/><g fill="url(#nass)">{t}</g></svg><figcaption><span>Ohne Schutz</span><span>Schematische Darstellung</span><span>Mit Schutz</span></figcaption></figure>
+  <figure><img loading="lazy" src="bilder/wasser-lack.webp" width="1700" height="554" alt="{c.wort}, Beispielbild: links flacher Wasserfilm, rechts runde Wassertropfen auf rotem Lack"><figcaption><span>Ohne Schutz</span><span>Beispielbild</span><span>Mit Schutz</span></figcaption></figure>
   <ul>
     {_liste(c, "Beschreibung")}
   </ul>
@@ -411,7 +411,7 @@ def toenung(c):
 # --- Weitere Kosten ---
 def zettel(c):
     """Die Kosten stehen auf einem Werkstattzettel"""
-    return f'''<section class="m-zettel">{_bild(c, "bild", 1700, 1100)}
+    return f'''<section class="m-zettel">{_bild(c, "zettel" if "zettel" in c.s else "bild", 1700, 1100)}
   <div class="rand"><div class="papier" data-teil="Kosten">{c.h2("Kosten", "Kosten und Preise")}
     {c.absaetze("Kosten")}
     {c.fotoknopf}</div></div>
