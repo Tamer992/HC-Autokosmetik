@@ -158,7 +158,7 @@ def mass(c):
 
 def kosten_fotos(c):
     return f'''<section class="preis hell m-gedreht"><div class="rand">
-  {c.zweifotos}
+  {c.zweifotos.replace("Diese zwei Fotos reichen", "Diese Fotos helfen").replace("Die Stelle aus der Nähe", "Die Stelle schräg aus der Nähe")}
   <div data-teil="Kosten">{c.h2("Kosten", "Kosten und Preise")}
     {c.absaetze("Kosten")}</div>
 </div></section>'''

@@ -116,7 +116,7 @@ objekt 30474839 | Dunkle Felge mit schmalem Rand | 21 72, 27 42, 67 78, 56 50
 nah 37112139 | Eingeschäumtes Rad an einem hellen Auto | 50% 62%
 bilder 17192357 28293775 17207531 5661690 30474839
 aufbau start_kante szenen mass kante regler doppel fragen_spalte
-start 35088426 | Rand einer Aluminiumfelge aus der Nähe | 50% 74%
+start 35088426 | Rand einer Aluminiumfelge aus der Nähe | 50% 66%
 lupen 47 85 3 | 24 82 3 | 80 66 3 | 67 18 3.1
 regler schaden glanzgedreht
 ## Einleitung
