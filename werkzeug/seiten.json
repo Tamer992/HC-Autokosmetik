@@ -106,5 +106,47 @@
   "leistung": "Teile",
   "weg": 3,
   "raster": true
+ },
+ "fahrzeugaufbereitung/professionelle-fahrzeugaufbereitung/": {
+  "anliegen": "Professionelle Fahrzeugaufbereitung",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/lackaufbereitung/": {
+  "anliegen": "Professionelle Lackaufbereitung",
+  "leistung": "Lack",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/fahrzeugpolitur/": {
+  "anliegen": "Fahrzeugpolitur",
+  "leistung": "Lack",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/lackkratzer-entfernen/": {
+  "anliegen": "Lackkratzerentfernung",
+  "leistung": "Lack",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/lackversiegelung/": {
+  "anliegen": "Lackversiegelung",
+  "leistung": "Versiegelung",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/keramikversiegelung/": {
+  "anliegen": "Keramikversiegelung",
+  "leistung": "Versiegelung",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/neuwagenversiegelung/": {
+  "anliegen": "Neuwagenaufbereitung und Neuwagenversiegelung",
+  "leistung": "Versiegelung",
+  "weg": 3,
+  "raster": true
  }
 }
