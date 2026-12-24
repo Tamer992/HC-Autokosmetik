@@ -6,7 +6,8 @@
   let wahl = {}, geaendert = false, feldZuvor = null, ersetzt = null;
   const FEST = '[data-fest]', TEXT = '[contenteditable="plaintext-only"]';
   // Bilder, die übereinander liegen: ein Klick zeigt sie alle zur Auswahl
-  const STAPEL = '.patient, .schieber, .dreher, .bilder';
+  const STAPEL = '.patient, .schieber, .dreher, .bilder, .m-rad figure';
+  const lupe = (b) => b.closest('.m-lupe'); // vergrößerter Ausschnitt: Lage und Zoom stehen am Rahmen
 
   const neu = (tag, attr = {}, ...kinder) => {
     const e = document.createElement(tag);
@@ -108,7 +109,7 @@
 
   const lageVon = (b) => {
     const s = getComputedStyle(b);
-    if (b.dataset.hg) return ['--x', '--y'].map((n) => { const z = parseFloat(s.getPropertyValue(n)); return isNaN(z) ? 50 : z; });
+    if (b.dataset.hg || lupe(b)) return ['--x', '--y'].map((n) => { const z = parseFloat(s.getPropertyValue(n)); return isNaN(z) ? 50 : z; });
     return s.objectPosition.split(' ').map(parseFloat);
   };
 
@@ -123,8 +124,9 @@
     if (wahl.link) linkFeld.value = wahl.link.getAttribute('href') || '';
     if (b) {
       altBlock.hidden = hg; altFeld.value = b.getAttribute('alt') || '';
-      zoomBlock.hidden = !hg; lageBlock.hidden = !hg && getComputedStyle(b).objectFit !== 'cover';
+      zoomBlock.hidden = !hg && !lupe(b); lageBlock.hidden = zoomBlock.hidden && getComputedStyle(b).objectFit !== 'cover';
       [xFeld.value, yFeld.value] = lageVon(b);
+      if (lupe(b)) zFeld.value = 100 * getComputedStyle(b).getPropertyValue('--z') || 100;
       if (hg) zFeld.value = parseFloat(getComputedStyle(b).backgroundSize) || 100;
       const liste = wahl.stapel || [];
       stapelWahl.hidden = liste.length < 2;
@@ -273,8 +275,10 @@
     f.addEventListener('input', () => {
       const b = wahl.bild;
       if (!b) return;
-      if (f === zFeld) b.style.setProperty('--zoom', +f.value > 100 ? f.value + '%' : 'cover');
-      else if (b.dataset.hg) { b.style.setProperty('--x', xFeld.value + '%'); b.style.setProperty('--y', yFeld.value + '%'); }
+      const l = lupe(b);
+      if (l && f === zFeld) l.style.setProperty('--z', f.value / 100);
+      else if (f === zFeld) b.style.setProperty('--zoom', +f.value > 100 ? f.value + '%' : 'cover');
+      else if (b.dataset.hg || l) { (l || b).style.setProperty('--x', xFeld.value + '%'); (l || b).style.setProperty('--y', yFeld.value + '%'); }
       else b.style.objectPosition = `${xFeld.value}% ${yFeld.value}%`;
       geaendert = true;
     });

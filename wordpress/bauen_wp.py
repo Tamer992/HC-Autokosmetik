@@ -13,10 +13,12 @@ VORSCHAU = "http://v"
 
 ANGABEN = json.loads((QUELLE / "werkzeug/seiten.json").read_text(encoding="utf8"))
 ROUTE = "https://www.google.com/maps/dir/?api=1&destination=Nordring+48+67069+Ludwigshafen"
-KONTAKT = {"tel:+4917664605068": "#hc-tel", "mailto:info@hc-autokosmetik.de": "#hc-mail", "https://wa.me/4917664605068": "#hc-wa", ROUTE: "#hc-route",
+KARTE = "https://www.google.com/maps/search/?api=1&query=HC-Autokosmetik%2C+Nordring+48%2C+67069+Ludwigshafen"
+KONTAKT = {KARTE: "#hc-karte", "tel:+4917664605068": "#hc-tel", "mailto:info@hc-autokosmetik.de": "#hc-mail", "https://wa.me/4917664605068": "#hc-wa", ROUTE: "#hc-route",
            "https://www.instagram.com/hcautokosmetik/": "#hc-insta", "https://www.tiktok.com/@hc.autokosmetik": "#hc-tiktok", "https://www.google.com/maps?cid=16977670567434882055": "#hc-google"}
 wert = lambda k: f'<span data-wert="{k}"></span>'
-WERTE = [("Nordring 48, 67069 Ludwigshafen-Oppau", wert("adresse")), (">0176 64605068<", f'>{wert("telefon")}<'), (">info@hc-autokosmetik.de<", f'>{wert("email")}<'),
+WERTE = [('aria-label="Nordring 48, 67069 Ludwigshafen-Oppau, in Google Maps öffnen"', 'title="In Google Maps öffnen"'),  # die Adresse steht im Link selbst und kommt aus den Einstellungen
+         ("Nordring 48, 67069 Ludwigshafen-Oppau", wert("adresse")), (">0176 64605068<", f'>{wert("telefon")}<'), (">info@hc-autokosmetik.de<", f'>{wert("email")}<'),
          ("20 Google-Rezensionen", wert("bewertungen") + " Google-Rezensionen"), ("20 Kunden haben uns auf Google", wert("bewertungen") + " Kunden haben uns auf Google"),
          ("<dt>Öffnungszeiten</dt><dd>werden noch ergänzt</dd>", f'<dt>Öffnungszeiten</dt><dd>{wert("zeiten")}</dd>')]
 EIGENE = {"auto-rot-1600.webp": "auto-rot-2400.webp"}  # kleine Fassungen erzeugt WordPress selbst

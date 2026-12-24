@@ -34,7 +34,7 @@ function hc_rankmath_firma(): bool {
         'knowledgegraph_type' => 'company', 'knowledgegraph_name' => hc('firma'), 'website_name' => hc('firma'), 'knowledgegraph_logo' => hc_datei('bild_logo'), 'knowledgegraph_logo_id' => ctype_digit($logo) ? (int) $logo : 0,
         'local_business_type' => 'AutomotiveBusiness', 'url' => home_url('/'), 'email' => hc('email'), 'phone' => '+' . hc_nummer(hc('telefon')),
         'local_address' => ['streetAddress' => hc('strasse'), 'addressLocality' => $m[2] ?? hc('plzort'), 'addressRegion' => 'Rheinland-Pfalz', 'postalCode' => $m[1] ?? '', 'addressCountry' => 'DE'],
-        'social_additional_profiles' => implode("\n", array_filter([hc('instagram'), hc('tiktok')])), 'open_graph_image' => hc_datei('bild_teilen'),
+        'social_additional_profiles' => implode("\n", array_filter([hc('instagram'), hc('tiktok')])), 'open_graph_image' => hc_datei('bild_teilen'), '404_title' => 'Seite nicht gefunden %sep% %sitename%',
     ]));
     $module = (array) get_option('rank_math_modules', []);
     if (!in_array('local-seo', $module, true)) update_option('rank_math_modules', array_values(array_merge($module, ['local-seo'])));

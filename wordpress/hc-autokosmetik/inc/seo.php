@@ -10,7 +10,7 @@ add_filter('pre_get_document_title', fn($t) => hc_seo_plugin() || hc_meta('seo_t
 add_action('wp_head', function () {
     $u = get_template_directory_uri();
     echo '<meta name="theme-color" content="#0d0e10">' . "\n";
-    if (!has_site_icon()) echo '<link rel="icon" href="' . esc_url("$u/bilder/zeichen.svg") . '" type="image/svg+xml">' . "\n";
+    if (!has_site_icon()) echo '<link rel="icon" href="' . esc_url("$u/bilder/zeichen-96.png") . '" sizes="96x96" type="image/png">' . "\n" . '<link rel="apple-touch-icon" href="' . esc_url("$u/bilder/zeichen-180.png") . '">' . "\n";
     foreach (['700', '400'] as $f) echo '<link rel="preload" href="' . esc_url("$u/schrift/lato-latin-$f-normal.woff2") . '" as="font" type="font/woff2" crossorigin>' . "\n";
     if (!is_page() || post_password_required()) return;
     $s = get_queried_object();

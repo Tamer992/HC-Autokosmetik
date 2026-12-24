@@ -88,7 +88,8 @@ function hc_nummer(string $anzeige): string {
 /** Platzhalter-Links in den Inhalten => echte Adresse */
 function hc_linkziele(): array {
     return ['#hc-tel' => 'tel:+' . hc_nummer(hc('telefon')), '#hc-mail' => 'mailto:' . hc('email'), '#hc-wa' => 'https://wa.me/' . hc_nummer(hc('whatsapp')),
-        '#hc-insta' => hc('instagram'), '#hc-tiktok' => hc('tiktok'), '#hc-google' => hc('google'), '#hc-route' => hc('route')];
+        '#hc-insta' => hc('instagram'), '#hc-tiktok' => hc('tiktok'), '#hc-google' => hc('google'), '#hc-route' => hc('route'),
+        '#hc-karte' => 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode(hc('firma') . ', ' . hc('strasse') . ', ' . hc('plzort'))];
 }
 
 /** Platzhalter-Texte in den Inhalten => fertiges HTML */

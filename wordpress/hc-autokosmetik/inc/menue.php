@@ -65,7 +65,7 @@ function hc_kopf(): string {
     $tel = hc_wert('telefon');
     $mail = hc_wert('email');
     return hc_aktuell('<aside class="leiste" aria-label="Kontakt und Netzwerke"><div class="rand">
-  <span>' . hc_wert('adresse') . '</span>
+  <a href="' . $z['#hc-karte'] . '" target="_blank" rel="noopener" aria-label="' . hc_wert('adresse') . ', in Google Maps öffnen">' . hc_wert('adresse') . '</a>
   <a href="' . $z['#hc-tel'] . '">' . $tel . '</a>
   <a href="' . $z['#hc-mail'] . '">' . $mail . '</a>
   ' . hc_netz() . '

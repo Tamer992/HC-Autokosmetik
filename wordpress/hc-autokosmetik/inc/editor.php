@@ -47,7 +47,7 @@ add_action('wp_enqueue_scripts', function () {
     wp_localize_script('hc-editor', 'hcEditor', [
         'ajax' => admin_url('admin-ajax.php'), 'nonce' => wp_create_nonce("hc_speichern_$id"), 'id' => $id, 'stand' => get_post($id)->post_modified_gmt,
         'teile' => $teile, 'angaben' => "$angaben#kontakt",
-        'ziele' => array_merge([['#kontakt', 'Anfrageformular'], ['#hc-tel', 'Anrufen'], ['#hc-wa', 'WhatsApp'], ['#hc-mail', 'E-Mail'], ['#hc-route', 'Route planen'], ['#hc-google', 'Google-Profil'], ['#hc-insta', 'Instagram'], ['#hc-tiktok', 'TikTok']],
+        'ziele' => array_merge([['#kontakt', 'Anfrageformular'], ['#hc-tel', 'Anrufen'], ['#hc-wa', 'WhatsApp'], ['#hc-mail', 'E-Mail'], ['#hc-route', 'Route planen'], ['#hc-karte', 'Adresse in Google Maps'], ['#hc-google', 'Google-Profil'], ['#hc-insta', 'Instagram'], ['#hc-tiktok', 'TikTok']],
             array_map(fn($s) => [get_permalink($s), $s->post_title], get_pages(['sort_column' => 'post_title']) ?: [])),
     ]);
 });
@@ -59,7 +59,7 @@ function hc_stil(string $stil): string {
     $muster ??= [
         'left|top|--x|--y|--teil' => $prozent,
         'object-position' => "$prozent $prozent",
-        '--gross' => '\d{1,2}(?:\.\d+)?',
+        '--gross|--z' => '\d{1,2}(?:\.\d+)?',
         '--zoom' => '(?:\d{1,3}%|cover)',
         '--f|--ton' => '(?:#[0-9a-f]{3,8}|linear-gradient\([#\w\s.,%]+\))',
         '--bild' => 'url\((?:https?://|%%)[^"\'()<>\s\\\\]+\)',
