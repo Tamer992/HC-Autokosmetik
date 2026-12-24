@@ -11,7 +11,7 @@
 <!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=8">
+<link rel="stylesheet" href="css/stil.css?v=9">
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
@@ -88,21 +88,21 @@
   </div>
 </div></section>
 
-<section class="betrieb hell" id="betrieb"><div class="rand">
-  <div class="vorstellung">
-    <div><h2>HC-Autokosmetik in Oppau</h2>
+<section class="betrieb" id="betrieb">
+  <figure class="halle"><img loading="lazy" src="https://images.pexels.com/photos/3849554/pexels-photo-3849554.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="Dunkles Coupé unter Lichtleisten in einer Werkstatt"></figure>
+  <div class="rand">
+    <div class="vorstellung"><h2>HC-Autokosmetik in Oppau</h2>
       <p>Unsere Werkstatt liegt im Nordring 48, im Norden von Ludwigshafen. Hier waschen, polieren, drehen und beschichten wir, und hier übergeben wir Ihnen Ihr Fahrzeug persönlich.</p>
       <p>Unser Einzugsgebiet reicht über Mannheim, Frankenthal und Speyer bis nach Worms und Heidelberg.</p></div>
-    <figure><img loading="lazy" src="https://images.pexels.com/photos/29922284/pexels-photo-29922284.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Eingeschäumtes Fahrzeug in einer Waschhalle"></figure>
+    <div class="google">
+      <b class="note">5,0</b>
+      <p class="anzahl"><i role="img" aria-label="Fünf von fünf Sternen"></i>{{ANZAHL}} Google-Rezensionen,<br>alle mit fünf Sternen</p>
+      <figure><blockquote>„Der Chef ist super nett, sehr kompetent und immer freundlich gewesen.“</blockquote><figcaption>Aus einer Google-Rezension</figcaption></figure>
+      <a class="knopf gross linie" href="https://www.google.com/maps?cid=16977670567434882055" target="_blank" rel="noopener">Alle auf Google lesen</a>
+      <small>Stand: {{STAND}}. Google überprüft Rezensionen nicht.</small>
+    </div>
   </div>
-  <div class="google">
-    <div class="note"><h3>Google-Bewertungen</h3><p><b>5,0</b><i role="img" aria-label="Fünf von fünf Sternen"></i></p><p>{{ANZAHL}} Rezensionen, alle mit fünf Sternen</p></div>
-    <figure><blockquote>„Der Chef ist super nett, sehr kompetent und immer freundlich gewesen.“</blockquote><figcaption>Aus einer Google-Rezension</figcaption></figure>
-    <div class="mehr"><p>Darum geht es am häufigsten:</p><ul><li>Preis <span>7</span></li><li>Lack <span>3</span></li><li>Innenraum <span>3</span></li><li>Sorgfalt <span>3</span></li></ul>
-      <a class="knopf linie" href="https://www.google.com/maps?cid=16977670567434882055" target="_blank" rel="noopener">Alle auf Google lesen</a></div>
-    <small>Stand: {{STAND}}. Google überprüft Rezensionen nicht.</small>
-  </div>
-</div></section>
+</section>
 
 <section class="fragen hell"><div class="rand">
   <h2>Häufige Fragen</h2>
@@ -158,6 +158,6 @@
 <nav class="handleiste" aria-label="Schnellkontakt"><a href="tel:+4917664605068">Anrufen</a><a href="#kontakt">Termin anfragen</a></nav>
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=8" defer></script>
+<script src="js/seite.js?v=9" defer></script>
 </body>
 </html>
