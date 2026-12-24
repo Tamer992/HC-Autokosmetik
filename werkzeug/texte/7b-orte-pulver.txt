@@ -4,7 +4,10 @@ titel Pulverbeschichtung Frankenthal: Starke Farbe in 5 Schritten
 text Robuste Farbe für Winterräder, Anhänger und Motorrad: Pulverbeschichtung für Frankenthal, mit klaren Angaben, wo das Verfahren passt.
 worte Pulverbeschichtung, Frankenthal, Winterfelgen, Anhängerfelgen, Korrosionsschutz
 h1 Felgen-Pulverbeschichtung für *Frankenthal*: Zähe Farbe für harte Arbeit
-objekt 30474839 | Dunkle Felge an einem hellen Auto
+aufbau start_schraeg rolle platten ortsliste gebiet_karte warum_mitte nutzen_kosten fragen_spalte
+start 30474839 | Dunkle Felge an einem hellen Auto | 55% 50%
+rolle schaden chrom schwarz
+platten rost
 ## Einleitung
 Manche Räder müssen nicht glänzen, sie müssen halten. Am Anhänger, am Motorrad oder im Winterdienst zählt eine Schicht, die Salz und Steine wegsteckt. Pulver kann das gut. Für Räder aus Frankenthal klären wir in Oppau, wo es passt und wo Lack die bessere Wahl ist.
 ## Beschreibung | Schutz, *der dicker aufträgt*
@@ -56,7 +59,12 @@ titel Pulverbeschichtung Speyer: 5 Schritte zum echten Klassiker
 text Farbtöne wie früher oder ganz neu: Pulverbeschichtung für Speyer, mit Blick auf Klassiker, Glanzgrad und die Regeln für Autofelgen.
 worte Pulverbeschichtung, Speyer, Felgenfarbe, Seidenglanz, Originalton
 h1 Felgen-Pulverbeschichtung für *Speyer*: Farben mit Charakter
-objekt 35088426 | Goldfarbene Speichen und breiter Felgenrand
+aufbau start_farbe zeile paar drei radbogen ortsliste farbkosten fragen_karten
+start bronze | Felge mit bronzefarbener Beschichtung
+bild 26873593 | Goldfarbene Felge mit poliertem Rand | 50% 55%
+breit 13387441 | Goldene Felge mit feinen Speichen | 50% 55%
+drei 2286661 35088426 37809250
+nabe chrom
 ## Einleitung
 Ein Klassiker im falschen Hochglanz sieht schnell verkleidet aus. Wer in Speyer ein Auto mit Geschichte fährt, sucht deshalb den passenden Ton und den richtigen Glanz. Wir helfen bei der Auswahl und prüfen, ob Pulver oder Lack zu Rad und Baujahr passt.
 ## Beschreibung | Der Glanz *macht das Jahrzehnt*
@@ -106,7 +114,11 @@ titel Pulverbeschichtung Worms: 2 Räder, neue Farbe | HC
 text Motorradräder und Autofelgen aus Worms in neuer Farbe: Wo Pulverbeschichtung ihre Stärken hat, wie Sie zerlegen und was wir vorher prüfen.
 worte Pulverbeschichtung, Worms, Motorradfelgen, Gussräder, Winterprojekt
 h1 Felgen-Pulverbeschichtung für *Worms*: Vom Motorrad bis zum Auto
-objekt 1410448 | Blanke Motorteile eines Motorrads
+aufbau start_farbe gebiet_hell platten bogen farbkosten ortsliste geteilt fragen_spalte
+start candy-blau | Beispieldarstellung: Felge in Candy-Blau
+platten auf
+bogen schwarz
+bild 38023619 | Schwarzes Vorderrad eines Motorrads | 50% 60%
 ## Einleitung
 Wenn in Rheinhessen die Motorradsaison endet, beginnt in vielen Garagen die Bastelzeit. Räder ausbauen, Farbe wechseln, im Frühjahr neu starten. Wir beschichten Teile für Motorradfahrer aus Worms und beraten auch, wenn es um Autofelgen geht, für die andere Regeln gelten.
 ## Beschreibung | Räder mit *zwei Leben*
@@ -156,7 +168,12 @@ titel Pulverbeschichtung Heidelberg: Tiefe Farbe in 5 Schritten
 text Matt, Metallic, Candy oder Bronze: Pulverbeschichtung für Felgen aus Heidelberg. Mit Tipps zu Pflege, Licht und den Regeln für Pkw-Räder.
 worte Pulverbeschichtung, Heidelberg, Felgenveredelung, Effektfarbe, Farbtiefe
 h1 Felgen-Pulverbeschichtung für *Heidelberg*: Farben mit Tiefe
-objekt 36202185 | Felgen in verschiedenen Farben an einer Wand
+aufbau start_streifen bogen tiefe warum_mitte gebiet_foto ortsliste nutzen_kosten fragen_linien
+start 36202185 | Felgen in verschiedenen Farben an einer Wand | 50% 45%
+bilder 36202185 33056823 26873593 13350036 6503529
+bogen candy-rot
+bild 35088426 | Goldfarbene Speichen und breiter Felgenrand | 50% 50%
+ortsfoto 37726347 | Heidelberger Schloss und Alte Brücke über dem Neckar
 ## Einleitung
 Eine Farbe kann flach sein oder leben. Metallic, Bronze und durchscheinende Töne verändern sich mit Sonne und Schatten. Für Räder aus Heidelberg zeigen wir Ihnen, wie solche Effekte entstehen, was sie an Pflege brauchen und wann das Verfahren bei Autofelgen in Betracht kommt.
 ## Beschreibung | Schichten, *die zusammenspielen*

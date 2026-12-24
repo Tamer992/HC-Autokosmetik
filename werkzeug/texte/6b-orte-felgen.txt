@@ -4,6 +4,10 @@ titel Felgenaufbereitung Viernheim: 5 Schritte klar erklärt | HC
 text Enge Rampen, hohe Randsteine: Felgenaufbereitung für Viernheim bei Kratzern aus dem Parkhaus. Werkstatt in Ludwigshafen-Oppau, Abholung möglich.
 worte Felgenaufbereitung, Viernheim, Parkhaus, Felgenkratzer, Bordstein
 h1 Felgenaufbereitung für *Viernheim*: Kratzer aus Parkhaus und Kreisel
+aufbau start_schraeg paar leitsatz ortsliste weg mass gebiet_hell warum fragen_karten
+start 364305 | Rad und Kotflügel mit Kratzern an einem roten Auto | 60% 50%
+bild 12152878 | Rad eines dunklen Autos | 60% 60%
+breit 9258991 | Silberne Felge mit vielen Speichen | 45% 55%
 ## Einleitung
 Samstag am Rhein-Neckar-Zentrum, die Rampe ist eng, hinter Ihnen hupt jemand. Ein kurzes Schleifgeräusch, und der Felgenrand hat eine Kerbe mehr. Wir glätten solche Spuren in unserer Werkstatt in Oppau und lackieren die Stelle passend zum Rest Ihrer Felge.
 ## Beschreibung | Randschäden *genau betrachtet*
@@ -50,7 +54,11 @@ titel Felgenaufbereitung Bad Dürkheim: Neu in 5 Schritten | HC
 text Vor der ersten Ausfahrt an der Weinstraße: Felgenaufbereitung für Bad Dürkheim, vom Cabrio bis zum Familienkombi. Werkstatt in Oppau.
 worte Felgenaufbereitung, Dürkheim, Weinstraße, Cabrio, Felgenlack
 h1 Felgenaufbereitung für *Bad Dürkheim*: Bereit für die Weinstraße
-objekt 27696673 | Klassisches Auto mit polierten Rädern
+aufbau start_regler kante fenster rolle warum_gebiet ortsliste zettel fragen_linien
+motiv schieber schwarz chrom
+breit 27696673 | Spiegelnde Felge an einem goldfarbenen Klassiker | 50% 55%
+rolle schaden bronze chrom
+bild 13387443 | Goldene Felge mit poliertem Rand | 60% 60%
 ## Einleitung
 Mit den ersten Mandelblüten rollen in Bad Dürkheim die Cabrios aus den Garagen. Dann fällt auf, was der letzte Sommer an den Felgen hinterlassen hat. Wir bringen Ihre Räder über die Wintermonate in Form, damit die Saison mit frischem Glanz beginnt.
 ## Beschreibung | Räder von Autos, *die viel stehen*
@@ -100,7 +108,11 @@ titel Felgenaufbereitung Heidelberg: 5 Schritte, exakter Ton | HC
 text Felgenaufbereitung für Heidelberg: Kratzer auf schwarzen Felgen fallen sofort auf. Wir bessern Ränder aus und gleichen dunkle Farbtöne ab.
 worte Felgenaufbereitung, Heidelberg, Felgenlackierung, Leasing, Bordsteinkratzer
 h1 Felgenaufbereitung für *Heidelberg*: Dunkle Räder ohne helle Kratzer
-objekt 17207531 | Schwarze Felge mit schmalen Speichen
+aufbau start_links bogen kante versetzt ortsliste kosten_foto doppel fragen_zwei
+start 17207531 | Schwarze Felge mit schmalen Speichen | 50% 45%
+bogen schwarz
+breit 13870797 | Schwarze Felge an einem grauen Auto | 50% 62%
+bild 33056823 | Dunkle Felge mit bronzefarbenen Speichen | 50% 50%
 ## Einleitung
 Dunkle Felgen prägen das Bild vieler Autos zwischen Neuenheim und Rohrbach. Auf Schwarz leuchtet jeder Kratzer silbern. Wir bessern die Ränder in unserer Werkstatt in Oppau aus und treffen dabei Ton und Glanzgrad, auf die es bei dunklen Rädern ankommt.
 ## Beschreibung | Schwarz ist nicht *gleich Schwarz*
@@ -150,6 +162,10 @@ titel Felgenaufbereitung Grünstadt: 2 Seiten, starker Schutz | HC
 text Schotter, Feldwege, Landstraße: Felgenaufbereitung für Grünstadt bei Schrammen und Korrosion. Mit Abholservice und Werkstatt in Oppau.
 worte Felgenaufbereitung, Grünstadt, Leiningerland, Korrosion, Felgenschutz
 h1 Felgenaufbereitung für *Grünstadt*: Räder für Landstraße und Feldweg
+aufbau start_kante treppe bogen ortsliste geteilt kosten_fotos warum_gebiet fragen_linien
+start 14841231 | Rad eines Geländewagens auf einem matschigen Weg | 60% 70%
+bogen glanzgedreht
+bild 11400923 | Geländereifen mit Lehm im Profil | 50% 65%
 ## Einleitung
 Rund um Grünstadt führen viele Wege durch Weinberge und über Schotter. Steine springen gegen die Speichen, Lehm klebt in der Felge und hält die Feuchtigkeit fest. Wir reinigen, glätten und lackieren Räder, die im Leiningerland mehr mitmachen als in der Stadt.
 ## Beschreibung | Was Lehm und Splitt *anrichten*
@@ -199,6 +215,10 @@ titel Felgenaufbereitung Maxdorf: 1 Rad, exakter Farbton | HC
 text Nur eine Felge ist beschädigt? Wir gleichen sie an die anderen drei an. Felgenaufbereitung für Maxdorf, Birkenheide und Fußgönheim in Oppau.
 worte Felgenaufbereitung, Maxdorf, Einzelfelge, Farbabgleich, Felgenreparatur
 h1 Felgenaufbereitung für *Maxdorf*: Auch für ein einzelnes Rad
+aufbau start_karte kante rolle ortsliste warum geteilt gebiet_hell rotband fragen_zwei
+start 24403519 | Helle Felge mit poliertem Rand | 50% 55%
+rolle schaden schwarz glanzgedreht
+bild 31968465 | Felge mit feinen Speichen im Abendlicht | 50% 55%
 ## Einleitung
 Drei Räder sind in Ordnung, eines hat es am Garagentor erwischt. Dafür brauchen Sie keinen neuen Satz. Wir bereiten auch einzelne Felgen auf und passen Farbe und Glanz an die übrigen an. Von Maxdorf ist es nur ein kurzer Weg nach Oppau.
 ## Beschreibung | Eine Felge, die *nicht auffallen soll*

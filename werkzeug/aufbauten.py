@@ -86,7 +86,7 @@ def lesetext(c):
 # --- Ablauf ---
 def kante(c):
     """Die Oberkante des Abschnitts ist links rau und wird bis rechts glatt"""
-    teile = "\n    ".join(f"<li><h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>" for _, x, y in c.punkte("Ablauf"))
+    teile = _liste(c, "Ablauf")
     return f'''<section class="m-rau"><div class="rand">
   {c.h2("Ablauf", "Ablauf")}
   <ol data-teil="Ablauf">
@@ -106,8 +106,8 @@ def schichtrad(c):
 </div></section>'''
 
 def tiefe(c):
-    """Die Schritte gehen in die Tiefe und wieder hoch, dahinter liegt das Foto wie in einer Kerbe"""
-    n, alt, lage = c.feld("bild"); teile = "\n    ".join(f"<li><h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>" for _, x, y in c.punkte("Ablauf"))
+    """Die Schritte hängen unter dem Foto und gehen in die Tiefe und wieder hoch"""
+    n, alt, lage = c.feld("bild"); teile = _liste(c, "Ablauf")
     return f'''<section class="m-tiefe"><div class="rand">{c.h2("Ablauf", "Ablauf")}</div>
   <div class="kerbe"><img loading="lazy" src="{c.foto(n, 1900)}" width="1900" height="1267" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}">
   <ol data-teil="Ablauf">
@@ -143,7 +143,7 @@ def geteilt(c):
 
 def versetzt(c):
     n, alt, lage = c.feld("breit"); return f'''<section class="m-versetzt"><div class="rand">
-  <img loading="lazy" src="{c.foto(n, 1700)}" width="1700" height="960" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}">
+  <figure><img loading="lazy" src="{c.foto(n, 1700)}" width="1700" height="960" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}"><figcaption>Beispielbild</figcaption></figure>
   <div data-teil="Vorteile">{c.h2("Vorteile", "Vorteile")}
     {c.absaetze("Vorteile")}</div>
 </div></section>'''
@@ -264,10 +264,17 @@ def start_links(c): return f'''<section class="m-links m-dunkel">
   {_start(c, 1300, 1300)}
   <div class="rand"><div>{_worte(c)}</div></div>
 </section>'''
-def start_karte(c): return f'''<section class="m-zettelstart m-weiss">
+def start_karte(c): return f'''<section class="m-zettelstart m-dunkel">
   {_start(c, 1900, 1267)}
   <div class="rand"><div>{_worte(c)}</div></div>
 </section>'''
+def start_schraeg(c): return f'''<section class="m-startschraeg m-dunkel"><div class="rand"><div>{_worte(c)}</div></div>
+  {_start(c, 1500, 1200)}
+</section>'''
+def start_rund(c): return f'''<section class="m-startrund hell"><div class="rand">
+  <div>{_worte(c)}</div>
+  {_start(c, 1200, 1200)}
+</div></section>'''
 def start_streifen(c):
     """Text oben, darunter fünf Fotos aus der Arbeit, unterschiedlich lang"""
     m, alt, _ = c.feld("start"); erstes, *rest = [m, *(n for n in c.s["bilder"].split() if n != m)][:5]
@@ -480,6 +487,53 @@ def halb(c): return f'''<section class="m-halb m-dunkel">
   <div data-teil="Beschreibung">{c.h2("Beschreibung", "Beschreibung")}
     {c.absaetze("Beschreibung")}</div>
 </section>'''
+def rund(c):
+    """Rundes Foto neben dem Text"""
+    return f'''<section class="m-rund hell"><div class="rand">
+  <figure>{_bild(c, "bild", 900, 900)}<figcaption>Beispielbild</figcaption></figure>
+  <div data-teil="Beschreibung">{c.h2("Beschreibung", "Beschreibung")}
+    {c.absaetze("Beschreibung")}</div>
+</div></section>'''
+def schraeg(c): return f'''<section class="m-schraeg m-weiss">
+  <div data-teil="Beschreibung">{c.h2("Beschreibung", "Beschreibung")}
+    {c.absaetze("Beschreibung")}</div>
+  <figure>{_bild(c, "bild", 1400, 1200)}<figcaption>Beispielbild</figcaption></figure>
+</section>'''
+def dreispalt(c):
+    """Breites Foto mit der Überschrift, darunter die drei Absätze nebeneinander"""
+    return f'''<section class="m-dreispalt m-dunkel">
+  <div class="bild">{_bild(c, "bild", 1900, 900)}<div class="rand">{c.h2("Beschreibung", "Beschreibung")}</div></div>
+  <div class="rand text3" data-teil="Beschreibung">{c.absaetze("Beschreibung")}</div>
+  <p class="rand bildhinweis">Beispielbild</p>
+</section>'''
+def leitsatz(c):
+    """Der erste Satz steht links unter der Überschrift, der Rest läuft rechts in zwei Spalten"""
+    satz, rest = re.fullmatch(r"<p>(.+?[.?!]) (.+)", c.absaetze("Beschreibung"), re.S).groups()
+    return f'''<section class="m-leit m-weiss m-raum"><div class="rand" data-teil="Beschreibung">
+  <div>{c.h2("Beschreibung", "Beschreibung")}
+    <p class="leit">{satz}</p></div>
+  <div class="rest"><p>{rest}</div>
+</div></section>'''
+def bogen(c):
+    """Links ragt ein Rad ins Bild, die drei Absätze folgen seiner Rundung"""
+    return f'''<section class="m-bogen m-weiss"><figure><img loading="lazy" src="bilder/felge-{c.s["bogen"]}.webp" width="955" height="955" alt="{c.wort}, Beispieldarstellung: Felge von vorn"></figure>
+  <div data-teil="Beschreibung">{c.h2("Beschreibung", "Beschreibung")}
+    {c.absaetze("Beschreibung")}
+    <p class="bildhinweis">Beispieldarstellung</p></div>
+</section>'''
+def strasse(c):
+    """Fünf Ortsschilder an der Straße nach Oppau und zurück"""
+    teile = "\n    ".join(f'<li><b class="schild">{w}</b><h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>' for w, x, y in c.punkte("Ablauf"))
+    return _ablauf(c, "m-strasse hell", teile)
+def radbogen(c):
+    """Fünf Schritte im Bogen über dem Rad"""
+    return f'''<section class="m-radbogen m-dunkel"><div class="rand">
+  <div class="m-kopf"><div>{c.h2("Ablauf", "Ablauf")}</div></div>
+  <ol data-teil="Ablauf">
+    {_liste(c, "Ablauf")}
+  </ol>
+  <figure><img loading="lazy" src="bilder/felge-{c.s["nabe"]}.webp" width="955" height="955" alt="{c.wort}, Beispieldarstellung: Felge von vorn"><figcaption>Beispieldarstellung</figcaption></figure>
+</div></section>'''
 def gebiet_foto(c):
     q, alt = c.feld("ortsfoto"); return f'''<section class="m-gfoto m-weiss"><div class="rand">
   <div data-teil="Einzugsgebiet">{c.h2("Einzugsgebiet", "Ihr Weg zu uns")}
@@ -488,9 +542,9 @@ def gebiet_foto(c):
 </div></section>'''
 
 # --- Zusammenbau ---
-GRUND = {k: g for g, namen in {"dunkel": "schichtrad schnitt tiefe regler farbkosten mass gebiet_karte kreuz streifen lackbild linien tropfen filmband mosaik platten kosten_foto zettel fenster warum_gebiet halb",
-    "hell": "szenen lichtspiel kante pendel kosten_fotos ortsliste pfeiler rillen luftweg treppe stapel paar warum_mitte gebiet_hell fragen_spalte fragen_zwei fragen_linien fragen_karten",
-    "weiss": "lesetext geteilt versetzt nutzen_kosten doppel zeile quadrate weg band toenung rolle drei gebiet_foto", "rot": "spalten rotband", "halb": "kosten_warum", "schwarz": "warum"}.items() for k in namen.split()}
+GRUND = {k: g for g, namen in {"dunkel": "schichtrad schnitt tiefe regler farbkosten mass gebiet_karte kreuz streifen lackbild linien tropfen filmband mosaik platten kosten_foto zettel fenster warum_gebiet halb dreispalt radbogen",
+    "hell": "szenen lichtspiel kante pendel kosten_fotos ortsliste pfeiler rillen luftweg treppe stapel paar warum_mitte gebiet_hell fragen_spalte fragen_zwei fragen_linien fragen_karten rund strasse",
+    "weiss": "lesetext geteilt versetzt nutzen_kosten doppel zeile quadrate weg band toenung rolle drei gebiet_foto schraeg leitsatz bogen", "rot": "spalten rotband", "halb": "kosten_warum", "schwarz": "warum"}.items() for k in namen.split()}
 START = [n for n in globals() if n.startswith("start_")]
 
 def baue(c):

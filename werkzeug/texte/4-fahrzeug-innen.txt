@@ -3,13 +3,13 @@ titel Professionelle Innenraumreinigung: 4 Zonen im Auto | HC
 text Professionelle Innenraumreinigung gegen Krümel, Staub und klebrige Ablagen: So reinigen wir Teppich, Himmel, Armaturen und jede Fuge.
 worte Innenraumreinigung, Innenreinigung, Innenraum, Armaturen, Teppichreinigung
 h1 Professionelle Innenraumreinigung bis in *die letzte Fuge*
-motiv 17079839 | Aufgeräumter Innenraum mit Ledersitzen und Lenkrad | 50% 55%
+motiv 17079839 | Aufgeräumter Innenraum mit schwarzen Sitzen | 50% 55%
 objekt 17079839 | Blick durch die Fahrertür in einen gepflegten Innenraum | 65 32, 50 65, 65 72, 25 25
-nah 33825776 | Lüftungsdüse im Armaturenbrett | 50% 34%
-bilder 17079839 13850014 17791133 35449175 38439406
-flaechen 17079839 17791133 7343052:100% 35449175
+nah 12765620 | Cockpit mit Lenkrad und Mittelkonsole | 50% 50%
+bilder 14667486 9646265 17079839 4956900 15240779
+flaechen 12765620 15223424 8886311 35449175
 aufbau start_karte streifen stapel spalten doppel zettel fragen_spalte
-bild 33825776 | Lüftungsdüse im Armaturenbrett | 50% 34%
+bild 4956900 | Cockpit und Stoffsitz eines Kleinwagens | 45% 50%
 ## Einleitung
 Im Auto wird gegessen, telefoniert, gewartet und gespielt. Entsprechend sieht es nach einem Jahr aus. Wir räumen jede Ablage aus, holen den Staub aus Fugen und Düsen und reinigen Teppich, Himmel und Verkleidungen, bis das Einsteigen wieder Freude macht.
 ## Beschreibung | Vier Zonen mit *eigenem Schmutz*
@@ -60,12 +60,12 @@ titel Lederreinigung und Lederpflege: 4 wichtige Stellen | HC
 text Lederreinigung und Lederpflege für Ihre Autositze: Was gegen speckige Stellen, Jeansabrieb und trockene Nähte hilft und wann Farbe nötig ist.
 worte Lederreinigung, Lederpflege, Ledersitze, Autoleder, Lederversiegelung
 h1 Lederreinigung und Lederpflege: *Matt, sauber und weich*
-motiv 10316820 | Schwarzer Ledersitz mit perforierter Fläche | 50% 45%
-objekt 10316820 | Perforierter Ledersitz mit Seitenwange | 25 40, 40 60, 18 63, 62 30
+motiv 10316820 | Braune Ledersitze in einem Sportwagen | 50% 45%
+objekt 10316820 | Brauner Ledersitz mit Seitenwange | 25 40, 40 60, 18 63, 62 30
 nah 7343052 | Leder mit gelben Ziernähten | 45% 60%
 bilder 17632031 10316820 7343052 37055105 17079839
 aufbau start_spalte pfeiler fenster treppe kosten_foto doppel fragen_zwei
-bild 35449175 | Dunkle Türverkleidung mit farbiger Ziernaht | 60% 50%
+bild 16527891 | Perforiertes Leder mit Nähten aus der Nähe | 50% 50%
 ## Einleitung
 Neues Autoleder ist matt. Glänzt Ihr Sitz, liegt ein Film aus Hautfett, Schweiß und Staub darauf. Wir nehmen diesen Film schonend ab und geben dem Leder eine Pflege, die es geschmeidig hält und nicht klebt.
 ## Beschreibung | Wo Leder *zuerst altert*
@@ -118,9 +118,9 @@ titel Polsterreinigung fürs Auto: 5 sichere Schritte | HC
 text Polsterreinigung bei Kaffee, Milch und Schweißrändern: So werden Stoffsitze tief sauber und trocken. Mit Tipps für die ersten Minuten.
 worte Polsterreinigung, Sitzreinigung, Polster, Fleck, Stoffsitze
 h1 Polsterreinigung und Sitzreinigung: *Flecken raus*, Farbe zurück
-motiv 17791133 | Autositze in dunklem Innenraum | 50% 55%
-objekt 11790383 | Beiger Stoffsitz mit rotem Gurt | 55 70, 22 30, 6 90, 75 20
-nah 17632031 | Sitz mit orangen Streifen | 60% 50%
+motiv 14786437 | Sportsitz mit blauem Stoffmuster | 50% 45%
+objekt 11790383 | Schwarzer Sitz mit rotem Gurt | 55 70, 22 30, 6 90, 75 20
+nah 41063022 | Sitz mit kariertem Stoff in der Mitte | 50% 62%
 bilder 11790383 17632031 17791133 17079839 35449175
 aufbau start_mitte weg kreuz band kosten_warum zeile fragen_linien
 ## Einleitung
@@ -176,8 +176,8 @@ h1 Tierhaarentfernung im Auto: *Der Hund* darf weiter mitfahren
 motiv 28844461 | Hund sitzt auf dem Rücksitz eines Autos | 50% 45%
 objekt 28844461 | Hund auf dem Rücksitz | 60 85, 40 50, 16 74, 82 30
 nah 17079839 | Sitz und Teppich im Innenraum | 60% 80%
-bilder 28844461 17791133 11790383 17079839 13850014
-flaechen 11790383 28844461 7343052:100% 35449175
+bilder 14667486 14786437 8886311 17079839 17632031
+flaechen 41063022 28844461 8886311 35449175
 aufbau start_links quadrate filmband rotband geteilt warum_gebiet fragen_karten
 bild 17079839 | Sitz und Teppich im Innenraum | 60% 80%
 ## Einleitung
@@ -236,9 +236,9 @@ motiv 13850014 | Lüftungsdüse in einem dunklen Armaturenbrett | 50% 47%
 objekt 17791133 | Innenraum mit Sitzen und Mittelkonsole | 50 62, 24 34, 70 40, 40 84
 nah 13850014 | Runde Lüftungsdüse | 50% 47%
 bilder 17791133 11790383 13850014 33825776 17079839
-flaechen 17791133 35449175 13850014 7343052:100%
+flaechen 17791133 9646265 13850014 8886311
 aufbau start_kante streifen treppe fenster kosten_fotos warum zeile fragen_zwei
-breit 17791133 | Innenraum mit Sitzen und Mittelkonsole | 50% 55%
+breit 3894048 | Braune Ledersitze und Teppich in einem Innenraum | 50% 60%
 ## Einleitung
 Duftbäume überdecken, was stört. Nach ein paar Tagen riecht das Auto nach Vanille und Rauch zugleich. Wir suchen die Ursache, reinigen sie weg und behandeln die Luft danach mit Ozon, das auch in Ritzen und Lüftungskanäle gelangt.
 ## Beschreibung | Vier Orte, an denen *Geruch wohnt*
@@ -290,9 +290,9 @@ text Dampfreinigung mit trockenem Heißdampf löst Fett und Schmutz mit wenig Wa
 worte Dampfreinigung, Heißdampf, Autoreinigung, Innenraum, Hitze
 h1 Dampfreinigung fürs Auto: *Hitze löst*, was festklebt
 motiv 38439406 | Türgriff und Verkleidung im Auto | 65% 60%
-objekt 35449175 | Dunkle Türverkleidung mit roter Naht | 60 55, 50 78, 28 30, 78 25
+objekt 35449175 | Dunkle Türverkleidung mit oranger Naht | 60 55, 50 78, 28 30, 78 25
 nah 13850014 | Lüftungsdüse aus der Nähe | 50% 47%
-bilder 17791133 35449175 13850014 11790383 38439406
+bilder 12765620 8886311 35449175 11790383 20051443
 aufbau start_rahmen kreuz stapel spalten kosten_warum zeile fragen_linien
 ## Einleitung
 Klebrige Getränkehalter, Fett an den Schaltern, Limonade im Gurtschloss: Wo Bürste und Reiniger schlecht hinkommen, hilft Dampf. Er dringt in schmale Ritzen, weicht Verkrustetes auf und hinterlässt nur wenig Feuchtigkeit, die das Tuch gleich aufnimmt.
@@ -347,9 +347,9 @@ text Klimaanlagenreinigung gegen muffigen Geruch: So reinigen wir Verdampfer und
 worte Klimaanlagenreinigung, Klimaanlage, Desinfektion, Verdampfer, Innenraumfilter
 h1 Klimaanlagenreinigung und Desinfektion: *Frische Luft* aus jeder Düse
 motiv 33825776 | Lüftungsdüsen im Armaturenbrett | 50% 34%
-objekt 13850014 | Runde Lüftungsdüse in dunklem Leder | 50 47, 22 26, 78 66, 30 82
-nah 33825776 | Düse und Bedienknöpfe der Lüftung | 50% 34%
-bilder 33825776 17079839 13850014 17791133 35449175
+objekt 13850014 | Runde Lüftungsdüse im Armaturenbrett | 50 47, 22 26, 78 66, 30 82
+nah 33825776 | Lüftungsdüse aus der Nähe | 50% 34%
+bilder 33825776 7241841 13850014 4956900 12765620
 aufbau start_spalte luftweg mosaik geteilt rotband doppel fragen_karten
 ## Einleitung
 Sie schalten die Klimaanlage ein, und es riecht nach feuchtem Keller. Der Grund sitzt tief im Armaturenbrett am Verdampfer: Dort ist es dunkel, feucht und staubig. Wir reinigen diese Stelle und die Wege, durch die Ihre Atemluft kommt.

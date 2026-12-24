@@ -4,6 +4,11 @@ titel Fahrzeugaufbereitung Speyer: Echter Werterhalt, 5 Schritte
 text Ihr Auto soll noch viele Jahre halten? Fahrzeugaufbereitung für Speyer, die Lack, Leder und Dichtungen schützt. Besichtigung und Arbeit in Oppau.
 worte Fahrzeugaufbereitung, Speyer, Werterhalt, Lederpflege, Lackschutz
 h1 Fahrzeugaufbereitung für *Speyer*: Für Autos, die bleiben sollen
+aufbau start_rund weg dreispalt ortsliste kosten_warum gebiet_foto fenster fragen_spalte
+start 29811111 | Klassiker mit Blick auf Lenkrad und Armaturen | 50% 50%
+bild 28355523 | Ledersitz und Seitenfenster in einem älteren Auto | 50% 60%
+ortsfoto 38696264 | Dom zu Speyer von der Chorseite
+breit 14240060 | Lenkrad und Armaturen eines blauen Klassikers | 40% 50%
 ## Einleitung
 Nicht jeder möchte alle vier Jahre ein neues Auto. Viele Speyerer fahren ihren Wagen, solange er gute Dienste tut. Dafür muss er auch dort gepflegt sein, wo man selten hinsieht. Wir kümmern uns um Lack, Innenraum und Dichtungen, damit er Ihnen erhalten bleibt.
 ## Beschreibung | Pflege, *die weiterdenkt*
@@ -55,7 +60,11 @@ titel Fahrzeugaufbereitung Worms: 5 klare Schritte nach dem Winter
 text Salz raus, Glanz rein: Fahrzeugaufbereitung für Worms nach der kalten Jahreszeit. Teppiche, Radkästen, Lack und Scheiben in einem Termin in Oppau.
 worte Fahrzeugaufbereitung, Worms, Frühjahrsputz, Salzränder, Unterboden
 h1 Fahrzeugaufbereitung für *Worms*: Frühjahrsputz fürs ganze Auto
-objekt 28995189 | Schaum auf einer Autoscheibe
+aufbau start_karte drei warum_gebiet weg ortsliste versetzt zettel fragen_karten
+start 4870737 | Autospiegel und Scheibe unter Schaum bei der Handwäsche | 50% 56%
+drei 8886311 770536 6873177
+breit 37112139 | Eingeschäumtes Auto mit Rad | 50% 60%
+bild 6609263 | Vereiste Heckscheibe mit Wischer | 50% 50%
 ## Einleitung
 Im März zeigt die tief stehende Sonne alles: weiße Ränder im Teppich, graue Türschweller, Schlieren auf der Scheibe. Der Winter in Worms war kurz, seine Spuren bleiben. Wir holen Salz und Schmutz aus dem Auto, bevor sie im Sommer Schaden anrichten.
 ## Beschreibung | Salz sitzt *in jeder Ritze*
@@ -104,7 +113,9 @@ titel Fahrzeugaufbereitung Viernheim: 5 Schritte zum neuen Gefühl
 text Gerade einen Gebrauchten gekauft? Fahrzeugaufbereitung für Viernheim entfernt Spuren des Vorbesitzers aus Sitzen, Lüftung und Lack. In Oppau.
 worte Fahrzeugaufbereitung, Viernheim, Gebrauchtwagen, Innenraumreinigung, Vorbesitzer
 h1 Fahrzeugaufbereitung für *Viernheim*: Ihr Gebrauchter fängt neu an
-objekt 38439406 | Aufgeräumtes Cockpit mit Lenkrad
+aufbau start_breit schraeg warum_mitte gebiet_karte weg ortsliste nutzen_kosten fragen_zwei
+start 5111946 | Lenkrad und Armaturen in weichem Licht | 60% 45%
+bild 4956900 | Cockpit und Stoffsitz eines Kleinwagens | 45% 50%
 ## Einleitung
 Der Kaufvertrag ist unterschrieben, das Auto steht in Viernheim vor der Tür. Es fährt gut, riecht aber nach fremdem Parfüm, und im Türfach klebt ein altes Kaugummi. Wir entfernen, was der Vorbesitzer hinterlassen hat, und machen daraus Ihr Auto.
 ## Beschreibung | Fremde Spuren *gründlich beseitigt*
@@ -211,7 +222,10 @@ titel Fahrzeugaufbereitung Heidelberg: 1 Termin, klare Rechnung
 text Dienstwagen, Praxisauto, Kundentermine: Fahrzeugaufbereitung für Heidelberg mit planbarem Ablauf. Innenraum und Lack aus einer Hand in Oppau.
 worte Fahrzeugaufbereitung, Heidelberg, Dienstwagen, Innenreinigung, Firmenfahrzeug
 h1 Fahrzeugaufbereitung für *Heidelberg*: Der Dienstwagen macht guten Eindruck
-objekt 35449175 | Sauberer Innenraum mit Ledersitzen
+aufbau start_weg stapel lesetext ortsliste nutzen_kosten warum_mitte gebiet_foto fragen_karten
+bilder 29566906 41657504 14667486 35449175 12765620
+bild 10320382 | Lenkrad mit Tasten aus der Nähe | 50% 45%
+ortsfoto 37726347 | Heidelberger Schloss und Alte Brücke über dem Neckar
 ## Einleitung
 Vom Bahnstadt-Büro zum Kunden nach Walldorf, mittags ein Brötchen am Steuer, abends der Einkauf. Ein Dienstwagen in Heidelberg ist Büro, Kantine und Familienauto. Bevor der nächste Gast einsteigt, bringen wir Innenraum und Lack wieder in Ordnung.
 ## Beschreibung | Das Büro *auf Rädern*
@@ -263,7 +277,11 @@ titel Fahrzeugaufbereitung Grünstadt: 4 Pfoten, klarer Ablauf | HC
 text Pfoten, Haare, Matsch: Fahrzeugaufbereitung für Grünstadt und das Leiningerland. Wir reinigen Kofferraum, Polster und Lack nach vielen Ausflügen.
 worte Fahrzeugaufbereitung, Grünstadt, Hundehaare, Geländewagen, Polster
 h1 Fahrzeugaufbereitung für *Grünstadt*: Nach Wald, Feld und Hund
-objekt 28844461 | Hund schaut aus dem Autofenster
+aufbau start_schraeg stapel doppel dreispalt ortsliste rotband band fragen_zwei
+start 28844461 | Hund auf dem Rücksitz eines Autos | 50% 50%
+bilder 14667486 41063022 8886311 17079839 14841231
+bild 17791133 | Rückbank mit schwarzen Sitzen | 50% 55%
+breit 9582574 | Geländewagen mit offener Heckklappe | 50% 55%
 ## Einleitung
 Hinter Grünstadt beginnt das Leiningerland mit Wegen, die Hunde lieben und Autos hassen. Nach jedem Spaziergang bleiben Haare, Matsch und feuchter Geruch zurück. Wir reinigen Kofferraum, Polster und Lack so gründlich, dass auch Mitfahrer ohne Hund ohne Bedenken einsteigen.
 ## Beschreibung | Haare haben *Widerhaken*
@@ -315,7 +333,11 @@ titel Fahrzeugaufbereitung Maxdorf: Trocken und klar, 5 Schritte
 text Beschlagene Scheiben, muffige Luft? Fahrzeugaufbereitung für Maxdorf: Wir suchen die feuchte Stelle, reinigen den Innenraum und pflegen den Lack.
 worte Fahrzeugaufbereitung, Maxdorf, Feuchtigkeit, Schimmel, Geruchsentfernung
 h1 Fahrzeugaufbereitung für *Maxdorf*: Wenn das Auto muffig riecht
-objekt 13850014 | Lüftungsdüse im Armaturenbrett
+aufbau start_streifen spalten drei ortsliste doppel treppe kosten_foto fragen_spalte
+start 13850014 | Lüftungsdüse im Armaturenbrett | 50% 47%
+bilder 13850014 8886311 9646265 14667486 33825776
+drei 6873077 8886311 33825776
+bild 15240779 | Blätter am Wischer vor einer Windschutzscheibe | 60% 50%
 ## Einleitung
 Morgens in Maxdorf sind die Scheiben von innen nass, und beim Einsteigen riecht es nach Keller. Dann steckt Feuchtigkeit im Auto. Mit einem Duftbaum ist das nicht erledigt. Wir suchen die nasse Stelle, reinigen den Innenraum und bringen auch den Lack in Ordnung.
 ## Beschreibung | Erst suchen, *dann reinigen*

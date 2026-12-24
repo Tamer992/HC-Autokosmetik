@@ -4,7 +4,10 @@ titel CNC-Glanzdrehen Ludwigshafen: 5 Schritte, klarer Rat | HC
 text CNC-Glanzdrehen in Ludwigshafen: Was hinter milchigen Linien unter dem Klarlack steckt und welche Wege es für glanzgedrehte Felgen gibt.
 worte Glanzdrehen, Ludwigshafen, Diamantschliff, Korrosion, Glanzfläche
 h1 CNC-Glanzdrehen in *Ludwigshafen*: Milchige Felgen prüfen lassen
-objekt 20408753 | Glanzgedrehte Speichen einer Leichtmetallfelge
+aufbau start_spalte kante dreispalt zeile ortsliste regler kosten_warum fragen_spalte
+start 36542654 | Speichen einer Leichtmetallfelge aus der Nähe | 50% 50%
+bild 20408753 | Glanzgedrehte Speichen einer Leichtmetallfelge | 50% 45%
+regler schaden glanzgedreht 40 104 3
 ## Einleitung
 Ihre Felge hat eine silbern glänzende Front mit feinen Rillen, und darunter ziehen sich weiße Fäden durch den Klarlack? Dann ist die Schutzschicht undicht. Zeigen Sie uns das Rad in Oppau, wir prüfen Material, Schaden und die Möglichkeiten für diese besondere Oberfläche.
 ## Beschreibung | Eine Fläche aus *blankem Metall*
@@ -54,7 +57,11 @@ titel CNC-Glanzdrehen Mannheim: 3 Wege im Vergleich | HC
 text CNC-Glanzdrehen für Mannheim: Wir vergleichen Abdrehen und Lackieren, prüfen das Rad in Oppau und nennen Ihnen beide Wege mit Preis.
 worte Glanzdrehen, Mannheim, Felgenfront, Bicolor, Felgenlackierung
 h1 CNC-Glanzdrehen für *Mannheim*: Abdrehen oder besser lackieren?
-objekt 38195055 | Silberne Kreuzspeichenfelge im Streiflicht
+aufbau start_schraeg lesetext regler ortsliste radbogen kosten_fotos warum_gebiet fragen_karten
+start 4056596 | Zweifarbige Felge mit gedrehter Front | 50% 55%
+bild 38195055 | Silberne Kreuzspeichenfelge im Streiflicht | 50% 45%
+regler schwarz glanzgedreht
+nabe glanzgedreht
 ## Einleitung
 Zweifarbige Räder mit glänzender Front stehen auf vielen Autos in Mannheim. Nach ein paar Wintern und engen Parklücken fragt man sich: neu abdrehen, lackieren oder ersetzen? Wir prüfen das Rad in unserer Werkstatt jenseits des Rheins und legen Ihnen die Wege nebeneinander.
 ## Beschreibung | Drei Wege *im Vergleich*
@@ -104,7 +111,12 @@ titel CNC-Glanzdrehen Frankenthal: 5 Schritte klar erklärt | HC
 text CNC-Glanzdrehen für Frankenthal: Salz und Splitt setzen der Glanzfläche zu. Was wir für Ihre Räder tun und wie sie den nächsten Winter überstehen.
 worte Glanzdrehen, Frankenthal, Winterschäden, Streusalz, Felgenpflege
 h1 CNC-Glanzdrehen für *Frankenthal*: Hilfe nach dem Winter
-objekt 8712281 | Silberne Leichtmetallfelge mit breiten Speichen
+aufbau start_breit gebiet_hell radbogen drei fenster warum ortsliste kosten_foto fragen_spalte
+start 8712281 | Silberne Leichtmetallfelge mit breiten Speichen | 50% 50%
+nabe glanzgedreht
+drei 9258991 36542654 20408753
+breit 36202185 | Felgen an einer dunklen Wand | 50% 45%
+bild 24403519 | Helle Felge mit poliertem Rand | 50% 55%
 ## Einleitung
 Im Herbst war die glänzende Front noch makellos, im März ziehen sich graue Schlieren über die Speichen. Glanzgedrehte Felgen vertragen Salz schlecht. Wir schauen uns die Räder aus Frankenthal in Oppau an und sagen Ihnen, was sich retten lässt und wie.
 ## Beschreibung | Was Salz *mit der Front macht*
@@ -154,6 +166,10 @@ titel Pulverbeschichtung Ludwigshafen: Neue Farbe in 5 Schritten
 text Farbe aus Pulver statt aus der Dose: Felgen-Pulverbeschichtung in Ludwigshafen-Oppau, mit Farbmustern vor Ort und Prüfung des Verfahrens.
 worte Pulverbeschichtung, Ludwigshafen, Felgenfarbe, Farbmuster, Glanzgrad
 h1 Felgen-Pulverbeschichtung in *Ludwigshafen*: Farbe vor Ort aussuchen
+aufbau start_rund rolle spalten ortsliste zettel strasse doppel fragen_zwei
+start 10665635 | Bunt beschichtete Metallhaken in Rot, Blau, Grün und Gelb | 50% 50%
+rolle schaden bronze candy-blau
+bild 9331811 | Goldfarbene Felgen an einem weißen Auto | 50% 55%
 ## Einleitung
 Farben gibt es auf dem Bildschirm viele, am Auto wirken sie anders. In Oppau legen wir Muster direkt neben Ihren Lack. Sie sehen matt, seidig und glänzend im Tageslicht, und wir klären dabei, ob Pulver für Ihre Räder das richtige Verfahren ist.
 ## Beschreibung | Pulver *und seine Eigenarten*

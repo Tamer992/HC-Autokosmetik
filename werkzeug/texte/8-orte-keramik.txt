@@ -4,7 +4,11 @@ titel Keramikversiegelung Ludwigshafen: Starker Lack, 5 Schritte
 text Straßenparker, Industriestaub, Rheinnebel: Keramikversiegelung in Ludwigshafen-Oppau schützt den Lack. Mit Besichtigung am Auto und klarem Ablauf.
 worte Keramikversiegelung, Ludwigshafen, Lackschutz, Industriestaub, Flugrost
 h1 Keramikversiegelung in *Ludwigshafen*: Lackschutz für Stadt und Industrie
-objekt 17216297 | Wassertropfen auf schwarzem Lack
+aufbau start_rahmen filmband paar leitsatz gebiet_karte ortsliste kosten_warum fragen_zwei
+start 17216297 | Wassertropfen auf schwarzem Lack | 50% 50%
+bilder 6873177 28995189 35149473 32081745 31968459
+bild 37112139 | Auto unter dichtem Schaum | 50% 55%
+breit 17210495 | Hohe Wassertropfen auf hellem und dunklem Lack | 50% 50%
 ## Einleitung
 Wer in Ludwigshafen draußen parkt, kennt den feinen Belag auf der Haube. Verkehr, Bahn und Industrie hinterlassen Staub, der sich mit Regen in den Lack frisst. Eine Keramikversiegelung legt eine harte, glatte Schicht darüber. Aufgetragen wird sie bei uns in Oppau.
 ## Beschreibung | Staub ist nicht *gleich Staub*
@@ -51,7 +55,10 @@ titel Keramikversiegelung Mannheim: Neuwagen sicher in 5 Schritten
 text Neues Auto, alter Parkplatz: Keramikversiegelung für Mannheim, direkt nach der Übergabe oder nach einer Politur. Werkstatt in Ludwigshafen-Oppau.
 worte Keramikversiegelung, Mannheim, Neuwagen, Lackschutz, Kalkflecken
 h1 Keramikversiegelung für *Mannheim*: Schutz ab dem ersten Kilometer
-objekt 31968459 | Dunkles Auto mit eingeschalteten Scheinwerfern
+aufbau start_breit rund warum ortsliste nutzen_kosten strasse gebiet_foto fragen_spalte
+start 31968459 | Dunkles Auto mit eingeschalteten Scheinwerfern | 50% 55%
+bild 2127044 | Scheinwerfer und roter Lack eines neuen Autos | 60% 50%
+ortsfoto bilder/mannheim-wasserturm.webp | Mannheimer Wasserturm
 ## Einleitung
 Neues Auto, erste Woche in den Quadraten, und schon klebt etwas am Lack. In einer dichten Stadt passiert das schnell. Mit einer Keramikversiegelung starten Sie besser geschützt. Autofahrer aus Mannheim kommen dafür zu uns über den Rhein nach Oppau.
 ## Beschreibung | Der Lack hat *seinen besten Tag*
@@ -103,7 +110,11 @@ titel Keramikversiegelung Frankenthal: 5 Schritte, starker Lack
 text Weniger putzen, mehr fahren: Was eine Keramikversiegelung für Familienautos aus Frankenthal bringt, wie der Termin läuft und was sie nicht kann.
 worte Keramikversiegelung, Frankenthal, Familienauto, Autopflege, Lackpflege
 h1 Keramikversiegelung für *Frankenthal*: Weniger Putzen am Familienauto
-objekt 4870737 | Auto unter Schaum bei der Handwäsche
+aufbau start_schraeg drei treppe zettel band ortsliste warum_gebiet fragen_linien
+start 4870737 | Auto unter Schaum bei der Handwäsche | 60% 50%
+drei 17210495 31735831 35149473
+bild 15469368 | Scheinwerfer und nasse Front eines Autos | 50% 47%
+breit 37112139 | Eingeschäumtes Auto mit Rad | 50% 60%
 ## Einleitung
 Kita, Einkauf, Fußballplatz: Für lange Pflegerunden am Auto bleibt in vielen Familien keine Zeit. Eine Keramikversiegelung nimmt Ihnen einen Teil der Arbeit ab. Schmutz haftet schlechter, die Wäsche geht schneller. Die Beschichtung machen wir in Oppau, nicht weit von Frankenthal.
 ## Beschreibung | Gemacht für *den vollen Terminkalender*
@@ -153,7 +164,9 @@ titel Keramikversiegelung Speyer: 5 Schritte zum neuen Lackglanz
 text Viel Sonne, viel Blütenstaub: Keramikversiegelung für Autos aus Speyer. So bleibt die Farbe klar, und das müssen Sie bei der Pflege wissen.
 worte Keramikversiegelung, Speyer, UV-Schutz, Blütenstaub, Lackglanz
 h1 Keramikversiegelung für *Speyer*: Klare Farbe trotz Sommer und Sonne
-objekt 32081745 | Wasser perlt von einer blaugrünen Motorhaube
+aufbau start_weg leitsatz strasse versetzt ortsliste doppel kosten_foto fragen_linien
+breit 32081745 | Wasser perlt von einer blaugrünen Motorhaube | 50% 40%
+bild 32692329 | Lichtkante auf grünem Metalliclack | 45% 50%
 ## Einleitung
 In der Rheinebene bei Speyer beginnt der Frühling früh, und der Sommer ist lang. Schön für den Biergarten, anstrengend für Autolack. UV-Licht, Blütenstaub und Insekten setzen ihm zu. Eine Keramikversiegelung hilft, Farbe und Glanz länger zu bewahren.
 ## Beschreibung | Was Sommer *mit Lack macht*
@@ -203,7 +216,10 @@ titel Keramikversiegelung Worms: 5 Schritte, starker Schutz | HC
 text Täglich über A61 und B9: Keramikversiegelung für Vielfahrer aus Worms. Was sie gegen Insekten, Salz und Schmutz leistet und wie Sie den Termin planen.
 worte Keramikversiegelung, Worms, Vielfahrer, Streusalz, Pendler
 h1 Keramikversiegelung für *Worms*: Schutz für Autos mit vielen Kilometern
-objekt 17210495 | Hohe Wassertropfen auf hellem und dunklem Lack
+aufbau start_mitte spalten halb ortsliste mosaik kosten_fotos doppel fragen_karten
+start 34247641 | Dunkles Auto von der Seite | 50% 60%
+bild 15469368 | Scheinwerfer und nasse Front eines Autos | 50% 47%
+bilder 17210495 31968459 37112139 35149473 32081745
 ## Einleitung
 Wer täglich von Worms nach Ludwigshafen, Mannheim oder Mainz pendelt, sammelt Schmutz im Schnelldurchlauf: Gischt, Salz, Bremsstaub, Insekten. Eine Keramikversiegelung sorgt dafür, dass davon weniger hängen bleibt. Die Werkstatt in Oppau liegt für viele Pendler ohnehin auf dem Weg.
 ## Beschreibung | Die Front trägt *die Hauptlast*
@@ -255,7 +271,12 @@ titel Keramikversiegelung Heidelberg: Tiefer Glanz, 5 Schritte
 text Schwarz zeigt jeden Kratzer. Keramikversiegelung für dunkle Autos aus Heidelberg: Politur, Beschichtung und Pflege unter Bäumen und am Neckar.
 worte Keramikversiegelung, Heidelberg, Hologramme, Baumharz, Testfeld
 h1 Keramikversiegelung für *Heidelberg*: Wenn Schwarz wieder schwarz ist
-objekt 10905352 | Dunkle Motorhaube mit klaren Spiegelungen
+aufbau start_karte gebiet_foto mosaik schraeg ortsliste band kosten_warum fragen_karten
+start 37826614 | Schwarzer Oldtimer mit Tropfen auf dem Lack | 50% 35%
+ortsfoto 37726347 | Heidelberger Schloss und Alte Brücke über dem Neckar
+bilder 36215899 6873177 20042048 17216298 20051443
+bild 10905352 | Dunkle Motorhaube mit klaren Spiegelungen | 50% 45%
+breit 15340340 | Schwarze Motorhaube mit Scheibenwischern | 50% 50%
 ## Einleitung
 Dunkle Autos stehen in Heidelbergs Straßen in langer Reihe, viele davon unter alten Bäumen. Harz, Blüten und Staub sieht man auf Schwarz sofort, Kratzer ebenso. Wir polieren den Lack klar und schützen ihn mit Keramik, damit die Tiefe der Farbe erhalten bleibt.
 ## Beschreibung | Dunkler Lack *verzeiht nichts*

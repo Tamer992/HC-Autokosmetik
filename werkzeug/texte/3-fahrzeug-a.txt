@@ -121,7 +121,7 @@ h1 Fahrzeugpolitur mit der Maschine: *Der Lack spiegelt* wieder
 motiv 10905352 | Dunkelblaue Motorhaube, in der sich Bäume spiegeln | 50% 45%
 objekt 32692329 | Grüner Kotflügel mit scharfer Lichtkante | 50 25, 58 47, 22 68, 88 40
 nah 37826614 | Glänzender schwarzer Kotflügel mit Tropfen | 50% 35%
-bilder 4870737 10905352 32692329 2127044 17216298
+bilder 4870737 10905352 20042048 35149473 20051443
 aufbau start_kante filmband geteilt kreuz kosten_fotos doppel fragen_spalte
 bild 37826614 | Glänzender schwarzer Kotflügel mit Tropfen | 50% 35%
 ## Einleitung
@@ -239,7 +239,7 @@ h1 Lackversiegelung: *Regen perlt ab*, der Glanz bleibt
 motiv 32081745 | Wasser läuft in Bahnen über eine blaugrüne Motorhaube | 50% 40%
 objekt 32081745 | Motorhaube mit Regentropfen im Tageslicht | 30 30, 66 45, 55 66, 28 84
 nah 17210495 | Wassertropfen auf hellem und dunklem Lack | 50% 50%
-bilder 28995189 10905352 17216298 32081745 37826614
+bilder 28995189 6873177 35149473 32081745 37826614
 aufbau start_breit tropfen paar mosaik rotband doppel fragen_linien
 bild 10905352 | Motorhaube mit klaren Spiegelungen | 50% 45%
 ## Einleitung
@@ -356,7 +356,8 @@ h1 Neuwagenaufbereitung und Neuwagenversiegelung *vor der ersten Schramme*
 motiv 31968459 | Dunkles Auto mit leuchtenden Scheinwerfern in der Dämmerung | 50% 55%
 objekt 29566906 | Reihe neuer Autos auf einem Platz | 84 50, 55 46, 48 78, 20 42
 nah 2127044 | Scheinwerfer und roter Lack eines neuen Autos | 50% 50%
-bilder 29566906 28995189 10905352 17216298 31968459
+bilder 30905268 2127044 28995189 35149473 17216298
+flaechen 29566906 6873177 10905352 31735831
 aufbau start_rahmen fenster quadrate filmband kosten_warum zeile fragen_karten
 ## Einleitung
 Bis ein Neuwagen bei Ihnen steht, war er auf Schiff, Zug, Lkw und mehreren Parkplätzen. Er wurde entwachst, gewaschen und umgestellt. Wir entfernen die Spuren dieser Reise und schützen den Lack, solange er so gut ist wie nie wieder.

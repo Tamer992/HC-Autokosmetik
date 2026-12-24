@@ -56,6 +56,11 @@ titel Felgenaufbereitung Frankenthal: 4 Räder, neuer Lack | HC
 text Sommerräder im Winter, Winterräder im Sommer: Felgenaufbereitung für Frankenthal, passend zum Radwechsel. Werkstatt in Oppau, Abholung möglich.
 worte Felgenaufbereitung, Frankenthal, Radwechsel, Winterräder, Felgenlack
 h1 Felgenaufbereitung für *Frankenthal*, passend zum nächsten Radwechsel
+aufbau start_mitte rund regler warum rotband radbogen ortsliste zeile fragen_linien
+start 17785018 | Rad mit Regentropfen an einem dunklen Auto | 50% 78%
+bild 770536 | Verschmutztes Rad mit eingebranntem Staub | 34% 60%
+regler schaden glanzgedreht
+nabe schwarz
 ## Einleitung
 Nach dem Radwechsel liegen vier Felgen im Keller, und zum ersten Mal sieht man sie bei Licht: Kratzer, Rostpunkte, stumpfer Lack. Das ist der beste Moment für eine Aufbereitung. Ihr Auto fährt auf dem anderen Satz weiter, während wir in Oppau arbeiten.
 ## Beschreibung | Was ein Winter *hinterlässt*
@@ -105,7 +110,11 @@ titel Felgenaufbereitung Mutterstadt: 4 Räder, starker Lack | HC
 text Felgenaufbereitung für Mutterstadt: Viele Autobahnkilometer hinterlassen Steinschläge. Wir bereiten Räder in Oppau auf, einzeln oder als Satz.
 worte Felgenaufbereitung, Mutterstadt, Steinschlag, Felgenlack, Alufelgen
 h1 Felgenaufbereitung für *Mutterstadt*: Wenn Autobahn Spuren hinterlässt
-objekt 17192357 | Graue Felge auf nassem Asphalt
+aufbau start_streifen strasse bogen kosten_warum regler ortsliste gebiet_karte fragen_karten
+start 17192357 | Graue Felge auf nassem Asphalt | 50% 50%
+bilder 17192357 13870797 9258991 31968465 4056596
+bogen schaden
+regler schaden schwarz
 ## Einleitung
 Mutterstadt liegt zwischen A61 und A65, und viele hier fahren jeden Tag Autobahn. Kleine Steine schlagen Punkte in den Felgenlack, dazu kommt Bremsstaub in Mengen. Wir nehmen die beschädigte Schicht ab und bauen den Lack in unserer Werkstatt neu auf.
 ## Beschreibung | Viele kleine Punkte statt *ein großer Kratzer*
@@ -207,7 +216,10 @@ titel Felgenaufbereitung Worms: 4 Räder bequem abgeholt | HC
 text Felgenaufbereitung für Worms mit Abholung: Wir holen Ihre vier Räder ab, bereiten sie in Ludwigshafen-Oppau auf und bringen sie zurück.
 worte Felgenaufbereitung, Worms, Abholservice, Felgenreparatur, Radsatz
 h1 Felgenaufbereitung für *Worms*: Wir holen Ihre Räder ab
-objekt 5661690 | Felgen nebeneinander im Regal
+aufbau start_regler halb zeile ortsliste kosten_warum pendel band fragen_zwei
+motiv schieber schaden glanzgedreht
+bild 34357287 | Abmontierte Räder in einer Garage | 50% 60%
+breit 36202185 | Felgen an einer dunklen Wand | 50% 45%
 ## Einleitung
 Von Worms nach Oppau und zurück, das Ganze zweimal: Für einen Satz Felgen ist das viel Fahrerei. Deshalb holen wir abmontierte Räder nach Absprache bei Ihnen ab. Sie schicken Fotos, wir kommen vorbei, und Ihr Auto bleibt auf dem anderen Satz mobil.
 ## Beschreibung | Was wir aus *vier Rädern* machen

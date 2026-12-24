@@ -8,6 +8,8 @@ Jede Seite beginnt mit `=== pfad/ | Name aus Cans Liste`. Darunter Kopfzeilen (F
 - Ortsseiten: Feld `ort`, `objekt` ohne Punkte oder weglassen (dann Lupe mit drei Schäden)
 - `+ Titel: Text` = Punkt oder Schritt, `+ (Ort) Titel: Text` = Schritt auf Ortsseiten, `? Frage` und Antwort in der nächsten Zeile
 - `[[Name]]` oder `[[Name|Text]]` = Link
+- `aufbau`: Reihenfolge der Bausteine aus `werkzeug/aufbauten.py` (Start zuerst, `fragen_*` zuletzt). Felder dazu: `start`, `bild`, `breit` (`ID | Bildtext | Lage`), `bilder` (fünf IDs), `drei` (drei IDs), `rolle` (drei Felgenfarben), `regler` (vorher nachher), `bogen` und `nabe` (Felgenfarbe), `platten`, `ortsfoto`. Felgenfarben sind die Namen in `bilder/felge-*.webp`
+- Jedes Foto zeigt das, was die Überschrift nennt, und der Bildtext beschreibt das Foto
 
 Textregeln: kurz und direkt, keine Weichmacher, keine Gedankenstriche, keine künstlichen Gegensätze, nichts erfinden, Fehlendes als `[ERGÄNZEN: …]`. Keine Preise, Jahre, Fahrzeiten, Garantien. Abholung nur für Felgen. Pkw-Felgen: Abdrehen, Pulver über 100 °C, Strahlen, thermisches Entlacken, Schweißen und Richten sind laut Richtlinie nicht vorgesehen, das steht in den Fragen der betroffenen Seiten.
 

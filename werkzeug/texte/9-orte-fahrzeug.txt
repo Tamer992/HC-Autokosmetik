@@ -4,7 +4,10 @@ titel Fahrzeugaufbereitung Ludwigshafen: 5 klare Schritte | HC
 text Fahrzeugaufbereitung in Ludwigshafen-Oppau: Lack, Innenraum, Polster und Felgen aus einer Werkstatt. Besichtigung vor Ort, danach klare Preise.
 worte Fahrzeugaufbereitung, Ludwigshafen, Innenreinigung, Lackpolitur, Autopflege
 h1 Fahrzeugaufbereitung in *Ludwigshafen*: Innen, außen und in Ihrer Nähe
-objekt 37112139 | Auto unter dichtem Schaum
+aufbau start_spalte treppe schraeg kosten_fotos fenster ortsliste warum_gebiet fragen_zwei
+start 28995189 | Eingeschäumtes Auto bei der Handwäsche | 50% 50%
+bild 17079839 | Blick durch die Fahrertür in einen sauberen Innenraum | 40% 50%
+breit 3894048 | Braune Ledersitze in einem hellen Innenraum | 40% 60%
 ## Einleitung
 Schichtdienst, Stau auf der Hochstraße, Einkauf auf dem Rückweg: Das Auto ist in Ludwigshafen Arbeitsgerät und Wohnzimmer zugleich. Irgendwann sieht man ihm das an. In unserer Werkstatt in Oppau reinigen, polieren und schützen wir es, einzeln nach Bedarf oder als Ganzes.
 ## Beschreibung | Ein Auto, *viele Baustellen*
@@ -56,7 +59,11 @@ titel Fahrzeugaufbereitung Mannheim: Neuer Glanz vor dem 1. Foto
 text Auto verkaufen in Mannheim? Eine Fahrzeugaufbereitung bringt Lack und Innenraum in Form für Fotos und Besichtigung. Werkstatt in Oppau.
 worte Fahrzeugaufbereitung, Mannheim, Autoverkauf, Verkaufsfotos, Gebrauchtwagen
 h1 Fahrzeugaufbereitung für *Mannheim*: Gut vorbereitet zum Verkauf
-objekt 32692329 | Dunkler Lack mit klarer Spiegelung
+aufbau start_mitte warum_mitte leitsatz filmband ortsliste versetzt rotband gebiet_foto fragen_spalte
+start 9702325 | Autos nebeneinander in einer Halle | 50% 60%
+bilder 12765620 32692329 17079839 35149473 31968459
+breit 30905268 | Sportwagen in einem Ausstellungsraum | 50% 62%
+ortsfoto bilder/mannheim-wasserturm.webp | Mannheimer Wasserturm
 ## Einleitung
 Das Inserat steht, die Fotos sind gemacht, und trotzdem meldet sich niemand. Oft liegt es am ersten Eindruck. Wir bereiten Gebrauchtwagen aus Mannheim für den Verkauf vor, innen und außen, damit Fotos und Besichtigung überzeugen.
 ## Beschreibung | Worauf Käufer *zuerst schauen*
@@ -108,7 +115,11 @@ titel Fahrzeugaufbereitung Frankenthal: 5 Sitze wie neu | HC
 text Krümel, Flecken, Sonnencreme: Fahrzeugaufbereitung für Familienautos aus Frankenthal, mit Kindersitz-Nischen, Polstern und Lack. In Oppau.
 worte Fahrzeugaufbereitung, Frankenthal, Kindersitz, Polsterreinigung, Sonnencreme
 h1 Fahrzeugaufbereitung für *Frankenthal*: Das Familienauto atmet auf
-objekt 17079839 | Heller Innenraum mit sauberen Sitzen
+aufbau start_links gebiet_hell lesetext kosten_warum filmband ortsliste versetzt fragen_linien
+start 15223424 | Heller Innenraum mit sauberen Sitzen | 50% 55%
+bild 8886304 | Helle Rückbank mit drei Sitzplätzen | 50% 60%
+bilder 4223831 8886311 31735831 9646265 20051443
+breit 17079839 | Blick durch die Fahrertür in einen sauberen Innenraum | 50% 55%
 ## Einleitung
 Unter dem Kindersitz liegt ein halber Keks, in der Türablage klebt Saft, und im Kofferraum ist noch Sand vom letzten Urlaub. Familienautos aus Frankenthal bekommen bei uns eine Grundreinigung, die in die Ritzen geht. Der Lack kommt gleich mit an die Reihe.
 ## Beschreibung | Wo Staubsauger *nicht hinkommen*
@@ -160,7 +171,10 @@ titel Fahrzeugaufbereitung Mutterstadt: 3 Zonen, klarer Preis | HC
 text Lieferwagen, Kombi, Marktfahrzeug: Fahrzeugaufbereitung für Mutterstadt. Laderaum, Fahrerplatz und Lack werden in Oppau gründlich gereinigt.
 worte Fahrzeugaufbereitung, Mutterstadt, Transporter, Gewerbefahrzeug, Fahrerplatz
 h1 Fahrzeugaufbereitung für *Mutterstadt*: Saubere Autos für harte Tage
-objekt 11790383 | Lenkrad und Armaturen aus der Nähe
+aufbau start_kante schraeg mosaik ortsliste gebiet_karte kosten_warum spalten fragen_linien
+start 27959932 | Weißer Transporter am Straßenrand | 50% 60%
+bild 14667486 | Leerer, sauberer Kofferraum | 50% 60%
+bilder 10096860 12700835 4956900 8886311 4620555
 ## Einleitung
 Rund um den Pfalzmarkt beginnt der Tag früh, und die Autos haben gut zu tun. Erde, Kisten, Pendelverkehr zur A61: Nach ein paar Monaten sieht man das innen wie außen. Wir reinigen Arbeitsautos und Privatwagen aus Mutterstadt und halten sie vorzeigbar.
 ## Beschreibung | Fahrerplatz, Laderaum, *Karosserie*

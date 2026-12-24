@@ -7,7 +7,7 @@ motiv 28995189 | Eingeschäumtes Auto bei der Handwäsche | 50% 50%
 objekt 37112139 | Eingeschäumtes Auto mit Rad | 50 62, 30 34, 72 30, 18 80
 nah 15469368 | Scheinwerfer unter Schaum | 50% 47%
 bilder 15469368 37112139 28995189 4870737 17216298
-flaechen 37112139 4870737 15469368 28995189
+flaechen 37112139 31735831 4870737 28995189
 aufbau start_breit weg streifen paar zettel doppel fragen_spalte
 ## Einleitung
 Schmutz auf dem Lack besteht zum Teil aus Sand. Wer ihn mit Bürsten verreibt, kratzt. Wir weichen ihn mit Schaum ein, spülen ihn ab und waschen den Rest mit weichem Handschuh von Hand, Fläche für Fläche und mit sauberem Wasser.
@@ -61,8 +61,8 @@ worte Trockeneisreinigung, Trockeneis, Motorraumreinigung, Unterbodenreinigung, 
 h1 Trockeneisreinigung am Auto: *Kälte sprengt* den Schmutz ab
 motiv 9694215 | Kalter weißer Nebel vor dunklem Hintergrund | 50% 50%
 objekt 37826614 | Schwarzer Oldtimer aus der Nähe | 55 22, 66 58, 14 72, 84 30
-nah 27866004 | Metallteile eines Motors | 50% 50%
-bilder 37826614 9694215 27866004 9694183 21050460
+nah 17575475 | Roter Reihenmotor in einem Motorraum | 50% 50%
+bilder 13690605 18180575 38195039 9694215 10866831
 aufbau start_mitte pfeiler fenster stapel kosten_foto warum_mitte gebiet_karte fragen_linien
 bild 5111316 | Motorblock mit Metalldeckeln aus der Nähe | 50% 50%
 ## Einleitung
@@ -120,7 +120,7 @@ h1 Smart Repair: *Kleine Schäden* an Ort und Stelle beheben
 motiv 18437082 | Nasse graue Karosserie mit scharfer Radlaufkante | 45% 50%
 objekt 18437082 | Graues Auto mit Radlauf und Türgriff | 35 40, 58 73, 5 33, 84 26
 nah 6873177 | Weiße Fläche unter Lichtstreifen | 60% 40%
-bilder 18437082 24960483 6873177 32692329 10905352
+bilder 24960483 18437082 364305 41253512 35149473
 flaechen 18437082 24960483 31735831 32692329
 aufbau start_links mosaik quadrate spalten kosten_fotos warum_gebiet fragen_spalte
 ## Einleitung
@@ -232,7 +232,7 @@ h1 Scheibenfolierung und Scheibentönung: *Schatten* für die Rückbank
 motiv 20036216 | Dunkel getönte Seitenscheibe eines Autos | 45% 40%
 objekt 20036216 | Auto mit getönten hinteren Scheiben | 35 45, 60 25, 75 70, 18 28
 nah 19129759 | Heckscheibe eines grünen Autos | 45% 42%
-bilder 19129759 20036216 41466032 31735831 20036216
+bilder 20036216 15240779 28355523 31735831 41466032
 aufbau start_karte filmband toenung kreuz rotband doppel fragen_karten
 ## Einleitung
 Im Sommer brennt die Sonne auf die Rückbank, Kinder kneifen die Augen zusammen, und jeder Passant sieht die Einkaufstaschen. Eine Tönungsfolie an den hinteren Scheiben nimmt Hitze und Blendung heraus und gibt dem Auto ein ruhigeres Aussehen.
@@ -286,7 +286,7 @@ titel Leasingrückgabe-Aufbereitung: 4 wichtige Stellen | HC
 text Kratzer, Flecken, Bordsteinschäden: Was bei der Leasingrückgabe zählt, was als normaler Gebrauch gilt und welche Arbeiten sich vorher lohnen.
 worte Leasingrückgabe, Rückgabe, Gebrauchsspuren, Minderwert, Leasinggesellschaft
 h1 Leasingrückgabe-Aufbereitung: *Sauber abgeben*, weniger diskutieren
-motiv 9702325 | Autos in einem hellen Ausstellungsraum | 50% 55%
+motiv 9702325 | Autos nebeneinander in einer Halle | 50% 55%
 objekt 24960483 | Dunkles Auto mit Gebrauchsspuren am Kotflügel | 50 52, 75 60, 20 38, 60 26
 nah 11790383 | Sitz und Gurt im Innenraum | 50% 70%
 bilder 9702325 24960483 6873177 17791133 28995189
@@ -344,9 +344,9 @@ worte Autohaus, Gewerbekunden, Fuhrpark, Fahrzeuge, Gebrauchtwagenaufbereitung
 h1 Fahrzeugaufbereitung für *Autohaus und Gewerbekunden*: verkaufsfertig und fuhrparktauglich
 motiv 30905268 | Autos in einem dunklen Ausstellungsraum | 50% 55%
 objekt 29566906 | Mehrere Fahrzeuge nebeneinander auf einem Platz | 48 78, 84 50, 20 42, 55 46
-nah 9702325 | Fahrzeuge im Verkaufsraum | 50% 55%
-bilder 30905268 28995189 10905352 17791133 29566906
-flaechen 30905268 28995189 29566906 17791133
+nah 9702325 | Autos nebeneinander in einer Halle | 50% 55%
+bilder 30905268 28995189 20042048 12700835 29566906
+flaechen 30905268 27959932 29566906 17791133
 aufbau start_streifen quadrate spalten mosaik kosten_warum zeile fragen_spalte
 ## Einleitung
 Ein Gebrauchter, der nicht aufbereitet ist, steht auf dem Hof und verdient nichts. Ein schmutziger Firmenwagen macht beim Kunden keinen guten Eindruck. Wir übernehmen die Aufbereitung für Händler, Handwerker, Pflegedienste und Fuhrparks, einzeln oder in Serie.
