@@ -506,7 +506,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
 .grenzen h2 + p { margin-top: 1rem; max-width: 38em; } .grenzen dl { margin-top: 1.2rem; } .grenzen dt { margin: 0; padding-top: .9rem; border-top: 1px solid var(--linie-h); font-weight: 700; color: var(--text); } .grenzen dd { padding-bottom: .9rem; color: var(--leise); }
 .grenzen + .fragen { background: #fff; } .grenzen + .fragen > .rand { padding-block: var(--raum); } .grenzen + .fragen details { background: var(--hell); box-shadow: none; }
 
-@media (min-width: 861px) and (max-width: 1240px) { .strecke, .schritte ol { grid-template-columns: repeat(5, minmax(250px, 1fr)); } .strecke { overflow-x: auto; } .schritte ol { grid-template-columns: repeat(3, 1fr); row-gap: 2.4rem; } .auftakt .rand { min-height: 0; } }
+@media (min-width: 861px) and (max-width: 1240px) { .strecke, .schritte ol { grid-template-columns: repeat(5, minmax(250px, 1fr)); } .strecke { overflow: auto hidden; } .schritte ol { grid-template-columns: repeat(3, 1fr); row-gap: 2.4rem; } .auftakt .rand { min-height: 0; } }
 @media (max-width: 860px) {
   .auftakt .rand, .befund .rand, .objekt .rand, .preis .rand, .anfahrt .rand, .grenzen .rand { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; } .auftakt .rand { min-height: 0; align-content: start; gap: 0; padding-block: 1rem 2rem; }
   .krumen { margin-bottom: .7rem; } .auftakt-text > p { margin: .7rem 0 1.2rem; } .auftakt .knoepfe .knopf { min-height: 54px; }
@@ -514,7 +514,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
   .ueberfahrt { margin-top: 1.6rem; }
   .befund .rand { grid-template-rows: none; } .patient { grid-column: 1; grid-row: auto; width: 100%; max-width: min(100%, 62svh); margin-top: .6rem; } .diagnose { margin-top: .4rem; } .diagnose label span { padding: 0 .8rem; }
   .satzspiegel { columns: 1; } .vorteile img { height: 62vw; } .vorteile .kopfzeile, .schritte .kopfzeile, .verzeichnis .kopfzeile, .ablauf .kopfzeile { margin-bottom: 1.1rem; }
-  .strecke { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(76vw, 330px); gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--seite); padding-inline: var(--seite); scrollbar-width: none; } .strecke li { min-height: 430px; scroll-snap-align: start; border-radius: 14px; } .strecke li p { min-height: 0; }
+  .strecke { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(76vw, 330px); gap: 10px; overflow: auto hidden; scroll-snap-type: x mandatory; scroll-padding-inline: var(--seite); padding-inline: var(--seite); scrollbar-width: none; } .strecke li { min-height: 430px; scroll-snap-align: start; border-radius: 14px; } .strecke li p { min-height: 0; }
   .lupe { gap: .8rem; line-height: 1.3; } .lupe i { margin-bottom: .6rem; }
   .schritte ol { grid-template-columns: 1fr; } .schritte li { padding: 0 0 1.5rem 1.6rem; border: 0; border-left: 2px solid var(--rot); margin-left: 6px; } .schritte li::before { left: -8px; top: 5px; } .schritte li:last-child { border-image: none; border-color: transparent; padding-bottom: 0; }
   .verzeichnis li { grid-template-columns: 1fr; padding: 1rem 0; } .verzeichnis h3 a { padding: .7rem 0; } .verzeichnis li { padding: .7rem 0 1rem; } .staedte { margin-top: .3rem; } .staedte a { padding: .55rem 0; } .rat a, .krumen a { padding-block: .62rem; }
