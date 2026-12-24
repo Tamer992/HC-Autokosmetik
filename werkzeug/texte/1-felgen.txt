@@ -5,7 +5,7 @@ worte Felgenaufbereitung, Felgenlackierung, Felgenreparatur, Alufelgen, Felgen
 h1 Felgenaufbereitung: Ihre Räder *sauber, glatt* und neu lackiert
 motiv schieber stumpf chrom
 objekt 17192357 | Silberne Felge mit vielen schmalen Speichen | 56 90, 40 37, 54 51, 77 44
-nah 30474839 | Dunkle Felge mit feinen Speichen aus der Nähe | 50% 45%
+nah rad-schwarz | Glänzend schwarze Felge an einem weißen Auto | 50% 50%
 bilder 37112139 3894037 8986102 5661690 17207531
 flaechen rad-rand:50%:20% rad-speichen:50%:20% rad-nabe:50%:58% rad-innen:50%:40%
 aufbau start_regler streifen versetzt treppe rotband doppel fragen_spalte
@@ -62,9 +62,9 @@ h1 Felgeninstandsetzung, wenn ein Rad *mehrere Schäden* hat
 motiv schieber stumpf glanzgedreht
 objekt 8712281 | Silberne Felge mit breiten, kantigen Speichen | 49 94, 30 34, 51 51, 73 62
 nah 17192357 | Speichen einer silbernen Felge im Streiflicht | 50% 55%
-bilder 770536 34357287 28293775 41253512 17192357
+bilder rad-aufnahme:50%:20% rad-angebot:50%:10% rad-schleifen:50%:50% rad-lackieren:50%:15% rad-uebergabe:50%:10%
 aufbau start_links pfeiler mosaik kosten_fotos regler zeile warum fragen_zwei
-start 17192357 | Speichen einer silbernen Felge im Streiflicht | 50% 55%
+start rad-start-instand | Glanzgedrehte Felge an einem schwarzen Auto | 50% 50%
 regler stumpf glanzgedreht
 ## Einleitung
 Eine Kerbe am Rand, zwei Kratzer auf der Speiche, dazu Lack, der sich an der Nabe löst: Viele Räder kommen mit mehr als einem Problem zu uns. Wir nehmen das ganze Rad auf und bringen es in einem Auftrag in Ordnung.
@@ -117,11 +117,11 @@ text Bordsteinschaden nach dem Einparken? Was am Felgenrand passiert ist, was wi
 worte Bordsteinschaden, Felgenrand, Felgenhorn, Felgenreparatur, Bordsteinkratzer
 h1 Bordsteinschaden an der Felge: *Die Kante* wird wieder glatt
 motiv schieber stumpf glanzgedreht
-objekt 364305 | Benutzte Felge mit abgeriebenem Rand und kleinen Abplatzern | 33 41, 72 27, 12 65, 57 36 | 100% 50%
+objekt rad-bordstein | Graue Felge mit Spuren vom Bordstein am Rand | 34 25, 57 8, 14 64, 48 51 | 50% 50%
 nah 37112139 | Eingeschäumtes Rad an einem hellen Auto | 50% 62%
 bilder 17192357 28293775 17207531 5661690 30474839
 aufbau start_kante pfeiler mass kante regler doppel fragen_spalte
-start 35088426 | Rand einer Aluminiumfelge aus der Nähe | 50% 66%
+start rad-start-bordstein | Glatter, glänzender Felgenrand aus der Nähe | 50% 45%
 regler stumpf glanzgedreht
 ## Einleitung
 Ein kurzes Schleifen beim Einparken, und der Felgenrand ist rau. Bordsteinschäden sehen schlimm aus, sitzen aber oft nur an der äußeren Kante. Genau dort lässt sich gut arbeiten. Wir schleifen, füllen und lackieren die Stelle neu.
@@ -233,13 +233,13 @@ worte Entlacken, Felgenentlackung, Lackschichten, Abbeizen, Neulackierung
 h1 Felgen entlacken: *Alte Schichten* runter, neue Farbe drauf
 motiv schieber schwarz glanzgedreht
 objekt 6194275 | Alte Stahlfelge, von der heller Lack abplatzt | 50 50, 40 60, 60 60, 50 70
-nah 364305 | Benutzte Felge mit abgeplatzter Farbe an der Nabe | 100% 60%
+nah rad-blank | Felge ohne Lack, blankes Metall | 50% 50%
 bilder 19793975 17207531 4573308 8986102 8712281
-flaechen 4573308 23877465 6194275:unten 19857030
+flaechen rad-lack-oxid rad-lack-raender rad-lack-frei rad-lack-dick
 aufbau start_kante quadrate randbild paar rotband warum_gebiet fragen_linien
 schritt 20408753 | Felge mit blanken, glanzgedrehten Speichen | 50% 45%
-start 19793975 | Stapel alter Felgen mit Rost und stumpfem Lack | 50% 60%
-bild 17207531 | Schwarz glänzende Felge | 50% 45%
+start rad-start-entlacken | Speiche mit freigeschliffenen Lackschichten | 50% 50%
+bild rad-satin | Seidenmatt schwarz lackierte Felge | 50% 50%
 ## Einleitung
 Neue Farbe hält nur so gut wie das, was darunter liegt. Löst sich der alte Lack oder liegen schon mehrere Schichten übereinander, nehmen wir sie herunter. Übrig bleibt eine saubere Felge als Grundlage für den neuen Aufbau.
 ## Beschreibung | Wann der alte Lack *weg muss*
@@ -294,12 +294,12 @@ worte Abholservice, Felgenabholung, Radsatz, Felgentransport, Abholung
 h1 Felgen-Abholservice: *Wir holen Ihre Räder* bei Ihnen ab
 motiv karte
 objekt 34357287 | Abmontierte Räder in einer Garage | 62 30, 24 48, 20 90, 48 57
-nah 36202185 | Felgen in verschiedenen Farben an einer dunklen Wand | 50% 40%
+nah rad-regal | Felgen in einem dunklen Regal | 50% 50%
 bilder 37002235 15392185 5661690 17192357 16023877
 aufbau start_rahmen seitenbild fenster pfeiler zettel warum_mitte gebiet_karte fragen_karten
-schritt 34357281 | Rad auf einem Reifenstapel vor einem Garagentor | 50% 45%
-start 34357287 | Abmontierte Räder, aufeinandergestapelt | 50% 58%
-bild 5661690 | Dunkle Felgen in einem Regal | 60% 40%
+schritt rad-garage | Rad auf einem Reifenstapel vor einem Garagentor | 50% 40%
+start rad-start-abholung | Vier gesicherte Räder im Laderaum | 50% 50%
+bild rad-abholung | Schwarzer Transporter mit gesicherten Rädern | 50% 50%
 ## Einleitung
 Vier Räder sind schwer, schmutzig und passen selten bequem in den Kofferraum. Deshalb kommen wir zu Ihnen. Sie nennen uns Adresse und Uhrzeit, wir nehmen die Felgen mit nach Oppau und melden uns, sobald sie geprüft sind.
 ## Beschreibung | So liegen die Räder *bereit*

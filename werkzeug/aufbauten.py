@@ -222,7 +222,7 @@ def _fotoliste(c, teil, breite):
 def _bild(c, feld, breite, hoehe):
     n, alt, lage = c.feld(feld); return f'<img loading="lazy" src="{c.foto(n, breite)}" width="{breite}" height="{hoehe}" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}">'
 def _start(c, breite, hoehe):
-    n, alt, lage = c.feld("start"); q = f'src="{c.foto(n, breite)}" srcset="{c.foto(n, 900)} 900w, {c.foto(n, breite)} {breite}w" sizes="100vw"' if n.isdigit() else f'src="{n}"'
+    n, alt, lage = c.feld("start"); q = f'src="{c.foto(n, breite)}" srcset="{c.foto(n, 900)} 900w, {c.foto(n, breite)} {breite}w" sizes="100vw"' if "/" not in n else f'src="{n}"'
     return f'<img {q} width="{breite}" height="{hoehe}" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}" fetchpriority="high">'
 def _marken(c):
     n, alt, punkte, *lage = c.feld("objekt"); b = "".join(f'<b style="left:{x.split()[0]}%;top:{x.split()[1]}%">{k}</b>' for k, x in enumerate(punkte.split(","), 1))

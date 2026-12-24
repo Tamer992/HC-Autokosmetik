@@ -145,12 +145,12 @@ def einmal(muster, neu, text):
 stueck = lambda von, bis: t[t.index(von):t.index(bis, t.index(von))]
 halle, google = stueck('<figure class="halle">', "</figure>") + "</figure>", stueck('<div class="rand google">', "</section>")
 zweifotos = f"""<div class="zwei"><p><b>Diese zwei Fotos reichen</b></p>
-    <figure>{SB.stelle(18371969, "Beispiel: ganzes Rad mit gelber Felge", 50, 48)}<figcaption>Das ganze Rad</figcaption></figure>
-    <figure>{SB.stelle(18371970, "Beispiel: abgeplatzter Lack an derselben Felge", 72, 66, 1.9)}<figcaption>Der Schaden aus der Nähe</figcaption></figure>
+    <figure>{SB.stelle("rad-foto-ganz", "Beispiel: ganzes Rad mit silberner Felge")}<figcaption>Das ganze Rad</figcaption></figure>
+    <figure>{SB.stelle("rad-foto-nah", "Beispiel: Schramme am Rand derselben Felge")}<figcaption>Der Schaden aus der Nähe</figcaption></figure>
     <a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{WA}Fotos per WhatsApp schicken</a></div>"""
 vierfotos = "".join(f"<figure>{SB.stelle(n, 'Beispielfoto für den Kontakt: ' + alt, *l)}<figcaption>{x}</figcaption></figure>" for n, alt, x, *l in (
     (9120441, "silbernes Auto von der Seite", "Das Auto von der Seite", 100, 100), (9120440, "vordere Ecke desselben Autos", "Die Stelle am Lack", 55, 58, 1.5),
-    (18371969, "ganzes Rad mit gelber Felge", "Das ganze Rad", 50, 48), (18371970, "abgeplatzter Lack an derselben Felge", "Der Schaden aus der Nähe", 72, 66, 1.9)))
+    ("rad-foto-ganz", "ganzes Rad mit silberner Felge", "Das ganze Rad"), ("rad-foto-nah", "Schramme am Rand derselben Felge", "Der Schaden aus der Nähe")))
 SPALTENBILD = {"Felgenaufbereitung": (5661690, "Dunkle Felgen im Regal"), "Felgenveredelung": (36202185, "Felgen in verschiedenen Farben an einer Wand"), "Fahrzeugaufbereitung": (32692329, "Grüner Metalliclack im Streiflicht")}
 def ortsindex(o, pfad, bilder=True):
     wort = KEYWORDS[pfad][0]; hier = "" if pfad in FEST.values() else bereich(pfad)

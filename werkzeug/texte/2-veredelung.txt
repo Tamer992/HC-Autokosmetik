@@ -8,7 +8,7 @@ objekt 30474839 | Seidenmatt schwarze Felge mit feinen Speichen | 47 27, 74 47, 
 nah 17207531 | Schwarz beschichtete Speichen aus der Nähe | 50% 40%
 bilder 8712281 28293775 36202185 17207531 30474839
 aufbau start_farbe kreuz seitenbild spalten kosten_fotos warum zeile fragen_zwei
-schritt 28293775 | Türkis beschichtete Felge | 50% 50%
+schritt rad-pulver | Anthrazit beschichtete Felge in der Kabine | 50% 50%
 start bronze | Felge mit bronzefarbener Beschichtung
 ## Einleitung
 Beim Pulverbeschichten haftet fein gemahlener Lack elektrisch am Metall und verschmilzt im Ofen zu einer glatten Fläche. Das Ergebnis ist zäh, gleichmäßig und in vielen Farbtönen zu haben. Wir zeigen Ihnen, ob das Verfahren für Ihr Rad infrage kommt.

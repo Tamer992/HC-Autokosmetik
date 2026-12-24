@@ -4,7 +4,7 @@ from types import SimpleNamespace
 import aufbauten
 T = pathlib.Path(__file__).parent / "texte"
 WHATSAPP = "https://wa.me/4917664605068"
-foto = lambda n, b: f"https://images.pexels.com/photos/{n}/pexels-photo-{n}.jpeg?auto=compress&cs=tinysrgb&w={b}" if str(n).isdigit() else f"bilder/{n}.webp"  # Zahl: Pexels, Name: eigenes Bild
+foto = lambda n, b: f"https://images.pexels.com/photos/{n}/pexels-photo-{n}.jpeg?auto=compress&cs=tinysrgb&w={b}" if str(n).isdigit() else f"bilder/{n}{'-900' if b <= 900 and pathlib.Path(__file__).parents[1].joinpath(f'bilder/{n}-900.webp').exists() else ''}.webp"  # Zahl: Pexels, Name: eigenes Bild, bis 900 px die kleine Fassung
 
 def lies():
     seiten = {}
