@@ -10,7 +10,7 @@ const TEXTE = window.hcSeite?.texte || {
 // Film: Auto, Innenraum, Felge. Zwei Ebenen blenden ineinander über, die hintere lädt schon die nächste Szene
 if ($('.start .film') && window.hcSeite?.film.length !== 0) {
   // In WordPress kommen die Szenen aus den Einstellungen: [Datei am PC, Datei am Handy, Anfang, Ende, Tempo, Bildmitte am PC, am Handy]
-  const SZENEN = window.hcSeite?.film || [['bilder/film-auto.mp4', '', 0, 0, 1, '30% 50%'], ['bilder/film-innen.mp4', '', 0, 0, 1, '90% 50%', '62% 50%'], ['bilder/film-felge.mp4', '', 0, 0, 1, '100% 50%', '66% 50%']];
+  const SZENEN = window.hcSeite?.film || [['bilder/film-auto.mp4', '', 0, 6.5, 1, '30% 50%'], ['bilder/film-innen.mp4', '', 0, 0, 1, '90% 50%', '62% 50%'], ['bilder/film-felge.mp4', '', 0, 0, 1, '100% 50%', '66% 50%']];
   const BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause'), anhalten = pause.textContent;
   let vorn = 0, szene = 0, steht = ruhig;
   const [erster, zweiter] = filme;
