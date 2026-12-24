@@ -7,7 +7,7 @@ motiv 17079839 | Aufgeräumter Innenraum mit Ledersitzen und Lenkrad | 50% 55%
 objekt 17079839 | Blick durch die Fahrertür in einen gepflegten Innenraum | 65 32, 50 65, 65 72, 25 25
 nah 33825776 | Lüftungsdüse im Armaturenbrett | 50% 34%
 bilder 17079839 13850014 17791133 35449175 38439406
-flaechen 13850014 17791133 17079839 35449175
+flaechen 17079839 17791133 7343052:100% 35449175
 aufbau start_karte streifen stapel spalten doppel zettel fragen_spalte
 bild 33825776 | Lüftungsdüse im Armaturenbrett | 50% 34%
 ## Einleitung
@@ -177,7 +177,7 @@ motiv 28844461 | Hund sitzt auf dem Rücksitz eines Autos | 50% 45%
 objekt 28844461 | Hund auf dem Rücksitz | 60 85, 40 50, 16 74, 82 30
 nah 17079839 | Sitz und Teppich im Innenraum | 60% 80%
 bilder 28844461 17791133 11790383 17079839 13850014
-flaechen 11790383 28844461 17079839 35449175
+flaechen 11790383 28844461 7343052:100% 35449175
 aufbau start_links quadrate filmband rotband geteilt warum_gebiet fragen_karten
 bild 17079839 | Sitz und Teppich im Innenraum | 60% 80%
 ## Einleitung
@@ -236,7 +236,7 @@ motiv 13850014 | Lüftungsdüse in einem dunklen Armaturenbrett | 50% 47%
 objekt 17791133 | Innenraum mit Sitzen und Mittelkonsole | 50 62, 24 34, 70 40, 40 84
 nah 13850014 | Runde Lüftungsdüse | 50% 47%
 bilder 17791133 11790383 13850014 33825776 17079839
-flaechen 17791133 35449175 13850014 17079839
+flaechen 17791133 35449175 13850014 7343052:100%
 aufbau start_kante streifen treppe fenster kosten_fotos warum zeile fragen_zwei
 breit 17791133 | Innenraum mit Sitzen und Mittelkonsole | 50% 55%
 ## Einleitung
