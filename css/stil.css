@@ -300,7 +300,7 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   h1 strong { font-size: clamp(2.2rem, 10.4vw, 4rem); } .knoepfe { gap: .6rem; } .knoepfe .knopf { flex: 1 1 auto; padding-inline: .8rem; font-size: 1rem; } .pause { right: auto; left: 0; bottom: .2rem; text-decoration: underline; text-underline-offset: 5px; font-size: .88rem; padding-inline: var(--seite); background: none; }
   .kopfzeile, .waehler .rand, .fragen .rand, .kontakt .rand, .spalten { grid-template-columns: 1fr; }
   .flaechen { grid-template-columns: 1fr; grid-template-rows: 420px 280px 280px; margin-inline: calc(var(--seite) * -1); gap: 8px; } .flaeche.a { grid-row: auto; }
-  .rad { margin: 0 -8%; } .wahl fieldset { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; } .wahl label { font-size: 1.25rem; gap: .7rem; } .wahl i { width: 26px; height: 26px; } .wahl label:nth-of-type(5) { border-bottom: 1px solid var(--linie-d); }
+  .rad { margin: 0 -8%; } .wahl fieldset { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; } .wahl label { font-size: 1.25rem; gap: .7rem; } .wahl i { width: 26px; height: 26px; } .wahl label:nth-of-type(3) { border-bottom: 1px solid var(--linie-d); }
   .fragen .rand { gap: 2rem; }
   .bilder { height: 66vw; inset: 0 0 auto; } .buehne::after { height: 66vw; inset: 0 0 auto; background: linear-gradient(0deg, var(--tief), transparent 34%); }
   .buehne .rand { min-height: 0; justify-content: flex-start; gap: 0; padding-block: calc(66vw + .6rem) 3.5rem; } .rund-text { display: contents; }

@@ -46,7 +46,7 @@ await p.locator('.waehler').evaluate(e => scrollTo({ top: e.offsetTop - 60, beha
 for (const breite of [1240, 1440, 1760, 2560]) {
   await p.setViewportSize({ width: breite, height: 900 });
   await p.locator('.waehler').evaluate(e => scrollTo({ top: e.offsetTop + 40, behavior: 'instant' })); await p.waitForTimeout(150);
-  for (const stelle of [15, 70, -15]) for (const i of [1, 2, 3, 4, 5, 0]) {
+  for (const stelle of [15, 70, -15]) for (const i of [1, 2, 3, 0]) {
     const l = p.locator('.wahl label').nth(i), q = await l.boundingBox();
     await p.mouse.click(stelle > 0 ? q.x + stelle : q.x + q.width + stelle, q.y + q.height / 2);
     assert(await l.locator('input').isChecked(), `Farbe ${i} reagiert bei ${breite}px an Stelle ${stelle} nicht`);
