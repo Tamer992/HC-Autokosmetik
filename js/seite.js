@@ -41,7 +41,8 @@ const kopf = $('.kopf'), burger = $('.burger'), mobil = $('.mobil');
 const hoch = $('.hoch');
 const gescrollt = () => {
   kopf.classList.toggle('fest', scrollY > 42);
-  hoch.classList.toggle('an', scrollY > innerHeight);
+  const f = innerWidth <= 860 && $('form').getBoundingClientRect(); // am Handy läge der Pfeil auf den Eingabefeldern
+  hoch.classList.toggle('an', scrollY > innerHeight && !(f && f.top < innerHeight && f.bottom > 0));
   hoch.style.setProperty('--weit', scrollY / (document.documentElement.scrollHeight - innerHeight));
 };
 addEventListener('scroll', gescrollt, { passive: true }); gescrollt();
@@ -75,7 +76,9 @@ $$('.wahl input').forEach(r => {
 });
 beschreibung.textContent = $('.wahl :checked').dataset.text;
 const uebernehmen = (bereich, text) => {
-  $(`form [value=${bereich}]`).checked = true;
+  if (!form.elements.bereich) return; // schon abgeschickt
+  if (bereich) $(`form [value=${bereich}]`).checked = true;
+  zeige(bereich ? 1 : 0, false); // die erste Frage ist damit beantwortet
   if (nachricht.value && nachricht.value !== vorschlag) return; // eigenen Text nie überschreiben
   nachricht.value = vorschlag = text;
 };
@@ -97,16 +100,81 @@ const zeigeBereich = b => {
 };
 $$('.reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
 zeigeBereich($('.reiter :checked'));
-rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(IM_FORMULAR[b.value] || 'Fahrzeug', b.id === 'b0' ? '' : `Es geht um: ${b.value}`); });
+rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); b.id === 'b0' ? uebernehmen('', '') : uebernehmen(IM_FORMULAR[b.value] || 'Fahrzeug', `Es geht um: ${b.value}`); });
 
-// Formular: prüft Pflichtfelder, versendet in der Demo nichts
-const form = $('form');
-$('.datei input').addEventListener('change', e => { const n = e.target.files.length; $('.datei span').textContent = n ? (n === 1 ? e.target.files[0].name : `${n} Fotos gewählt`) : 'Keine Datei gewählt'; });
+// Formular in vier Schritten: Kachel antippen heißt antworten und weiter. Versendet in der Demo nichts
+const form = $('form'), stufen = $$('.stufe', form), zurueck = $('.zurueck'), auswahl = $('.datei input');
+let schritt = 0, pfeile = false;
+const zeige = (n, fokus = true) => {
+  schritt = n;
+  stufen.forEach((s, i) => { s.hidden = i !== n; });
+  $('.stand').textContent = `Schritt ${n + 1} von ${stufen.length}`;
+  $('.balken').style.setProperty('--anteil', (n + 1) / stufen.length);
+  zurueck.disabled = !n;
+  if (!fokus) return;
+  $('legend', stufen[n]).focus({ preventScroll: true });
+  if (form.getBoundingClientRect().top < 0) form.scrollIntoView();
+};
+$$('.form-kopf, .balken, .weiter', form).forEach(e => { e.hidden = false; });
+zeige(0, false);
+zurueck.addEventListener('click', () => zeige(schritt - 1));
+$('.weiter').addEventListener('click', () => zeige(schritt + 1));
+// Pfeiltasten wählen nur aus, weiter geht es mit Enter, Leertaste oder Antippen
+form.addEventListener('keydown', e => {
+  if (e.target.type !== 'radio') return;
+  pfeile = e.key.startsWith('Arrow');
+  if (e.key === 'Enter') { e.preventDefault(); e.target.click(); }
+});
+form.addEventListener('pointerdown', () => { pfeile = false; });
+form.addEventListener('click', e => {
+  if (e.target.type !== 'radio' || pfeile) return;
+  const n = schritt + 1; // vorher festhalten, sonst überspringt ein Doppelklick eine Frage
+  setTimeout(() => zeige(n), 160);
+});
+
+// Fotos: sammeln, zeigen, einzeln entfernen
+const FOTOS = 6, MB = 15; let fotos = [];
+const nimm = neu => {
+  const gut = [...neu].filter(d => (d.type.startsWith('image/') || /\.hei[cf]$/i.test(d.name)) && d.size <= MB * 1e6).slice(0, FOTOS - fotos.length);
+  fotos.push(...gut);
+  $('#e-fotos').textContent = gut.length < neu.length ? `Nicht alles wurde übernommen. Möglich sind ${FOTOS} Bilder mit je höchstens ${MB} MB.` : '';
+  zeigeFotos();
+};
+const zeigeFotos = () => {
+  const ablage = new DataTransfer(); fotos.forEach(f => ablage.items.add(f)); auswahl.files = ablage.files;
+  $$('.fotos img').forEach(b => URL.revokeObjectURL(b.src));
+  $('.fotos').replaceChildren(...fotos.map((f, i) => {
+    const li = document.createElement('li'), weg = Object.assign(document.createElement('button'), { type: 'button' });
+    weg.setAttribute('aria-label', `Foto ${i + 1} entfernen`);
+    weg.addEventListener('click', () => { fotos.splice(i, 1); $('#e-fotos').textContent = ''; zeigeFotos(); auswahl.focus(); });
+    li.append(Object.assign(new Image(), { src: URL.createObjectURL(f), alt: f.name }), weg); return li;
+  }));
+};
+auswahl.addEventListener('change', () => nimm(auswahl.files));
+['dragover', 'dragleave', 'drop'].forEach(t => $('.datei').addEventListener(t, e => {
+  e.preventDefault(); $('.datei').classList.toggle('drueber', t === 'dragover');
+  if (t === 'drop') nimm(e.dataTransfer.files);
+}));
+
+const PRUEFEN = {
+  name: v => v.length > 1 ? '' : 'Bitte tragen Sie Ihren Namen ein.',
+  kontakt: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || (/^[0-9 +()\/-]+$/.test(v) && v.replace(/\D/g, '').length > 5) ? '' : 'Bitte tragen Sie eine Telefonnummer oder E-Mail-Adresse ein.',
+  plz: v => /^\d{5}$/.test(v) ? '' : 'Die Postleitzahl hat fünf Ziffern, zum Beispiel 67069.',
+};
+const felder = Object.keys(PRUEFEN).map(n => form.elements[n]);
+const falsch = f => { const text = PRUEFEN[f.name](f.value.trim()); f.setAttribute('aria-invalid', !!text); $(`#e-${f.name}`).textContent = text; return !!text; };
+felder.forEach(f => {
+  f.addEventListener('blur', () => f.value && falsch(f));
+  f.addEventListener('input', () => f.getAttribute('aria-invalid') === 'true' && falsch(f));
+});
 form.addEventListener('submit', e => {
   e.preventDefault();
-  const leer = $$('[required]', form).filter(f => { const l = !f.value.trim(); f.setAttribute('aria-invalid', l); return l; });
-  if (leer.length) { leer[0].focus(); $('.meldung').textContent = 'Bitte Name und Telefonnummer eintragen.'; return; }
-  $('.meldung').textContent = 'Demo: Das Formular funktioniert, versendet aber noch nichts.';
+  const offen = stufen.findIndex(s => $('[type=radio]', s) && !$(':checked', s));
+  if (offen >= 0) { zeige(offen); return; }
+  const fehler = felder.filter(falsch);
+  if (fehler.length) { fehler[0].focus(); return; }
+  const danke = Object.assign(document.createElement('div'), { className: 'danke', tabIndex: -1, innerHTML: '<h3>Danke für Ihre Anfrage</h3><p>Demo: Es wurde noch nichts verschickt. Auf der fertigen Seite gehen Ihre Angaben und Fotos an HC-Autokosmetik.</p>' });
+  form.replaceChildren(danke); danke.focus();
 });
 
 // Leistungsliste: am Computer immer offen, am Handy zugeklappt
@@ -116,14 +184,14 @@ klappen(); schmal.addEventListener('change', klappen);
 listen.forEach(d => $('summary', d).addEventListener('click', e => { if (!schmal.matches) e.preventDefault(); }));
 
 // Einblenden beim Scrollen
-const zeigen = $$('.kopfzeile, .flaeche, .rad, .wahl, .index h2, .fragen h2, .fragen details, .sterne, .stimme, .spalten, .wege, form');
+const zeigen = $$('.kopfzeile, .flaeche, .rad, .wahl, .index h2, .fragen h2, .fragen details, .vorstellung, .google, .spalten, .wege, form');
 const io = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .05 });
 zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 
 // Effekte mit der Maus: Licht, Neigung, sanftes Scrollen
 if (!ruhig && matchMedia('(hover: hover) and (pointer: fine)').matches) {
   const wurzel = document.documentElement;
-  const kanten = $$('.flaeche, .spalten details, .datei'), strahlen = $$('.index, .kontakt'), karten = $$('.flaeche');
+  const kanten = $$('.flaeche, .spalten details'), strahlen = $$('.index, .kontakt'), karten = $$('.flaeche');
   kanten.forEach(k => k.classList.add('licht')); strahlen.forEach(s => s.classList.add('strahl'));
   const lichter = [...kanten, ...strahlen];
   let maus = null, geplant = false;

@@ -17,9 +17,9 @@ assert.deepEqual((await mitte('.start .knopf')).slice(0, 2), [mx, my], 'Knopf wa
 assert.equal(await stil('.start .knopf', 'cursor'), 'pointer'); await p.screenshot({ path: `${ziel}/e-knopf.png` });
 await p.hover('.menue > li:nth-child(4) > a'); await p.waitForTimeout(300);
 assert.equal(await p.evaluate(() => getComputedStyle(document.querySelector('.menue > li:nth-child(4) > a'), '::after').content), 'none'); await p.mouse.move(700, 500);
-// WhatsApp-Symbol läuft mit und liegt überall frei
-const frei = () => p.evaluate(() => { const w = document.querySelector('.whatsapp'), q = w.getBoundingClientRect(); return innerHeight - q.bottom < 40 && w.contains(document.elementFromPoint(q.x + 30, q.y + 30)); });
-for (const anteil of [0, .5, 1]) { await p.evaluate(a => scrollTo({ top: a * document.body.scrollHeight, behavior: 'instant' }), anteil); await p.waitForTimeout(200); assert(await frei(), 'WhatsApp bei ' + anteil); }
+// WhatsApp, Instagram, TikTok als Logos, oben rechts und im Fuß
+for (const wo of ['.leiste', 'footer']) assert.deepEqual(await p.$$eval(wo + ' .netz a', l => l.map(a => a.querySelector('svg') && a.getAttribute('aria-label'))), ['WhatsApp', 'Instagram', 'TikTok']);
+await p.evaluate(() => scrollTo({ top: document.body.scrollHeight, behavior: 'instant' })); await p.waitForTimeout(300);
 await p.screenshot({ path: `${ziel}/e-fuss.png` }); await p.evaluate(() => scrollTo({ top: 0, behavior: 'instant' })); await p.waitForTimeout(200);
 // Sanftes Scrollen: unterwegs, dann genau am Ziel
 await p.mouse.wheel(0, 600); await p.waitForTimeout(90); const unterwegs = await y(); await p.waitForTimeout(1200);
