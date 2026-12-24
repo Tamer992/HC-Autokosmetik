@@ -1,5 +1,4 @@
 @property --dreh { syntax: "<angle>"; inherits: false; initial-value: 360deg; }
-@property --loch { syntax: "<length>"; inherits: false; initial-value: -120px; }
 :root {
   --schwarz: #0d0e10; --tief: #08090a; --hell: #f3f4f5; --weiss: #fafbfb;
   --text: #1b1e22; --leise: #50565e; --auf-dunkel: #c7ccd1; --linie-d: #2a2d32; --linie-h: #d3d7db;
@@ -26,28 +25,31 @@ p { text-wrap: pretty; }
 .sprung { position: fixed; top: -100px; left: 1rem; z-index: 99; background: #fff; color: #000; padding: .8rem 1.2rem; }
 .sprung:focus { top: 1rem; }
 
-/* Ladeanimation: Das Licht steht still, die Felge dreht darunter durch, die Nabe mit dem HC-Zeichen bleibt aufrecht. Zum Schluss öffnet sich die Seite aus der Felge heraus */
-.lader { display: none; position: fixed; inset: 0; z-index: 100; place-items: center; touch-action: none; }
+/* Ladeanimation: Das Licht steht still, die Felge dreht darunter durch, die Nabe mit dem HC-Zeichen bleibt aufrecht. Zum Schluss öffnet sich die Seite aus der Felge heraus.
+   Bewegt werden nur transform und opacity, damit alles flüssig bleibt, während die Seite lädt */
+.lader { --rad: min(64vw, 44svh, 360px); display: none; position: fixed; inset: 0; z-index: 100; overflow: hidden; place-items: center; touch-action: none; background: #121418; }
 .laedt .lader, .lader.offen { display: grid; }
-.lader::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle, #14161a, #060708 62%); -webkit-mask: radial-gradient(circle, transparent var(--loch), #000 calc(var(--loch) + 120px)); mask: radial-gradient(circle, transparent var(--loch), #000 calc(var(--loch) + 120px)); }
-.lader-rad { position: relative; width: min(64vw, 44svh, 360px); aspect-ratio: 1; display: grid; place-items: center; animation: auftauchen 1100ms var(--aus) backwards; }
+.lader::before { content: ""; position: absolute; left: 50%; top: 50%; width: 130vmax; height: 130vmax; margin: -65vmax 0 0 -65vmax; background: radial-gradient(circle, transparent calc(var(--rad) * .06), #121418 calc(var(--rad) * .1), #060708 calc(var(--rad) * 1.5)); will-change: transform; }
+.lader-rad { position: relative; width: var(--rad); aspect-ratio: 1; display: grid; place-items: center; animation: auftauchen 1100ms var(--aus) backwards; }
 .lader-rad > * { grid-area: 1 / 1; }
 .glanz { width: 90%; -webkit-mask: conic-gradient(from -84deg, rgb(0 0 0 / .3), #000 32deg, #000 62deg, rgb(0 0 0 / .3) 112deg, rgb(0 0 0 / .2) 170deg, rgb(0 0 0 / .8) 218deg, rgb(0 0 0 / .8) 232deg, rgb(0 0 0 / .22) 284deg, rgb(0 0 0 / .3)); mask: conic-gradient(from -84deg, rgb(0 0 0 / .3), #000 32deg, #000 62deg, rgb(0 0 0 / .3) 112deg, rgb(0 0 0 / .2) 170deg, rgb(0 0 0 / .8) 218deg, rgb(0 0 0 / .8) 232deg, rgb(0 0 0 / .22) 284deg, rgb(0 0 0 / .3)); }
 .schwung { animation: rollen 3400ms cubic-bezier(.12, .62, .2, 1) backwards; --von: -420deg; }
 .lauf { width: 100%; height: auto; animation: rollen 16s linear infinite; --von: -360deg; }
 .nabe { position: relative; z-index: 1; width: 21%; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(circle at 50% 30%, #24272c, #0a0b0d 70%); box-shadow: 0 0 0 1px rgb(255 255 255 / .3), 0 0 0 4px #08090a, 0 0 0 5px rgb(255 255 255 / .14); }
 .nabe img { width: 66%; height: auto; }
-.lader svg { width: 100%; fill: none; stroke: rgb(255 255 255 / .09); stroke-width: .35; rotate: -90deg; }
-.lader-ring { stroke: var(--rot); stroke-width: .45; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: .22; transition: stroke-dashoffset 450ms var(--hin-her); animation: ring 1900ms cubic-bezier(.3, .1, .3, 1); }
-.lader.voll .lader-ring { stroke-dashoffset: 0; }
+/* Der Ring schließt sich gleichmäßig: zwei Halbkreise drehen nacheinander hinter ihren Fenstern hervor, ein Lichtpunkt läuft vorn mit */
+.bahn { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .1); }
+.bahn i { position: absolute; top: 0; bottom: 0; right: 0; width: 50%; overflow: hidden; } .bahn i + i { right: auto; left: 0; }
+.bahn i::before { content: ""; position: absolute; top: 0; right: 0; box-sizing: border-box; width: 200%; height: 100%; border: 1.5px solid transparent; border-top-color: var(--rot); border-right-color: var(--rot); border-radius: 50%; --von: -135deg; --nach: 45deg; animation: rollen 1200ms linear both; }
+.bahn i + i::before { right: auto; left: 0; --von: 45deg; --nach: 225deg; animation-delay: 1200ms; }
+.bahn b { position: absolute; inset: 0; --von: 0deg; --nach: 360deg; animation: rollen 2400ms linear both; } .bahn b::after { content: ""; position: absolute; left: 50%; top: -1.75px; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #ff4a52; box-shadow: 0 0 10px 2px rgb(217 10 20 / .75); }
 .lader.offen { pointer-events: none; }
-.lader.offen::before { animation: oeffnen 1300ms cubic-bezier(.55, 0, .3, 1) forwards; }
+.lader.offen { background: none; } .lader.offen::before { animation: oeffnen 1150ms cubic-bezier(.7, 0, .84, .3) forwards; }
 .lader.offen .lader-rad { opacity: 0; transform: scale(1.5); transition: opacity 420ms ease, transform 800ms cubic-bezier(.4, 0, .3, 1); }
 .laedt .auf { animation-play-state: paused; }
 @keyframes auftauchen { from { opacity: 0; transform: scale(.94); } }
-@keyframes rollen { from { transform: rotate(var(--von)); } }
-@keyframes ring { from { stroke-dashoffset: 1; } }
-@keyframes oeffnen { to { --loch: 75vmax; } }
+@keyframes rollen { from { transform: rotate(var(--von)); } to { transform: rotate(var(--nach, 0deg)); } }
+@keyframes oeffnen { from { transform: scale(1); } to { transform: scale(64); } 78% { opacity: 1; } to { opacity: 0; } }
 
 /* Knöpfe: eine Hauptaktion in Rot, alles andere ruhig in Anthrazit. Flach, 12px Rundung wie Felder und Menü */
 .knopf { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 48px; padding: 0 1.4rem; border: 0; border-radius: 12px; background: var(--rot); color: #fff; font: 700 1rem/1 "Sofia Sans", sans-serif; cursor: pointer; white-space: nowrap; transition: transform 160ms var(--aus), background-color 180ms ease; }
@@ -225,17 +227,17 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .js .betrieb:not(.an) .halle::after { -webkit-mask-position: 0 0; mask-position: 0 0; } .js .betrieb:not(.an) .halle img { transform: scale(1.06); }
 .firma .rand { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 2.2rem; min-height: min(63svh, 640px); padding-block: clamp(2.2rem, 2.8vw, 3.2rem) 1.8rem; }
 .vorstellung { max-width: 29rem; } .vorstellung h2 { font-size: clamp(2.1rem, 2.7vw, 3rem); } .vorstellung p { margin-top: .8rem; color: #dfe3e6; }
-.google { display: grid; grid-template-columns: auto auto 1fr auto; align-items: center; gap: 1.2rem clamp(1.5rem, 3.4vw, 4rem); }
+/* Bewertungen unter dem Foto, ohne Kasten: Note, Zitate in gleicher Größe, Knopf. Sterne stehen nur einmal */
+.google { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1.6rem clamp(1.8rem, 3.4vw, 4rem); padding-top: .6rem; padding-bottom: clamp(2rem, 2.4vw, 2.8rem); }
+.urteil { display: flex; align-items: center; gap: 1.3rem; }
 .note { font: 800 clamp(4.2rem, 5.4vw, 6rem)/.8 var(--titel); letter-spacing: -.02em; }
 .anzahl { line-height: 1.45; color: var(--auf-dunkel); }
-.anzahl i, .stimmen i { display: block; width: 120px; height: 24px; margin-bottom: .4rem; background: linear-gradient(90deg, #fbbc04 50%, #3d434a 50%) 0 0 / 200% 100%; -webkit-mask: url(../bilder/stern.svg) 0 50% / 24px 24px repeat-x; mask: url(../bilder/stern.svg) 0 50% / 24px 24px repeat-x; transition: background-position 750ms steps(5, end) 1100ms; }
+.anzahl i { display: block; width: 120px; height: 24px; margin-bottom: .4rem; background: linear-gradient(90deg, #fbbc04 50%, #3d434a 50%) 0 0 / 200% 100%; -webkit-mask: url(../bilder/stern.svg) 0 50% / 24px 24px repeat-x; mask: url(../bilder/stern.svg) 0 50% / 24px 24px repeat-x; transition: background-position 750ms steps(5, end) 1100ms; }
 .js .betrieb:not(.an) .anzahl i { background-position: 100% 0; }
-.google figure { padding-left: clamp(1.5rem, 3.4vw, 4rem); border-left: 1px solid rgb(255 255 255 / .28); }
-.google blockquote { margin: 0; max-width: 24em; font: 800 clamp(1.45rem, 1.7vw, 1.95rem)/1.15 var(--titel); text-wrap: balance; }
-.google figcaption { margin-top: .4rem; color: var(--auf-dunkel); }
-.stimmen { padding-bottom: clamp(2rem, 2.4vw, 2.8rem); } .stimmen ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem clamp(1.5rem, 3vw, 3.5rem); }
-.stimmen li { padding-top: 1rem; border-top: 1px solid rgb(255 255 255 / .28); } .stimmen i { width: 90px; height: 18px; margin-bottom: .6rem; -webkit-mask-size: 18px; mask-size: 18px; }
-.stimmen h3 { font-size: 1.08rem; } .stimmen p { margin-top: .25rem; line-height: 1.5; color: var(--auf-dunkel); } .stimmen small { display: block; margin-top: 1.3rem; font-size: .92rem; color: var(--auf-dunkel); }
+.worte { display: grid; grid-template-columns: 1fr 1.7fr; }
+.worte li { display: flex; align-items: center; padding: .5rem clamp(1.4rem, 2.4vw, 2.8rem); border-left: 1px solid rgb(255 255 255 / .2); }
+.worte blockquote { margin: 0; font: 700 clamp(1.3rem, 1.5vw, 1.65rem)/1.25 var(--titel); text-wrap: balance; }
+.google small { grid-column: 1 / -1; font-size: .88rem; color: #a3aab1; }
 
 /* Alle Leistungen */
 .index { background: var(--schwarz); color: #fff; }
@@ -262,6 +264,7 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .kontakt .rand { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(2.5rem, 6vw, 7rem); padding-block: clamp(4rem, 8vw, 8rem); }
 .wege a:not(.knopf, .nummer) { display: inline-block; padding: .3rem 0; }
 .wege > p { color: var(--auf-dunkel); margin: 1.1rem 0 1.4rem; font-size: 1.12rem; }
+.rufe { display: flex; gap: .6rem; } .rufe .anruf { display: none; } .lang-text { margin-left: -.4rem; }
 .nummer { display: table; font-size: 1.4rem; font-weight: 700; line-height: 1.2; padding: .5rem 0; margin-bottom: 1rem; }
 dl { margin-top: 2.4rem; } dt { color: #969da5; font-size: .95rem; margin-top: 1rem; } dd { margin: 0; }
 dd a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
@@ -334,6 +337,8 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .start-in { padding-block: clamp(3rem, 9svh, 8rem) 4.7rem; } h1 span { font-size: 1.1rem; margin-top: .7rem; } .start p { font-size: 1.04rem; margin: 1rem 0 1.3rem; }
   h1 strong { font-size: clamp(2.2rem, 10.4vw, 4rem); } .knoepfe { gap: .6rem; } .knoepfe .knopf { flex: 1 1 auto; padding-inline: .8rem; font-size: 1rem; } .pause { right: auto; left: 0; bottom: .2rem; text-decoration: underline; text-underline-offset: 5px; font-size: .88rem; padding-inline: var(--seite); background: none; }
   .kopfzeile, .waehler .rand, .kontakt .rand, .spalten { grid-template-columns: 1fr; }
+  /* Am Handy ersetzt der Knopf die Telefonnummer */
+  .nummer, .lang-text { display: none; } .rufe .knopf, .rufe .anruf { display: inline-flex; flex: 1; padding-inline: .8rem; }
   .flaechen { grid-template-columns: 1fr; grid-template-rows: 320px 260px 260px; margin-inline: calc(var(--seite) * -1); gap: 8px; } .flaeche.a { grid-row: auto; }
   /* Felge, Farben und Text passen zusammen auf einen Bildschirm, damit man beim Tippen beides sieht */
   .rad { width: min(66vw, max(150px, 100svh - 395px)); } .waehler .rand { gap: 1.9rem; } .satz { display: none; } .wahl fieldset { margin-top: .9rem; }
@@ -345,7 +350,7 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .reiter { order: 1; margin-top: 1.2rem; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; } .wechsel { order: 2; min-height: 14rem; max-width: calc(100% - 3.6rem); } .rund-liste.lang { columns: 1; } .buehne .knopf { order: 3; }
   .reiter span { min-height: 48px; padding: 0 .6rem; justify-content: center; text-align: center; } .rund-satz { font-size: 1.08rem; }
   .halle { position: relative; width: 100%; aspect-ratio: 1; margin-bottom: -5.5rem; -webkit-mask: linear-gradient(0deg, transparent, #000 45%); mask: linear-gradient(0deg, transparent, #000 45%); } .halle img { object-position: 78% 50%; }
-  .firma .rand { min-height: 0; padding-top: 0; gap: 2.8rem; } .stimmen ul { grid-template-columns: 1fr; gap: 1.6rem; } .google { grid-template-columns: auto 1fr; } .google > :is(figure, .knopf) { grid-column: 1 / -1; justify-self: start; } .google figure { padding: 1.4rem 0 .4rem; border: 0; }
+  .firma .rand { min-height: 0; padding-top: 0; gap: 2.8rem; } .google { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 2.6rem; padding-bottom: 2.6rem; } .worte { grid-template-columns: 1fr; } .worte li { padding: 1.3rem 0; border: 0; border-top: 1px solid rgb(255 255 255 / .2); } .worte li:last-child { border-bottom: 1px solid rgb(255 255 255 / .2); } .worte blockquote { font-size: 1.4rem; }
   .spalten { gap: 0; } .spalten h3 { border: 0; margin: 0; padding: 0; } .spalten details { border-bottom: 1px solid var(--linie-d); } .spalten details ul { padding-bottom: 1rem; }
   .spalten summary { display: flex; justify-content: space-between; align-items: center; min-height: 64px; cursor: pointer; padding-right: 6px; }
   .spalten summary::after { content: ""; width: 10px; height: 10px; border: solid var(--rot); border-width: 0 2.5px 2.5px 0; transform: translateY(-3px) rotate(45deg); } .index li a { padding: .62rem 0; }
@@ -355,7 +360,7 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
 @media (min-width: 620px) and (max-width: 860px) { .reiter { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 560px) { form { grid-template-columns: 1fr; gap: .6rem; } .arbeiten-liste { width: 100%; } .arbeiten-liste label { font-size: .95rem; gap: .5rem; padding-inline: .3rem; } }
 @media (max-width: 480px) { .spalten details:last-child ul { grid-template-columns: 1fr; columns: 1; } }
-@media (min-width: 861px) and (max-width: 1240px) { .stimmen ul { grid-template-columns: 1fr 1fr; } .vorstellung { max-width: 24rem; } .google { grid-template-columns: auto auto 1fr; } .google > .knopf { grid-column: 1 / -1; justify-self: start; } .start p { max-width: 25em; } }
+@media (min-width: 861px) and (max-width: 1240px) { .vorstellung { max-width: 24rem; } .google { grid-template-columns: auto 1fr; } .google > .knopf { grid-column: 1 / -1; justify-self: start; } .start p { max-width: 25em; } }
 @media (min-width: 861px) and (orientation: portrait) { .start { min-height: 0; aspect-ratio: 1.15; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

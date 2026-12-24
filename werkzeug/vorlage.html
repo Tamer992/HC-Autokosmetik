@@ -11,13 +11,13 @@
 <!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=23">
+<link rel="stylesheet" href="css/stil.css?v=24">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 6000); }</script>
 </head>
 <body>
 <div class="lader" aria-hidden="true"><div class="lader-rad">
-  <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="49.4"/><circle class="lader-ring" cx="50" cy="50" r="49.4" pathLength="1"/></svg>
+  <div class="bahn"><i></i><i></i><b></b></div>
   <div class="glanz"><div class="schwung"><img class="lauf" src="bilder/lader-felge.webp" width="640" height="640" alt="" fetchpriority="high"></div></div>
   <div class="nabe"><img src="bilder/lader-hc.webp" width="192" height="100" alt="" fetchpriority="high"></div>
 </div></div>
@@ -37,7 +37,7 @@
   <button class="burger" aria-expanded="false" aria-controls="mobil" aria-label="Menü"><i></i><i></i><i></i></button>
 </div></header>
 <div class="mobil" id="mobil" inert><div class="mobil-in">{{MOBIL}}<a href="#betrieb">Über uns</a><a href="#kontakt">Kontakt</a>
-  <p><a href="tel:+4917664605068">0176 64605068</a><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></p><div class="netz">{{NETZ}}</div></div></div>
+  <p><a class="knopf gross anruf" href="tel:+4917664605068">{{TEL}}Anrufen</a><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></p><div class="netz">{{NETZ}}</div></div></div>
 
 <main id="inhalt">
 <section class="start" id="start">
@@ -102,16 +102,14 @@
     <div class="vorstellung"><h2>HC-Autokosmetik in Oppau</h2>
       <p>Unsere Werkstatt liegt im Nordring 48, im Norden von Ludwigshafen. Hier waschen, polieren, drehen und beschichten wir, und hier übergeben wir Ihnen Ihr Fahrzeug persönlich.</p>
       <p>Unser Einzugsgebiet reicht über Mannheim, Frankenthal und Speyer bis nach Worms und Heidelberg.</p></div>
-    <div class="google">
-      <b class="note">5,0</b>
-      <p class="anzahl"><i role="img" aria-label="Fünf von fünf Sternen"></i>{{ANZAHL}} Google-Rezensionen,<br>alle mit fünf Sternen</p>
-      <figure><blockquote>„Der Chef ist super nett, sehr kompetent und immer freundlich gewesen.“</blockquote><figcaption>Aus einer Google-Rezension</figcaption></figure>
-      <a class="knopf gross linie" href="https://www.google.com/maps?cid=16977670567434882055" target="_blank" rel="noopener">Alle auf Google lesen</a>
-    </div>
   </div></div>
-  <div class="rand stimmen">
-    <ul><li><i role="img" aria-label="Fünf von fünf Sternen"></i><h3>Leasingwagen komplett aufbereitet</h3><p>Die Gebrauchsspuren im Innenraum und die Kratzer im Lack sind verschwunden.</p></li><li><i role="img" aria-label="Fünf von fünf Sternen"></i><h3>Stark verschmutzt und verkratzt</h3><p>Das Auto sieht wieder gut aus. Gelobt wird auch der freundliche Kontakt von Anfang an.</p></li><li><i role="img" aria-label="Fünf von fünf Sternen"></i><h3>Schnell und fair im Preis</h3><p>Der Wagen kam nach Kratzerentfernung und Aufbereitung wie neu zurück.</p></li><li><i role="img" aria-label="Fünf von fünf Sternen"></i><h3>Früher fertig als gedacht</h3><p>Das Auto war schneller fertig als erwartet, das Ergebnis kam sehr gut an.</p></li></ul>
-    <small>Vier Google-Rezensionen, in unseren Worten zusammengefasst. Stand: {{STAND}}. Google überprüft Rezensionen nicht.</small>
+  <div class="rand google">
+    <div class="urteil"><b class="note">5,0</b>
+      <p class="anzahl"><i role="img" aria-label="Fünf von fünf Sternen"></i>{{ANZAHL}} Google-Rezensionen,<br>alle mit fünf Sternen</p></div>
+    <!-- Nur wörtliche Auszüge, nichts umformulieren. Weitere Rezensionen als li ergänzen -->
+    <ul class="worte"><li><blockquote>„Das Auto sah aus wie neu!!!“</blockquote></li><li><blockquote>„Der Chef ist super nett, sehr kompetent und immer freundlich gewesen.“</blockquote></li></ul>
+    <a class="knopf gross linie" href="https://www.google.com/maps?cid=16977670567434882055" target="_blank" rel="noopener">Alle auf Google lesen</a>
+    <small>Wörtliche Auszüge aus Google-Rezensionen, Stand: {{STAND}}. Google überprüft Rezensionen nicht.</small>
   </div>
 </section>
 
@@ -137,7 +135,7 @@
   <div class="wege"><h2>Termin anfragen</h2>
     <p>Am schnellsten geht es mit einem Foto per WhatsApp. Sie bekommen eine Einschätzung und einen Terminvorschlag. Felgen holen wir auch ab.</p>
     <a class="nummer" href="tel:+4917664605068">0176 64605068</a>
-    <a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{{WA}}WhatsApp öffnen</a>
+    <div class="rufe"><a class="knopf gross linie anruf" href="tel:+4917664605068">{{TEL}}Anrufen</a><a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{{WA}}WhatsApp<span class="lang-text">öffnen</span></a></div>
     <dl><dt>E-Mail</dt><dd><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></dd><dt>Werkstatt</dt><dd>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="https://www.google.com/maps/dir/?api=1&destination=Nordring+48+67069+Ludwigshafen" target="_blank" rel="noopener">Route planen</a></dd><dt>Öffnungszeiten</dt><dd>werden noch ergänzt</dd></dl>
   </div>
   <form novalidate>
@@ -166,6 +164,6 @@
 
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=15" defer></script>
+<script src="js/seite.js?v=16" defer></script>
 </body>
 </html>

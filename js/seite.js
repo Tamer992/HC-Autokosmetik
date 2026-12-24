@@ -15,15 +15,15 @@ const laden = (v, n) => {
 };
 laden(erster, 0);
 
-// Ladeanimation: wartet auf Schrift und Startfilm, mindestens 1,6 s ab sichtbarer Felge, höchstens 4,5 s
+// Ladeanimation: der Ring läuft einmal gleichmäßig herum, danach wartet sie noch auf Schrift und Startfilm, höchstens 4,5 s
 const lader = $('.lader'), warte = ms => new Promise(r => setTimeout(r, ms));
 if (!document.documentElement.classList.contains('laedt')) lader?.remove();
 else Promise.race([warte(4500), Promise.all([
-  $('.lauf').decode().catch(() => {}).then(() => warte(1600)),
+  $('.lauf').decode().catch(() => {}),
+  ...$('.bahn b').getAnimations().map(a => a.finished.catch(() => {})),
   document.fonts.ready,
   new Promise(r => ['canplay', 'error'].forEach(t => erster.addEventListener(t, r, { once: true }))),
 ])]).then(async () => {
-  lader.classList.add('voll'); await warte(450);
   lader.classList.add('offen'); await warte(420);
   document.documentElement.classList.remove('laedt'); // jetzt blendet der Text ein
   await warte(930); lader.remove();
@@ -199,7 +199,8 @@ zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 
 // Firma: Licht in der Halle, sobald ein gutes Stück davon zu sehen ist
 const halle = $('.halle');
-new IntersectionObserver(([e], o) => { if (e.isIntersecting) { $('.betrieb').classList.add('an'); o.disconnect(); } }, { threshold: .4 }).observe(halle);
+const gesehen = new IntersectionObserver((l, o) => { if (l.some(e => e.isIntersecting)) { $('.betrieb').classList.add('an'); o.disconnect(); } }, { threshold: .4 });
+gesehen.observe(halle); gesehen.observe($('.google')); // auch wer schnell am Foto vorbeiwischt, sieht leuchtende Sterne
 
 // Effekte mit der Maus: Licht, Neigung, sanftes Scrollen
 if (!ruhig && matchMedia('(hover: hover) and (pointer: fine)').matches) {
