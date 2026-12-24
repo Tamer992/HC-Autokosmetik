@@ -1,0 +1,110 @@
+{
+ "felgenaufbereitung/": {
+  "anliegen": "Felgenaufbereitung",
+  "leistung": "Felgen",
+  "weg": 2,
+  "raster": false
+ },
+ "felgenaufbereitung/cnc-glanzdrehen/": {
+  "anliegen": "CNC-Glanzdrehen",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/mannheim/": {
+  "anliegen": "Felgenaufbereitung für Mannheim",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/": {
+  "anliegen": "Felgenveredelung",
+  "leistung": "Veredelung",
+  "weg": 2,
+  "raster": false
+ },
+ "felgenaufbereitung/felgen-aufbereiten/": {
+  "anliegen": "Felgenaufbereitung",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/felgeninstandsetzung/": {
+  "anliegen": "Felgeninstandsetzung",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/bordsteinschaeden/": {
+  "anliegen": "Felgenaufbereitung bei Bordsteinschäden",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/felgenkratzer-entfernen/": {
+  "anliegen": "Felgenkratzer entfernen",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/felgen-entlacken/": {
+  "anliegen": "Felgen entlacken",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenaufbereitung/abholservice/": {
+  "anliegen": "Felgen-Abholservice",
+  "leistung": "Felgen",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/pulverbeschichtung/": {
+  "anliegen": "Felgen-Pulverbeschichtung",
+  "leistung": "Veredelung",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/chromoptik/": {
+  "anliegen": "Felgen-Pulverbeschichtung in Chromoptik",
+  "leistung": "Veredelung",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/candy-farben/": {
+  "anliegen": "Felgen-Pulverbeschichtung in Candy-Farben",
+  "leistung": "Veredelung",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/hochglanzverdichtung/": {
+  "anliegen": "Felgen-Hochglanzverdichtung",
+  "leistung": "Veredelung",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/keramikversiegelung/": {
+  "anliegen": "Felgen-Keramikversiegelung",
+  "leistung": "Veredelung",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/motorradteile/": {
+  "anliegen": "Pulverbeschichtung von Motorradteilen",
+  "leistung": "Teile",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/kleinteile/": {
+  "anliegen": "Pulverbeschichtung von Kleinteilen",
+  "leistung": "Teile",
+  "weg": 3,
+  "raster": true
+ },
+ "felgenveredelung/entlackung-motorrad-kleinteile/": {
+  "anliegen": "Entlackung von Motorrad- und Kleinteilen bis 1 m²",
+  "leistung": "Teile",
+  "weg": 3,
+  "raster": true
+ }
+}

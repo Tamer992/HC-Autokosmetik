@@ -522,3 +522,49 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
 @media (max-width: 960px) and (max-height: 480px) { .auftakt .rand { padding-top: .3rem; } .krumen { margin-bottom: .2rem; } .auftakt-text > p { margin: .5rem 0 .9rem; } }
 @media (min-width: 861px) and (orientation: portrait) { .auftakt .rand { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .patient .heil { transition: none; } }
+
+/* ---- Leistungs- und Ortsseiten aus texte/ ---- */
+/* Vorher und nachher: der Regler liegt unsichtbar über der ganzen Felge */
+@property --teil { syntax: "<percentage>"; inherits: true; initial-value: 50%; }
+.schieber { position: relative; justify-self: center; width: min(100%, 860px, 86svh); aspect-ratio: 1; }
+.scheibe { position: absolute; inset: 0; clip-path: circle(45.4% at 49.6% 50.7%); } .scheibe img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.nachher { clip-path: inset(0 0 0 var(--teil)); }
+.schieber i { position: absolute; left: var(--teil); top: 4%; bottom: 3%; width: 2px; margin-left: -1px; background: #fff; }
+.schieber i::before { content: "‹ ›"; position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 48px; height: 48px; margin: -24px; padding-bottom: 4px; border-radius: 50%; background: #fff; color: var(--schwarz); font: 700 24px/1 Lato, sans-serif; box-shadow: 0 4px 24px rgb(0 0 0 / .5); }
+.schieber input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; } .schieber:has(:focus-visible) i::before { outline: 3px solid var(--rot-hell); outline-offset: 3px; }
+.schieber p { position: absolute; left: 0; right: 0; bottom: -.4rem; display: flex; justify-content: space-between; color: #c9ced3; font-weight: 700; pointer-events: none; }
+.schieber.nah { border-radius: 14px; overflow: hidden; width: min(100%, 760px, 76svh); } .schieber.nah i { top: 0; bottom: 0; } .schieber.nah .scheibe { clip-path: none; }
+.schieber.nah .teil { position: absolute; inset: 0; } .schieber.nah .nachher { clip-path: inset(0 0 0 var(--teil)); } .schieber.nah .teil img { transform: scale(var(--gross)); transform-origin: var(--x) var(--y); }
+.schieber.nah p { bottom: 0; padding: 3rem 1.2rem .9rem; background: linear-gradient(0deg, rgb(8 9 10 / .85), transparent); color: #fff; }
+@media (prefers-reduced-motion: no-preference) { .schieber { animation: teilen 1500ms cubic-bezier(.3, .7, .2, 1) 350ms backwards; } } @keyframes teilen { from { --teil: 96%; } }
+
+/* Foto als Bühne, ein Lichtstreifen zieht einmal darüber */
+.motiv { position: absolute; isolation: isolate; top: 0; bottom: 0; left: 40%; right: calc(50% - 50vw); overflow: hidden; } .motiv img { width: 100%; height: 100%; object-fit: cover; }
+.motiv::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, var(--tief), rgb(8 9 10 / .5) 18%, transparent 46%); }
+.motiv::after { content: ""; position: absolute; z-index: 1; top: -20%; bottom: -20%; left: 0; width: 16%; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .22), transparent); transform: translateX(-300%) skewX(-18deg); }
+@media (prefers-reduced-motion: no-preference) { .motiv::after { animation: streif 1700ms cubic-bezier(.4, 0, .3, 1) 500ms both; } } @keyframes streif { to { transform: translateX(800%) skewX(-18deg); } }
+
+/* Karte der Region */
+.karte { width: min(100%, 800px, 92svh); justify-self: center; } .karte > div { position: relative; aspect-ratio: 49/45; } .karte svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; -webkit-mask: linear-gradient(transparent, #000 9% 90%, transparent); mask: linear-gradient(transparent, #000 9% 90%, transparent); } .karte figcaption { margin-top: .6rem; text-align: right; }
+.fluss { stroke: #1c242c; stroke-width: 17; stroke-linecap: round; stroke-linejoin: round; } .fluss.neckar { stroke-width: 9; } .karte .route { stroke-width: 2.6; stroke-linecap: round; } .karte.alle .route { stroke-width: 1.6; }
+.karte li { position: absolute; width: 0; height: 0; color: #98a2ac; } .karte li::before { content: ""; position: absolute; width: 8px; height: 8px; margin: -4px; border-radius: 50%; background: #6d747c; } .karte span { position: absolute; left: 14px; top: 0; transform: translateY(-50%); white-space: nowrap; line-height: 1.25; } .karte .links span { left: auto; right: 14px; text-align: right; }
+.karte .unten span { top: 1.3em; left: -4px; } .karte .links.unten span { left: auto; right: -8px; } .karte small { display: block; font-size: inherit; }
+.karte .da, .karte .oppau { z-index: 1; color: #fff; font-weight: 700; } .karte .da::before { width: 16px; height: 16px; margin: -8px; background: #fff; } .karte .oppau::before { width: 20px; height: 20px; margin: -10px; background: var(--rot); box-shadow: 0 0 0 4px #fff; } .karte .oppau span { left: 24px; }
+.karte .da:not(.unten) span { left: 18px; } .karte .da.links:not(.unten) span { left: auto; right: 18px; } .karte.alle li:not(.oppau) { color: #e3e6e9; } .karte.alle li:not(.oppau)::before { background: #fff; }
+
+.spiegel figure { order: 2; } .objekt.text { background: #fff; } .objekt.text h2 ~ p + p { margin-top: 1rem; max-width: 36em; }
+.vorteile.oben .rand { display: flex; flex-direction: column; } .vorteile.oben img { order: -1; margin: 0 0 clamp(1.8rem, 3.4vw, 3.4rem); }
+.zwei img { object-fit: cover; } .anfahrt img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: 14px; margin-bottom: 1.4rem; }
+@media (min-width: 861px) { .spiegel .rand { grid-template-columns: 6fr 5fr; } }
+@media (min-width: 861px) and (max-width: 1240px) { .auftakt.foto .rand { min-height: 520px; } }
+@media (max-width: 860px) {
+  .schieber { width: 100%; margin: 1.4rem 0 .6rem; }
+  .motiv { position: relative; left: 0; right: 0; width: 100vw; height: 82vw; max-height: 60svh; margin: 1.4rem calc(-1 * var(--seite)) -2rem; } .motiv::before { background: linear-gradient(180deg, var(--tief), transparent 26%); }
+  .karte { width: 100%; margin-top: 1.4rem; } .karte:not(.alle) li:not(.da, .oppau) span, .karte.alle .eng span, .karte.alle small { display: none; } .karte .unten:nth-last-child(3) span, .karte .da.unten span { left: auto; right: -8px; } .karte .unten:nth-child(9) span, .karte .unten:nth-child(11) span { left: -4px; right: auto; } .karte figcaption { text-align: center; } .spiegel figure { order: 0; }
+}
+
+/* Übersicht Veredelung: fünf Oberflächen an derselben Felge, kommt ohne Skript aus */
+.farben .patient img { clip-path: circle(45.4% at 49.6% 50.7%); opacity: 0; transform: rotate(-14deg); transform-origin: 49.6% 50.7%; transition: opacity 420ms ease, transform 900ms var(--aus); } .farben:has(#s1:checked) img:nth-of-type(1), .farben:has(#s2:checked) img:nth-of-type(2), .farben:has(#s3:checked) img:nth-of-type(3), .farben:has(#s4:checked) img:nth-of-type(4), .farben:has(#s5:checked) img:nth-of-type(5) { opacity: 1; transform: none; }
+.farben:has(#s5:checked) .rat > :nth-child(5) { visibility: visible; opacity: 1; } .farben .diagnose label span::before { content: ""; flex: none; width: 20px; height: 20px; margin-right: .7rem; border-radius: 50%; background: var(--ton); box-shadow: 0 0 0 1px rgb(255 255 255 / .35); }
+@media (prefers-reduced-motion: reduce) { .farben .patient img { transition: none; } }
+.verzeichnis h3.bereich { margin: 2.6rem 0 1rem; color: var(--leise); } .verzeichnis h3.bereich:first-of-type { margin-top: 0; } .verzeichnis h4 { font-size: var(--h3); }

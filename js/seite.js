@@ -161,6 +161,9 @@ $$('.arbeiten').forEach(k => {
 const seite = $('main').dataset;
 if (seite.leistung) uebernehmen(seite.leistung, `Anfrage zu: ${seite.anliegen}`);
 
+// Vorher/Nachher-Regler
+$$('.schieber input').forEach(r => r.addEventListener('input', () => { r.parentNode.style.animation = 'none'; r.parentNode.style.setProperty('--teil', r.value + '%'); }));
+
 // Fotos: sammeln, zeigen, einzeln entfernen
 const FOTOS = 6, MB = 15; let fotos = [];
 const nimm = neu => {
