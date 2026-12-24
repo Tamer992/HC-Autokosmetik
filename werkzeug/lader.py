@@ -1,4 +1,4 @@
-"""Erzeugt das HC-Zeichen für die Nabe der Ladeanimation (die Felge dazu, lader-rad.webp, ist ein entzerrtes Foto der polierten Felge).
+"""Erzeugt das HC-Zeichen für die Nabe der Ladeanimation (die Felge dazu, lader-rad.webp, ist ein freigestelltes Foto von vorn).
 Aufruf: python werkzeug/lader.py <Logo als PNG, 2560 x 333>"""
 import pathlib, sys
 from PIL import Image
