@@ -94,7 +94,7 @@ beschreibung.textContent = $('.wahl :checked').dataset.text;
 const uebernehmen = (leistung, text) => {
   if (!form.elements.leistung) return; // schon abgeschickt
   if (leistung) $(`form [value="${leistung}"]`).checked = true;
-  zeige(leistung ? 1 : 0, false); // die erste Frage ist damit beantwortet
+  zeigeArbeiten();
   if (!text || (nachricht.value && nachricht.value !== vorschlag)) return; // eigenen Text nie überschreiben
   nachricht.value = vorschlag = text;
 };
@@ -128,41 +128,20 @@ $$('.reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich
 zeigeBereich($('.reiter :checked'));
 rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(b.id === 'b0' ? '' : b.value); });
 
-// Formular in vier Schritten: erst ankreuzen, was gemacht werden soll. Beim Zeitpunkt heißt antippen antworten und weiter. Versendet in der Demo nichts
-const form = $('form'), stufen = $$('.stufe', form), zurueck = $('.zurueck'), auswahl = $('.datei input');
-let schritt = 0, pfeile = false;
-const zeige = (n, fokus = true) => {
-  schritt = n;
-  stufen.forEach((s, i) => { s.hidden = i !== n; });
-  $('.stand').textContent = `Schritt ${n + 1} von ${stufen.length}`;
-  $('.balken').style.setProperty('--anteil', (n + 1) / stufen.length);
-  zurueck.disabled = !n;
-  if (!fokus) return;
-  $('legend', stufen[n]).focus({ preventScroll: true });
-  if (form.getBoundingClientRect().top < 0) form.scrollIntoView();
+// Anfrage auf einen Blick: Arbeiten im Klappfeld ankreuzen, das Feld nennt die Auswahl. Versendet in der Demo nichts
+const form = $('form'), auswahl = $('.datei input'), arbeiten = $('.arbeiten'), feld = $('summary', arbeiten), haken = $$('[name=leistung]');
+const zeigeArbeiten = () => {
+  const gewaehlt = haken.filter(k => k.checked).map(name);
+  $('b', feld).textContent = gewaehlt.join(', ') || 'Bitte wählen';
+  if (gewaehlt.length) $('#e-leistung').textContent = '';
 };
-$$('.form-kopf, .balken, .weiter', form).forEach(e => { e.hidden = false; });
-zeige(0, false);
-zurueck.addEventListener('click', () => zeige(schritt - 1));
-const leer = s => $('[type=radio], [type=checkbox]', s) && !$(':checked', s);
-const FEHLT = 'Bitte kreuzen Sie mindestens eine Leistung an, oder „Weiß ich noch nicht“.';
-$$('.weiter').forEach(k => k.addEventListener('click', () => {
-  if (leer(stufen[schritt])) { $('#e-leistung').textContent = FEHLT; return; }
-  zeige(schritt + 1);
-}));
-$$('[name=leistung]').forEach(k => k.addEventListener('change', () => { $('#e-leistung').textContent = ''; }));
-// Pfeiltasten wählen nur aus, weiter geht es mit Enter, Leertaste oder Antippen
-form.addEventListener('keydown', e => {
-  if (e.target.type !== 'radio') return;
-  pfeile = e.key.startsWith('Arrow');
-  if (e.key === 'Enter') { e.preventDefault(); e.target.click(); }
-});
-form.addEventListener('pointerdown', () => { pfeile = false; });
-form.addEventListener('click', e => {
-  if (e.target.type !== 'radio' || pfeile) return;
-  const n = schritt + 1; // vorher festhalten, sonst überspringt ein Doppelklick eine Frage
-  setTimeout(() => zeige(n), 160);
-});
+haken.forEach(k => k.addEventListener('change', zeigeArbeiten));
+zeigeArbeiten();
+const zuklappen = () => { arbeiten.open = false; feld.focus({ preventScroll: true }); };
+$('button', arbeiten).addEventListener('click', zuklappen);
+arbeiten.addEventListener('keydown', e => { if (e.key === 'Escape' && arbeiten.open) zuklappen(); });
+document.addEventListener('pointerdown', e => { if (!arbeiten.contains(e.target)) arbeiten.open = false; });
+arbeiten.addEventListener('focusout', e => { if (e.relatedTarget && !arbeiten.contains(e.relatedTarget)) arbeiten.open = false; });
 
 // Fotos: sammeln, zeigen, einzeln entfernen
 const FOTOS = 6, MB = 15; let fotos = [];
@@ -191,7 +170,6 @@ auswahl.addEventListener('change', () => nimm(auswahl.files));
 const PRUEFEN = {
   name: v => v.length > 1 ? '' : 'Bitte tragen Sie Ihren Namen ein.',
   kontakt: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || (/^[0-9 +()\/-]+$/.test(v) && v.replace(/\D/g, '').length > 5) ? '' : 'Bitte tragen Sie eine Telefonnummer oder E-Mail-Adresse ein.',
-  plz: v => /^\d{5}$/.test(v) ? '' : 'Die Postleitzahl hat fünf Ziffern, zum Beispiel 67069.',
 };
 const felder = Object.keys(PRUEFEN).map(n => form.elements[n]);
 const falsch = f => { const text = PRUEFEN[f.name](f.value.trim()); f.setAttribute('aria-invalid', !!text); $(`#e-${f.name}`).textContent = text; return !!text; };
@@ -201,9 +179,8 @@ felder.forEach(f => {
 });
 form.addEventListener('submit', e => {
   e.preventDefault();
-  const offen = stufen.findIndex(leer);
-  if (offen >= 0) { zeige(offen); return; }
   const fehler = felder.filter(falsch);
+  if (!haken.some(k => k.checked)) { $('#e-leistung').textContent = 'Bitte wählen Sie etwas aus, auch „Weiß ich noch nicht“ geht.'; fehler.unshift(feld); }
   if (fehler.length) { fehler[0].focus(); return; }
   const danke = Object.assign(document.createElement('div'), { className: 'danke', tabIndex: -1, innerHTML: '<h3>Danke für Ihre Anfrage</h3><p>Demo: Es wurde noch nichts verschickt. Auf der fertigen Seite gehen Ihre Angaben und Fotos an HC-Autokosmetik.</p>' });
   form.replaceChildren(danke); danke.focus();

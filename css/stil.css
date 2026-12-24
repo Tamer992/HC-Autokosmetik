@@ -265,37 +265,35 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .nummer { display: table; font-size: 1.4rem; font-weight: 700; line-height: 1.2; padding: .5rem 0; margin-bottom: 1rem; }
 dl { margin-top: 2.4rem; } dt { color: #969da5; font-size: .95rem; margin-top: 1rem; } dd { margin: 0; }
 dd a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-/* Anfrage: weiße Karte, eine Frage je Schritt. Ohne Skript stehen alle Fragen untereinander */
-form { align-self: start; padding: clamp(1.4rem, 3vw, 3rem); background: #fff; color: var(--text); border-radius: 14px; }
-form [hidden] { display: none !important; }
-.form-kopf { display: flex; justify-content: space-between; align-items: center; min-height: 44px; color: var(--leise); }
-.zurueck { min-height: 44px; padding: 0 1rem 0 0; border: 0; background: none; color: var(--text); font: 700 1rem/1 "Sofia Sans", sans-serif; cursor: pointer; } .zurueck:disabled { visibility: hidden; }
-.balken { height: 4px; margin: .4rem 0 2rem; border-radius: 4px; background: var(--linie-h); overflow: hidden; }
-.balken i { display: block; height: 100%; background: var(--rot); transform-origin: left; transform: scaleX(var(--anteil, .25)); transition: transform 300ms var(--hin-her); }
-.stufe { display: grid; gap: 1.2rem; animation: stufe 220ms var(--aus); } .stufe + .stufe { margin-top: 2.5rem; } .js .stufe { margin-top: 0; }
-@keyframes stufe { from { opacity: 0; transform: translateX(14px); } }
-.stufe legend { padding: 0; margin-bottom: 1.2rem; font: 800 clamp(1.7rem, 2.3vw, 2.4rem)/1.1 var(--titel); outline: none; }
-.kacheln { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
-.kacheln label { position: relative; display: block; } .kacheln input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.kacheln span { display: flex; align-items: center; height: 100%; min-height: 62px; padding: .8rem 1.2rem; border-radius: 12px; background: var(--hell); box-shadow: inset 0 0 0 1px var(--linie-h); font-weight: 700; transition: transform 160ms var(--aus), box-shadow 180ms ease; }
-.kacheln :checked + span { box-shadow: inset 0 0 0 2px var(--rot); } .kacheln :focus-visible + span { outline: 2px solid var(--text); outline-offset: 3px; } .kacheln input:active + span { transform: scale(.97); }
-@media (hover: hover) and (pointer: fine) { .kacheln input:not(:checked):hover + span { box-shadow: inset 0 0 0 1.5px #868d95; } .datei:hover { border-color: var(--text); } }
-.stufe .hilfe { margin-top: -1.35rem; color: var(--leise); } .stufe h3 { font-size: 1.05rem; } .stufe h3 + .kacheln { margin-top: -.6rem; }
-/* Mehrfachauswahl: Kästchen zum Ankreuzen, darunter in Klartext, was dazugehört */
-.kacheln [type=checkbox] + span { display: grid; grid-template-columns: 22px 1fr; align-content: center; gap: 0 .85rem; padding: .7rem 1rem; } .kacheln [type=checkbox] + span::before { content: ""; grid-row: 1 / 3; align-self: center; width: 22px; height: 22px; border: 1.5px solid #7b828a; border-radius: 6px; background: #fff; }
-.kacheln [type=checkbox]:checked + span::before { border-color: var(--rot); background: var(--rot) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.6 4.5L19 7.5'/%3E%3C/svg%3E"); }
-.kacheln b { line-height: 1.3; } .kacheln small { font-weight: 400; line-height: 1.35; }
-.feld label { font-weight: 600; } .stufe small { font-size: .95rem; color: var(--leise); } .feld small { display: block; margin-top: .35rem; } .stufe small a { text-decoration: underline; text-underline-offset: 3px; }
-.feld :is(input, textarea) { display: block; width: 100%; margin-top: .45rem; min-height: 54px; padding: .85rem 1rem; background: #fff; border: 1px solid #7b828a; border-radius: 12px; color: var(--text); font: 400 max(16px, 1.06rem)/1.4 "Sofia Sans", sans-serif; }
-.feld :is(input, textarea):focus { outline: 2px solid var(--text); outline-offset: 0; } ::placeholder { color: #666d75; opacity: 1; }
-.feld [aria-invalid=true] { border-color: var(--rot); } .stufe .fehler { color: var(--rot-tief); font-weight: 600; } .fehler:empty { display: none; }
-.datei { position: relative; display: block; padding: 1.5rem 1.2rem; border: 1.5px dashed #7b828a; border-radius: 12px; background: var(--hell); text-align: center; transition: border-color 180ms ease; }
-.datei input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; } .datei b, .datei span { display: block; } .datei span { color: var(--leise); }
+/* Anfrage: eine weiße Karte ohne Schritte. Die Beschriftung steht im Feld, das spart je Feld eine Zeile */
+form { position: relative; align-self: start; display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; --innen: clamp(1.1rem, 2.4vw, 2.2rem); padding: var(--innen); background: #fff; color: var(--text); border-radius: 14px; }
+form h3, form .breit, .danke { grid-column: 1 / -1; } form h3 { font: 800 1.7rem/1.1 var(--titel); margin-bottom: .2rem; }
+form small { font-size: .88rem; line-height: 1.45; color: var(--leise); } form small a { text-decoration: underline; text-underline-offset: 3px; }
+.feld { position: relative; min-width: 0; } .feld label, .arbeiten summary small { font-size: .84rem; font-weight: 600; line-height: 1.2; color: var(--leise); }
+.feld > label { position: absolute; left: 1px; right: 1px; top: 1px; padding: 8px 1rem 2px; border-radius: 12px 12px 0 0; background: #fff; pointer-events: none; }
+.feld :is(input:not([type]), textarea, select), .arbeiten summary { display: block; width: 100%; height: 58px; padding: 26px 1rem 7px; background: #fff; border: 1px solid #7b828a; border-radius: 12px; color: var(--text); font: 400 max(16px, 1.02rem)/1.35 "Sofia Sans", sans-serif; }
+.feld textarea { height: auto; min-height: 82px; resize: vertical; }
+.feld select, .arbeiten summary { -webkit-appearance: none; appearance: none; padding-right: 2.6rem; cursor: pointer; text-overflow: ellipsis; }
+.feld:has(> select)::after, .arbeiten summary::after { content: ""; position: absolute; right: 1.2rem; top: 23px; width: 9px; height: 9px; border: solid var(--text); border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none; }
+.feld :is(input, textarea, select):focus, .arbeiten summary:focus-visible { outline: 2px solid var(--text); outline-offset: 0; }
+.feld :is(input, textarea, select)[aria-invalid=true], .feld:has(#e-leistung:not(:empty)) summary { border-color: var(--rot); } form .fehler { display: block; margin-top: .3rem; color: var(--rot-tief); font-weight: 600; } form .fehler:empty { display: none; }
+/* Arbeiten zum Ankreuzen: klappt über den anderen Feldern auf, die Karte bleibt gleich hoch */
+.arbeiten summary { list-style: none; padding-top: 9px; } .arbeiten summary::-webkit-details-marker { display: none; }
+.arbeiten[open] summary::after { top: 26px; }
+.arbeiten summary > * { display: block; } .arbeiten summary b { margin-top: 1px; font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.arbeiten-liste { position: absolute; z-index: 3; left: 0; width: calc(200% + .75rem); margin-top: .35rem; padding: .5rem; display: grid; grid-template-columns: 1fr 1fr; background: #fff; border: 1px solid var(--linie-h); border-radius: 12px; box-shadow: 0 18px 44px rgb(8 9 10 / .28); }
+.arbeiten-liste label { position: relative; display: flex; align-items: center; gap: .65rem; min-height: 44px; padding: .3rem .5rem; border-radius: 8px; color: var(--text); font-size: 1rem; line-height: 1.2; cursor: pointer; }
+.arbeiten-liste input { -webkit-appearance: none; appearance: none; flex: none; width: 22px; height: 22px; margin: 0; border: 1.5px solid #7b828a; border-radius: 6px; background: #fff; cursor: pointer; }
+.arbeiten-liste :checked { border-color: var(--rot); background: var(--rot) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.6 4.5L19 7.5'/%3E%3C/svg%3E"); }
+.arbeiten-liste .knopf { grid-column: 1 / -1; margin-top: .4rem; background: var(--schwarz); }
+@media (hover: hover) and (pointer: fine) { .arbeiten-liste label:hover { background: var(--hell); } .datei:hover { border-color: var(--text); } }
+.datei { position: relative; display: flex; align-items: center; justify-content: center; gap: .6rem; min-height: 54px; padding: 0 1rem; border: 1.5px dashed #7b828a; border-radius: 12px; transition: border-color 180ms ease; }
+.datei input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; } .datei span { color: var(--leise); }
 .datei:focus-within, .datei.drueber { border-color: var(--text); outline: 2px solid var(--text); }
-.fotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: .75rem; } .fotos:empty { display: none; }
+.fotos { display: grid; grid-template-columns: repeat(auto-fill, 72px); gap: .6rem; } .fotos:empty { display: none; }
 .fotos li { position: relative; aspect-ratio: 1; border-radius: 12px; overflow: hidden; background: var(--hell); font-size: .9rem; } .fotos img { width: 100%; height: 100%; object-fit: cover; overflow-wrap: anywhere; }
 .fotos button { position: absolute; top: 0; right: 0; width: 44px; height: 44px; border: 0; background: none; cursor: pointer; } .fotos button::before { content: "\00d7"; display: grid; place-items: center; width: 28px; height: 28px; margin: auto; border-radius: 50%; background: var(--schwarz); color: #fff; font: 400 1.3rem/1 sans-serif; }
-form .knopf { justify-self: start; } .danke { outline: none; } .danke p { margin-top: .8rem; color: var(--leise); }
+form .knopf.gross { min-height: 54px; } .danke { outline: none; } .danke p { margin-top: .8rem; color: var(--leise); }
 
 footer { background: var(--schwarz); color: var(--auf-dunkel); border-top: 1px solid var(--linie-d); font-size: 1rem; }
 footer .rand { display: flex; flex-wrap: wrap; gap: 1.5rem 4rem; align-items: center; padding-block: 2.8rem; }
@@ -355,7 +353,8 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .hoch { bottom: calc(1rem + env(safe-area-inset-bottom)); width: 44px; height: 44px; }
 }
 @media (min-width: 620px) and (max-width: 860px) { .reiter { grid-template-columns: repeat(4, 1fr); } }
-@media (max-width: 480px) { .kacheln { grid-template-columns: 1fr; } .kacheln span { min-height: 54px; } .spalten details:last-child ul { grid-template-columns: 1fr; columns: 1; } form .knopf { justify-self: stretch; } }
+@media (max-width: 560px) { form { grid-template-columns: 1fr; gap: .6rem; } .arbeiten-liste { width: 100%; } .arbeiten-liste label { font-size: .95rem; gap: .5rem; padding-inline: .3rem; } }
+@media (max-width: 480px) { .spalten details:last-child ul { grid-template-columns: 1fr; columns: 1; } }
 @media (min-width: 861px) and (max-width: 1240px) { .stimmen ul { grid-template-columns: 1fr 1fr; } .vorstellung { max-width: 24rem; } .google { grid-template-columns: auto auto 1fr; } .google > .knopf { grid-column: 1 / -1; justify-self: start; } .start p { max-width: 25em; } }
 @media (min-width: 861px) and (orientation: portrait) { .start { min-height: 0; aspect-ratio: 1.15; } }
 @media (prefers-reduced-motion: reduce) {
@@ -365,6 +364,5 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .rad .oben.dreht { animation: none; } .flaeche img, .logo img, .rahmen { transition: none; } .nah .rahmen { transform: none; }
   .halle img, .halle::after, .anzahl i { transition: none; } .js .betrieb:not(.an) .halle img { transform: none; }
   .trenner p::before, .trenner p::after { transition: none; }
-  .stufe { animation: none; } .balken i { transition: none; }
   .szene, .szene.an { transform: none; transition: opacity 200ms ease; } .wechsel.neu > * { animation: none; }
 }

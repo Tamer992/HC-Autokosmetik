@@ -11,7 +11,7 @@
 <!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=22">
+<link rel="stylesheet" href="css/stil.css?v=23">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 6000); }</script>
 </head>
@@ -141,26 +141,18 @@
     <dl><dt>E-Mail</dt><dd><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></dd><dt>Werkstatt</dt><dd>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="https://www.google.com/maps/dir/?api=1&destination=Nordring+48+67069+Ludwigshafen" target="_blank" rel="noopener">Route planen</a></dd><dt>Öffnungszeiten</dt><dd>werden noch ergänzt</dd></dl>
   </div>
   <form novalidate>
-    <div class="form-kopf" hidden><button class="zurueck" type="button">Zurück</button><span class="stand" aria-live="polite"></span></div>
-    <div class="balken" hidden><i></i></div>
-    <fieldset class="stufe"><legend tabindex="-1">Was sollen wir machen?</legend>
-      <p class="hilfe">Wählen Sie alles aus, was Sie brauchen.</p>
-      <h3>Am Auto</h3><div class="kacheln"><label><input type="checkbox" name="leistung" value="Wäsche" aria-describedby="e-leistung"><span><b>Außen waschen</b><small>Handwäsche, Trockeneis</small></span></label><label><input type="checkbox" name="leistung" value="Innenraum" aria-describedby="e-leistung"><span><b>Innenraum reinigen</b><small>Polster, Tierhaare, Gerüche</small></span></label><label><input type="checkbox" name="leistung" value="Lack" aria-describedby="e-leistung"><span><b>Lack polieren</b><small>Stumpfer Lack, feine Kratzer</small></span></label><label><input type="checkbox" name="leistung" value="Versiegelung" aria-describedby="e-leistung"><span><b>Lack versiegeln</b><small>Lackversiegelung oder Keramik</small></span></label><label><input type="checkbox" name="leistung" value="Dellen und Kratzer" aria-describedby="e-leistung"><span><b>Dellen und Schäden beheben</b><small>Smart Repair, kleine Dellen</small></span></label><label><input type="checkbox" name="leistung" value="Leder" aria-describedby="e-leistung"><span><b>Leder pflegen</b><small>Reinigung und Pflege für Sitze</small></span></label><label><input type="checkbox" name="leistung" value="Scheiben" aria-describedby="e-leistung"><span><b>Scheiben tönen</b><small>Folie für die hinteren Scheiben</small></span></label><label><input type="checkbox" name="leistung" value="Ganzes Auto" aria-describedby="e-leistung"><span><b>Alles innen und außen</b><small>Vor Verkauf oder Leasingrückgabe</small></span></label></div>
-      <h3>An Felgen und Teilen</h3><div class="kacheln"><label><input type="checkbox" name="leistung" value="Felgen" aria-describedby="e-leistung"><span><b>Felgen reparieren</b><small>Bordsteinschäden, Kratzer</small></span></label><label><input type="checkbox" name="leistung" value="Veredelung" aria-describedby="e-leistung"><span><b>Felgen neu beschichten</b><small>Glanzdrehen, Pulver, Farbe</small></span></label><label><input type="checkbox" name="leistung" value="Teile" aria-describedby="e-leistung"><span><b>Einzelteile beschichten</b><small>Motorrad- und Kleinteile</small></span></label><label><input type="checkbox" name="leistung" value="Beratung" aria-describedby="e-leistung"><span><b>Weiß ich noch nicht</b><small>Fotos schicken, wir beraten Sie</small></span></label></div>
-      <small class="fehler" id="e-leistung" role="alert"></small>
-      <button class="knopf gross weiter" type="button" hidden>Weiter</button></fieldset>
-    <fieldset class="stufe"><legend tabindex="-1">Zeigen Sie uns, worum es geht</legend>
-      <label class="datei"><input type="file" name="fotos" accept="image/*" multiple aria-describedby="e-fotos"><b>Fotos hinzufügen</b><span>Bis zu sechs Bilder, freiwillig</span></label>
-      <ul class="fotos"></ul><small class="fehler" id="e-fotos" role="alert"></small>
-      <div class="feld"><label for="f-text">Nachricht (freiwillig)</label><textarea id="f-text" name="text" rows="3" maxlength="2000" placeholder="Welches Fahrzeug, was soll gemacht werden?"></textarea></div>
-      <button class="knopf gross weiter" type="button" hidden>Weiter</button></fieldset>
-    <fieldset class="stufe"><legend tabindex="-1">Wann passt es Ihnen?</legend><div class="kacheln"><label><input type="radio" name="wann" value="So schnell wie möglich" required><span>So schnell wie möglich</span></label><label><input type="radio" name="wann" value="In den nächsten 2 Wochen" required><span>In den nächsten 2 Wochen</span></label><label><input type="radio" name="wann" value="Später" required><span>Später</span></label><label><input type="radio" name="wann" value="Nur Preis erfragen" required><span>Nur Preis erfragen</span></label></div></fieldset>
-    <fieldset class="stufe"><legend tabindex="-1">Wie erreichen wir Sie?</legend>
-      <div class="feld"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="e-name"><small class="fehler" id="e-name" role="alert"></small></div>
-      <div class="feld"><label for="f-kontakt">Telefon oder E-Mail</label><input id="f-kontakt" name="kontakt" maxlength="120" required aria-describedby="e-kontakt h-kontakt"><small id="h-kontakt">Eines von beiden reicht.</small><small class="fehler" id="e-kontakt" role="alert"></small></div>
-      <div class="feld"><label for="f-plz">Postleitzahl</label><input id="f-plz" name="plz" inputmode="numeric" autocomplete="postal-code" maxlength="5" required aria-describedby="e-plz"><small class="fehler" id="e-plz" role="alert"></small></div>
-      <button class="knopf gross">Anfrage senden</button>
-      <small>Wir nutzen Ihre Angaben und Fotos nur, um Ihre Anfrage zu beantworten. Mehr dazu in der <a href="#" data-folgt>Datenschutzerklärung</a>.</small></fieldset>
+    <h3>Kurz anfragen</h3>
+    <div class="feld"><details class="arbeiten"><summary aria-describedby="e-leistung"><small>Was sollen wir machen?</small><b>Bitte wählen</b></summary>
+      <div class="arbeiten-liste" role="group" aria-label="Was sollen wir machen?"><label><input type="checkbox" name="leistung" value="Wäsche"><span>Außen waschen</span></label><label><input type="checkbox" name="leistung" value="Innenraum"><span>Innenraum reinigen</span></label><label><input type="checkbox" name="leistung" value="Lack"><span>Lack polieren</span></label><label><input type="checkbox" name="leistung" value="Versiegelung"><span>Lack versiegeln</span></label><label><input type="checkbox" name="leistung" value="Dellen und Kratzer"><span>Dellen und Schäden beheben</span></label><label><input type="checkbox" name="leistung" value="Leder"><span>Leder pflegen</span></label><label><input type="checkbox" name="leistung" value="Scheiben"><span>Scheiben tönen</span></label><label><input type="checkbox" name="leistung" value="Ganzes Auto"><span>Alles innen und außen</span></label><label><input type="checkbox" name="leistung" value="Felgen"><span>Felgen reparieren</span></label><label><input type="checkbox" name="leistung" value="Veredelung"><span>Felgen neu beschichten</span></label><label><input type="checkbox" name="leistung" value="Teile"><span>Einzelteile beschichten</span></label><label><input type="checkbox" name="leistung" value="Beratung"><span>Weiß ich noch nicht</span></label><button class="knopf" type="button">Fertig</button></div></details>
+      <small class="fehler" id="e-leistung" role="alert"></small></div>
+    <div class="feld"><label for="f-wann">Wann passt es Ihnen?</label><select id="f-wann" name="wann"><option>Noch offen</option><option>So schnell wie möglich</option><option>In den nächsten 2 Wochen</option><option>Später</option><option>Nur Preis erfragen</option></select></div>
+    <div class="feld"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="e-name"><small class="fehler" id="e-name" role="alert"></small></div>
+    <div class="feld"><label for="f-kontakt">Telefon oder E-Mail</label><input id="f-kontakt" name="kontakt" maxlength="120" required aria-describedby="e-kontakt"><small class="fehler" id="e-kontakt" role="alert"></small></div>
+    <div class="feld breit"><label for="f-text">Nachricht (freiwillig)</label><textarea id="f-text" name="text" rows="2" maxlength="2000"></textarea></div>
+    <ul class="fotos breit"></ul><small class="fehler breit" id="e-fotos" role="alert"></small>
+    <label class="datei"><input type="file" name="fotos" accept="image/*" multiple aria-describedby="e-fotos"><b>Fotos hinzufügen</b><span>bis zu 6</span></label>
+    <button class="knopf gross">Anfrage senden</button>
+    <small class="breit">Wir nutzen Ihre Angaben nur für Ihre Anfrage. Mehr in der <a href="#" data-folgt>Datenschutzerklärung</a>.</small>
   </form>
 </div></section>
 </main>
@@ -174,6 +166,6 @@
 
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=14" defer></script>
+<script src="js/seite.js?v=15" defer></script>
 </body>
 </html>
