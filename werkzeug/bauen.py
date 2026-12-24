@@ -81,6 +81,8 @@ SEITEN = {
 ALLGEMEIN = {
  "Übersicht Felgenveredelung": ("Felgenveredelung: Farben und Oberflächen im Vergleich | HC", "Schwarz, Chromoptik, Candy-Rot, Candy-Blau oder Bronze: Vergleichen Sie Oberflächen an derselben Felge und finden Sie die passende Leistung.",
   ["Felgenveredelung"], "Felgenveredelung", "Oberfläche <em>anfragen</em>", "Schreiben Sie uns Zollgröße und Wunschfarbe und schicken Sie ein Foto der Räder mit. Wir sagen Ihnen, welche Verfahren möglich sind, und schlagen einen Termin vor."),
+ "Übersicht Fahrzeugaufbereitung": ("Fahrzeugaufbereitung Ludwigshafen: Alle Leistungen | HC", "Lack, Innenraum, Scheiben, Dellen: Gehen Sie einmal um das Auto und finden Sie die passende Fahrzeugaufbereitung in Ludwigshafen-Oppau.",
+  ["Fahrzeugaufbereitung"], "Fahrzeugaufbereitung", "Ihr Auto <em>anmelden</em>", "Schreiben Sie uns Modell und Baujahr und was gemacht werden soll. Mit zwei oder drei Fotos bekommen Sie eine Einschätzung und einen Terminvorschlag."),
 }
 for k, v in ALLGEMEIN.items():
     if k in ZIEL: SEITEN[ZIEL[k]] = (ZIEL[k].strip("/").removesuffix(".html"), *v)
@@ -127,6 +129,8 @@ zweifotos = f"""<div class="zwei"><p><b>Diese zwei Fotos reichen</b></p>
 def ortsindex(o):
     zeile = lambda x: f'<li><a {ziel(x + " " + o)}>{x} {o}</a></li>' if o in ORTSSEITEN.get(x, []) else f"<li><a {ziel(x)}>{html.escape(x)}</a></li>"
     return "".join(f'<details open><summary><h3>{k}</h3></summary><ul>{"".join(zeile(LANG.get(x, x)) for x in v)}</ul></details>' for k, v in L.items())
+rundgang = stueck('<section class="rundgang"', '<div class="trenner">')
+rundgang = einmal(r'<p class="dach">.*?</h2>', '{{WEG}}<h1>Fahrzeugaufbereitung in Ludwigshafen: <em>Was braucht Ihr Auto?</em></h1><p class="ein" data-teil="Einleitung">Tippen Sie auf eine Stelle am Auto oder wählen Sie einen Bereich. Sie sehen, was wir dort machen, und kommen mit einem Klick zur passenden Leistung. Alle 21 Leistungen stehen darunter in einer Liste. Gearbeitet wird in unserer Werkstatt in Oppau.</p>', rundgang)
 fehler = []
 for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     assert len(titel) <= 60 and len(text) <= 160, (pfad, len(titel), len(text))
@@ -137,7 +141,7 @@ for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     kontakt = einmal(r"<h2>.*?</h2>\s*<p>.*?</p>", f'<h2>{frage}</h2>\n    <p data-teil="Kontaktaufforderung">{satz}</p>', kontakt)
     inhalt = INHALT.get(pfad) or (W / "seiten" / f"{datei}.html").read_text(encoding="utf8")
     krumen = "".join(f'<li><a {ziel(w if i else "Übersicht " + w)}>{w}</a></li>' if i < len(weg) - 1 else f'<li aria-current="page">{w}</li>' for i, w in enumerate(weg))
-    for k, v in {"{{WEG}}": f'<nav class="krumen" aria-label="Pfad"><ol><li><a href="./">Startseite</a></li>{krumen}</ol></nav>', "{{HALLE}}": halle, "{{GOOGLE}}": google, "{{ZWEIFOTOS}}": zweifotos, "{{WA}}": WA}.items(): inhalt = inhalt.replace(k, v)
+    for k, v in {"{{RUNDGANG}}": rundgang, "{{WEG}}": f'<nav class="krumen" aria-label="Pfad"><ol><li><a href="./">Startseite</a></li>{krumen}</ol></nav>', "{{HALLE}}": halle, "{{GOOGLE}}": google, "{{ZWEIFOTOS}}": zweifotos, "{{WA}}": WA}.items(): inhalt = inhalt.replace(k, v)
     inhalt = re.sub(r"\{\{INDEX:(.+?)\}\}", lambda m: ortsindex(m[1]), inhalt)
     inhalt = re.sub(r"\{\{ORTSLINKS:(.+?)\}\}", lambda m: "".join(f'<a {ziel(m[1] + " " + o)} aria-label="{m[1]} {o}">{o}</a>' for o in ORTSSEITEN[m[1]]), inhalt)
     inhalt = re.sub(r'data-l="(.+?)"', lambda m: ziel(m[1]), inhalt); assert "{{" not in inhalt, pfad
@@ -148,7 +152,7 @@ for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     # Links zur Startseite und alle eigenen Dateien relativ, damit die Seite auch in einem Unterordner läuft
     hoch = "../" * pfad.count("/")
     s = s.replace('href="#start"', 'href="./"').replace('href="#betrieb"', 'href="./#betrieb"').replace(f'href="{pfad}"', f'href="{pfad}" aria-current="page"')
-    s = re.sub(r'(href|src)="(?=(?:bilder|css|js|schrift|felgenaufbereitung|felgenveredelung|fahrzeugaufbereitung|ueber-uns|kontakt|impressum|datenschutz)/)', rf'\1="{hoch}', s); s = re.sub(r'href="\./(?=[#"])', f'href="{hoch}', s)
+    s = re.sub(r'(href|src)="(?=(?:bilder|css|js|schrift|felgenaufbereitung|felgenveredelung|fahrzeugaufbereitung|ueber-uns|kontakt|impressum|datenschutz)/)', rf'\1="{hoch}', s); s = re.sub(r'(srcset="|webp \d+w, )bilder/', rf'\1{hoch}bilder/', s); s = re.sub(r'href="\./(?=[#"])', f'href="{hoch}', s)
     (W.parent / pfad).mkdir(parents=True, exist_ok=True); (W.parent / pfad / "index.html").write_text(s, encoding="utf8", newline="\n")
 assert not fehler, "\n" + "\n".join(fehler)
 (W / "seiten.json").write_text(json.dumps({p: {"anliegen": s[4], "leistung": FORMULAR.get(p, "Felgen"), "weg": len(s[3]) + 1, "raster": p not in EINFACH} for p, s in SEITEN.items()}, ensure_ascii=False, indent=1), encoding="utf8", newline="\n")

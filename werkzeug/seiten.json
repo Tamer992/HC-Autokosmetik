@@ -23,6 +23,12 @@
   "weg": 2,
   "raster": false
  },
+ "fahrzeugaufbereitung/": {
+  "anliegen": "Fahrzeugaufbereitung",
+  "leistung": "Ganzes Auto",
+  "weg": 2,
+  "raster": false
+ },
  "felgenaufbereitung/felgen-aufbereiten/": {
   "anliegen": "Felgenaufbereitung",
   "leistung": "Felgen",
@@ -146,6 +152,90 @@
  "fahrzeugaufbereitung/neuwagenversiegelung/": {
   "anliegen": "Neuwagenaufbereitung und Neuwagenversiegelung",
   "leistung": "Versiegelung",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/innenraumreinigung/": {
+  "anliegen": "Professionelle Innenraumreinigung",
+  "leistung": "Innenraum",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/lederreinigung-lederpflege/": {
+  "anliegen": "Lederreinigung und Lederpflege",
+  "leistung": "Leder",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/polsterreinigung/": {
+  "anliegen": "Polster- und Sitzreinigung",
+  "leistung": "Innenraum",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/tierhaarentfernung/": {
+  "anliegen": "Tierhaarentfernung",
+  "leistung": "Innenraum",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/geruchsbeseitigung-ozonbehandlung/": {
+  "anliegen": "Geruchsbeseitigung und Ozonbehandlung",
+  "leistung": "Innenraum",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/dampfreinigung/": {
+  "anliegen": "Dampfreinigung",
+  "leistung": "Innenraum",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/klimaanlagenreinigung/": {
+  "anliegen": "Klimaanlagenreinigung und Desinfektion",
+  "leistung": "Innenraum",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/handwaesche/": {
+  "anliegen": "Fahrzeughandwäsche und Außenreinigung",
+  "leistung": "Wäsche",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/trockeneisreinigung/": {
+  "anliegen": "Trockeneisreinigung",
+  "leistung": "Wäsche",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/smart-repair/": {
+  "anliegen": "Smart Repair",
+  "leistung": "Dellen und Kratzer",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/dellenentfernung/": {
+  "anliegen": "Dellenentfernung",
+  "leistung": "Dellen und Kratzer",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/scheibenfolierung-scheibentoenung/": {
+  "anliegen": "Scheibenfolierung und Scheibentönung",
+  "leistung": "Scheiben",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/leasingrueckgabe/": {
+  "anliegen": "Leasingrückgabe-Aufbereitung",
+  "leistung": "Ganzes Auto",
+  "weg": 3,
+  "raster": true
+ },
+ "fahrzeugaufbereitung/autohaeuser-gewerbekunden/": {
+  "anliegen": "Fahrzeugaufbereitung für Autohäuser und Gewerbekunden",
+  "leistung": "Ganzes Auto",
   "weg": 3,
   "raster": true
  }

@@ -1,0 +1,362 @@
+=== fahrzeugaufbereitung/handwaesche/ | Fahrzeughandwäsche und Außenreinigung
+titel Fahrzeughandwäsche und Außenreinigung ohne Bürsten | HC
+text Schaum, zwei Eimer, weicher Handschuh: So läuft unsere Handwäsche ab, warum sie den Lack schont und welche Stellen Waschanlagen übersehen.
+worte Handwäsche, Autowäsche, Außenreinigung, Zwei-Eimer-Wäsche, Felgenreinigung
+h1 Fahrzeughandwäsche und Außenreinigung: *Schaum statt Bürste*
+motiv 28995189 | Eingeschäumtes Auto bei der Handwäsche | 50% 50%
+objekt 37112139 | Eingeschäumtes Auto mit Rad | 50 62, 30 34, 72 30, 18 80
+nah 15469368 | Scheinwerfer unter Schaum | 50% 47%
+bilder 15469368 37112139 28995189 4870737 17216298
+## Einleitung
+Schmutz auf dem Lack besteht zum Teil aus Sand. Wer ihn mit Bürsten verreibt, kratzt. Wir weichen ihn mit Schaum ein, spülen ihn ab und waschen den Rest mit weichem Handschuh von Hand, Fläche für Fläche und mit sauberem Wasser.
+## Beschreibung | Vier Stellen, die *Handarbeit brauchen*
+Eine Waschanlage kennt nur die Umrisse des Autos. Der hartnäckige Schmutz sitzt in den Ecken, die sie nicht erreicht.
++ Räder: Bremsstaub enthält Metall und brennt sich in den Lack der Felge. Wir lösen ihn mit säurefreiem Reiniger und kommen mit schmalen Bürsten auch hinter die Speichen.
++ Türen und Falze: Beim Öffnen sieht man den dunklen Streifen aus Fett und Straßenschmutz. Wir reinigen Türrahmen, Einstiege und Scharniere mit Pinsel und Tuch, bis die Kleidung sauber bleibt.
++ Haube und Spiegel: Insekten enthalten Eiweiß, das den Lack angreift. Sie werden eingeweicht und abgenommen, ohne zu schrubben. Das spart feine Kratzer genau dort, wo man sie am besten sieht.
++ Schweller und Heck: Hier wirbelt die Straße alles nach oben. Teer und Harz lösen sich mit einem eigenen Mittel, bevor der Handschuh überhaupt den Lack berührt.
+## Vorteile | Sauber und *kratzerfrei*
+Die feinen Kreise, die man auf dunklen Autos in der Sonne sieht, entstehen fast alle beim Waschen. Mit viel Schaum, sauberem Handschuh und wenig Druck kommen deutlich weniger neue hinzu.
+Handwäsche ist gründlicher. Tankdeckel, Kennzeichenrahmen, Gummidichtungen und Embleme werden mitgereinigt. Beim Trocknen mit weichem Tuch und Druckluft bleiben keine Kalkflecken und keine Tropfnasen unter den Spiegeln zurück.
+Versiegelungen und Wachse halten länger, wenn nur milde Shampoos an den Lack kommen. Und weil wir jede Fläche aus der Nähe sehen, fallen uns Steinschläge und Rostansätze auf, solange sie noch klein sind.
+## Ablauf | Zwei Eimer, *eine Richtung*
++ Vorsprühen: Ein Schaumteppich legt sich über das Auto und löst den groben Schmutz an. Er wirkt einige Minuten ein und zieht dabei Sand und Staub nach unten.
++ Räder zuerst: Felgen, Reifen und Radhäuser haben eigene Eimer und eigene Bürsten. So landet kein Metallstaub auf dem Lack, wenn wir danach weiter oben arbeiten.
++ Abspülen: Mit dem Hochdruckreiniger geht der Schaum samt Schmutz herunter. Bei Folien, Dichtungen und älterem Lack halten wir dabei bewusst Abstand.
++ Waschen: Der Handschuh wird nach jeder Fläche im klaren Eimer ausgespült und erst dann wieder in das Shampoo getaucht. Wir beginnen am Dach und enden am Schweller.
++ Trocknen: Luft bläst das Wasser aus Spiegeln, Griffen und Leisten. Ein dickes Tuch nimmt den Rest auf. Zum Schluss öffnen wir alle Türen und wischen die Falze nach.
+## Kosten | Größe, Schmutz und *Extras*
+Ein Kleinwagen nach zwei Wochen Stadtverkehr ist schnell gewaschen. Ein Geländewagen mit Lehm bis zum Fenster braucht ein Vielfaches an Zeit. Danach richtet sich der Preis, dazu nach Zusätzen wie Teerentfernung, Reinigungsknete oder Wachs.
+Nennen Sie uns Modell und Zustand, bei starker Verschmutzung hilft ein Foto. Kommt nach der Wäsche noch eine Politur oder Innenreinigung dazu, planen wir alles in einem Termin und rechnen es zusammen an.
+## Warum | Weil Ihr Lack *nur einmal neu* ist
+Eine schlechte Wäsche hinterlässt Spuren, die nur eine Politur wieder beseitigt. Deshalb nehmen wir uns beim Waschen mehr Zeit und sparen Ihrem Lack später einen Eingriff.
+Handschuhe und Tücher trennen wir nach Lack, Rädern und Einstiegen. Fällt uns beim Trocknen etwas auf, zeigen wir es Ihnen bei der Abholung direkt am Auto. So können Sie früh entscheiden, ob etwas zu tun ist.
+## Einzugsgebiet | Autowäsche von Hand *in Oppau*
+Aus Ludwigshafen, Frankenthal, Mannheim, Mutterstadt und Maxdorf sind Sie schnell bei uns. Aus Speyer, Worms, Heidelberg, Viernheim, Grünstadt und Bad Dürkheim lohnt sich der Weg, wenn Sie den Termin verbinden, zum Beispiel mit einer [[Lackversiegelung]] oder der [[Professionelle Innenraumreinigung|Innenraumreinigung]]. Zu Hause ist die Autowäsche auf der Straße in vielen Gemeinden verboten, bei uns fahren Sie in die Halle.
+## Fragen | Fragen zur *Handwäsche*
+? Wie oft sollte ich mein Auto waschen lassen?
+Alle zwei bis vier Wochen ist ein guter Richtwert, im Winter wegen des Salzes häufiger. Vogelkot und Harz sollten Sie zwischendurch sofort entfernen.
+? Was ist die Zwei-Eimer-Methode?
+In einem Eimer ist Shampoo, im anderen klares Wasser. Der Handschuh wird erst ausgespült und dann neu eingetaucht. So bleibt der Sand im Spüleimer.
+? Verträgt mein Lack den Hochdruckreiniger?
+Gesunder Lack ja, mit genügend Abstand. An Steinschlägen, Rostblasen und Folienkanten sind wir vorsichtig, weil der Strahl dort unter die Schicht greifen kann.
+? Geht damit auch Flugrost ab?
+Mit normalem Shampoo nicht. Dafür gibt es einen Reiniger, der sich verfärbt, sobald er auf Eisen trifft. Er kommt vor der Handwäsche auf den Lack.
+? Waschen Sie auch Cabrios und folierte Autos?
+Ja. Stoffverdecke bekommen eine weiche Bürste und ein eigenes Mittel. Bei Folien verzichten wir auf Lösemittel und halten Abstand zu den Kanten.
+? Kann ich darauf warten?
+Fragen Sie bei der Terminvereinbarung nach. Eine reine Außenwäsche dauert kürzer als eine Aufbereitung, für die das Auto länger bei uns bleibt.
+## Kontakt | Wäsche *vereinbaren*
+Schreiben Sie uns, welches Auto Sie fahren und wie schmutzig es ist. Nennen Sie auch Wünsche wie Wachs oder Felgenreinigung, dann schlagen wir einen Termin vor.
+
+=== fahrzeugaufbereitung/trockeneisreinigung/ | Trockeneisreinigung
+titel Trockeneisreinigung für Motorraum und Unterboden | HC
+text Reinigen mit Eis bei −78 °C: Öl und Schmutz platzen ab, ohne Wasser und ohne Strahlmittel. Wo sich Trockeneis am Auto lohnt und wo nicht.
+worte Trockeneisreinigung, Trockeneis, Motorraumreinigung, Unterbodenreinigung, Oldtimer
+h1 Trockeneisreinigung am Auto: *Kälte sprengt* den Schmutz ab
+motiv 9694215 | Kalter weißer Nebel vor dunklem Hintergrund | 50% 50%
+objekt 37826614 | Schwarzer Oldtimer aus der Nähe | 55 22, 66 58, 14 72, 84 30
+nah 27866004 | Metallteile eines Motors | 50% 50%
+bilder 37826614 9694215 27866004 9694183 21050460
+## Einleitung
+Trockeneis ist gefrorenes Kohlendioxid, minus 78 Grad kalt. Kleine Körner treffen mit Druckluft auf Öl, Wachs und Straßenschmutz, kühlen ihn schlagartig ab und lösen ihn. Das Eis wird sofort zu Gas. Zurück bleibt nur, was vorher am Auto klebte.
+## Beschreibung | Wo Eis *mehr kann* als Wasser
+Trockeneis reinigt, ohne die Fläche nass zu machen. Das ist überall dort von Vorteil, wo Feuchtigkeit Ärger macht.
++ Motorraum: Kabel, Stecker und Steuergeräte vertragen keinen Wasserstrahl. Das Eis löst Ölnebel und Staub, während die Oberflächen trocken bleiben. Empfindliche Stellen decken wir trotzdem ab.
++ Radhäuser und Achsen: Hier sitzt eine harte Kruste aus Teer, Fett und Salz. Durch die Kälte schrumpft sie schneller als das Metall darunter, bekommt Risse und fällt ab.
++ Unterboden: Alter Unterbodenschutz, der bereits lose ist, lässt sich entfernen. So wird sichtbar, ob sich darunter Rost gebildet hat. Fester, gesunder Schutz bleibt auf dem Blech.
++ Zierteile und Oldtimer: Originallack und alte Stempel im Metall sollen erhalten bleiben. Mit wenig Druck und feinen Körnern lässt sich schonender reinigen als mit Sand oder Drahtbürste.
+## Vorteile | Trocken, gründlich, *ohne Strahlsand*
+Beim Sandstrahlen finden sich noch Wochen später Körner in jeder Ritze. Trockeneis verschwindet von selbst. Sie bekommen das Auto ohne Rückstände zurück, und nichts muss lange trocknen.
+Das Verfahren kommt ohne Lösemittel aus. Der abgelöste Schmutz wird zusammengekehrt und entsorgt, es läuft kein öliges Wasser in den Abfluss.
+Für Besitzer von Klassikern ist die Sicht das Wichtigste: Erst auf sauberem Metall erkennen Sie Rost, Risse und alte Reparaturen. Wer danach konserviert, tut das auf einem Grund, auf dem Wachs und Lack haften. Bei jüngeren Autos hilft ein sauberer Motorraum, neue Undichtigkeiten früh zu entdecken.
+## Ablauf | Abdecken, strahlen, *begutachten*
++ Besichtigen: Wir sehen uns Unterboden oder Motorraum mit der Lampe an. Lose Kabel, spröde Schläuche und blätternder Lack kommen auf die Liste. Danach wissen Sie, was machbar ist.
++ Schützen: Lichtmaschine, Sensoren und offene Stecker decken wir ab. Teile, die im Weg sind, bauen wir nach Absprache mit Ihnen aus.
++ Probefläche: An einer unauffälligen Stelle stellen wir Druck, Düse und Körnung ein. Der Schmutz soll gehen und der Untergrund unverändert bleiben.
++ Strahlen: Wir arbeiten uns von oben nach unten vor. Das ist laut und erzeugt viel Nebel, deshalb tragen wir Schutzkleidung und lüften die Halle ständig.
++ Nacharbeiten: Gelöster Schmutz wird aufgenommen, Metall und Kunststoff wischen wir ab. Danach zeigen wir Ihnen das Ergebnis und besprechen, ob eine Konservierung folgen soll.
+## Kosten | Fläche, Schmutz und *Zugang*
+Trockeneis wird nach Bedarf angeliefert und verdampft schon beim Lagern. Deshalb planen wir solche Arbeiten auf einen festen Tag. Den Preis bestimmen die Menge an Eis, die Größe der Fläche und die Zeit fürs Abdecken und Ausbauen.
+Ein leicht verschmutzter Motorraum ist überschaubar, ein kompletter Unterboden mit altem Bitumen ein größeres Vorhaben. Schicken Sie uns Fotos von den Bereichen, um die es geht, und schreiben Sie Ihr Ziel dazu.
+## Warum | Das Ziel *vor dem Strahl*
+Soll der Motorraum gut aussehen oder möchten Sie nach Rost suchen? Davon hängt ab, wie weit wir gehen. Wir klären das vorher, damit nichts verschwindet, was Sie behalten wollten.
+Rät der Zustand davon ab, etwa bei brüchigem Lack oder mürben Kabeln, sagen wir Ihnen das. Manchmal genügt eine [[Dampfreinigung]] an einzelnen Stellen, und Sie sparen sich den Aufwand.
+## Einzugsgebiet | Für Klassiker und *Alltagsautos*
+Rund um die Weinstraße, in Heidelberg und im Odenwald stehen viele gepflegte Klassiker in den Garagen. Ihre Besitzer kommen ebenso nach Oppau wie Fahrer aus Ludwigshafen, Mannheim, Frankenthal, Speyer und Worms, die ihren Unterboden vor dem Winter sehen möchten. Fahrzeuge ohne Zulassung kommen auf dem Anhänger. Stimmen Sie die Anlieferung vorher mit uns ab, damit in der Halle Platz ist.
+## Fragen | Fragen zum *Trockeneis*
+? Beschädigt Trockeneis den Lack?
+Fester, gesunder Lack hält es aus, wenn Druck und Abstand passen. Lose oder unterrostete Stellen platzen ab. Außenlack reinigen wir deshalb auf andere Weise.
+? Entfernt Trockeneis Rost?
+Losen Rost und Schmutz ja, festen Rost nicht. Dafür braucht es Schleifen oder Strahlen mit einem Strahlmittel. Das Eis zeigt Ihnen, wo Rost sitzt.
+? Kann sich danach Wasser bilden?
+Kalte Teile ziehen für kurze Zeit Luftfeuchtigkeit an, wie ein Glas aus dem Kühlschrank. Wir lassen das Auto auf Raumtemperatur kommen und trocknen nach.
+? Darf der Motor danach gleich laufen?
+Ja, nachdem alle Abdeckungen entfernt sind und die Teile wieder normale Temperatur haben. Wir starten ihn vor der Übergabe und kontrollieren alle Anzeigen.
+? Bekomme ich eine Konservierung gleich dazu?
+Fragen Sie danach. Auf frisch gereinigtem Metall ist der richtige Zeitpunkt für Wachs oder Schutzlack. [ERGÄNZEN: Bietet HC-Autokosmetik Konservierung an?]
+? Geht das auch bei Motorrädern?
+Ja, an Motor und Rahmen. Für einzelne Teile, die neu beschichtet werden sollen, lesen Sie [[Entlackung von Motorrad- und Kleinteilen bis 1 m²]].
+? Kann ich dabei zusehen?
+Aus sicherem Abstand ja. Es ist laut, kalt und neblig, deshalb gehören Gehörschutz und gute Lüftung dazu. Kinder und Tiere bleiben bitte draußen.
+## Kontakt | Trockeneis *anfragen*
+Nennen Sie uns Fahrzeug, Baujahr und den Bereich, den Sie reinigen lassen möchten. Mit einigen Fotos können wir Menge und Zeit abschätzen und melden uns.
+
+=== fahrzeugaufbereitung/smart-repair/ | Smart Repair
+titel Smart Repair: Kleine Schäden am Auto beheben | HC
+text Kratzer am Stoßfänger, Steinschlag, Loch im Polster: Smart Repair behandelt nur die beschädigte Stelle. Was geht, was nicht und was es kostet.
+worte Smart-Repair, Kratzerreparatur, Stoßfänger, Steinschlag, Lackreparatur
+h1 Smart Repair: *Kleine Schäden* an Ort und Stelle beheben
+motiv 18437082 | Nasse graue Karosserie mit scharfer Radlaufkante | 45% 50%
+objekt 18437082 | Graues Auto mit Radlauf und Türgriff | 35 40, 58 73, 5 33, 84 26
+nah 6873177 | Weiße Fläche unter Lichtstreifen | 60% 40%
+bilder 18437082 24960483 6873177 32692329 10905352
+## Einleitung
+Eine Schramme an der Ecke, ein Steinschlag auf der Haube: Dafür muss kein ganzes Teil lackiert werden. Beim Smart Repair bearbeiten wir nur die Stelle und ihre nächste Umgebung. Der Rest Ihres Autos behält seinen Werkslack.
+## Beschreibung | Typische Fälle für die *kleine Reparatur*
+Entscheidend sind Größe und Lage. Je näher der Schaden an einer Kante oder einem Rand liegt, desto unauffälliger lässt sich die Reparatur auslaufen.
++ Radlauf und Kante: Schrammen vom Poller treffen oft genau hier. Die Kante hilft uns, denn an ihr endet der neue Lack, und das Auge sucht dort keinen Übergang.
++ Stoßfänger: Kunststoff gibt nach und bekommt Kratzer oder kleine Risse. Wir schleifen, füllen und lackieren die Ecke. Bei gebrochenen Halterungen ist ein neues Teil vernünftiger.
++ Türkante und Griff: Abplatzer vom Nachbarauto sind klein und rosten schnell. Farbe und Klarlack werden punktgenau aufgebaut und anschließend eben poliert, damit kein Hügel stehen bleibt.
++ Große, glatte Flächen: Mitten auf Haube, Dach oder Tür ist wenig Platz zum Auslaufen. Hier prüfen wir genau, ob eine kleine Reparatur gut aussieht oder das Teil lackiert werden sollte.
+## Vorteile | Weniger Fläche, *weniger Aufwand*
+Sie bezahlen für die Stelle und nicht für die ganze Seite. Anbauteile bleiben am Auto, es wird weniger abgeklebt, und Ihr Fahrzeug steht kürzer in der Werkstatt als bei einer Teillackierung.
+Der Werkslack ringsum bleibt erhalten. Beim Messen der Schichtdicke fällt nur ein kleiner Bereich auf, und Sie können beim Verkauf genau erklären, was dort gemacht wurde.
+Kleine Schäden früh zu beheben, spart Folgekosten. Ein offener Steinschlag rostet, ein Riss im Stoßfänger wird länger. Auch vor der Rückgabe eines Leasingwagens kann sich der Vergleich lohnen: Reparatur jetzt oder Abzug später.
+## Ablauf | Klein anfangen, *sauber auslaufen*
++ Schaden messen: Wir prüfen Größe, Tiefe und Lage und sehen nach, ob darunter etwas verbogen ist. Danach steht fest, ob Smart Repair in Frage kommt.
++ Farbton suchen: Der Code vom Typenschild gibt die Richtung vor. Sonne und Alter verändern den Ton, deshalb vergleichen wir mit Mustern direkt am Auto.
++ Vorbereiten: Rost und lose Ränder werden entfernt, Vertiefungen gefüllt und glatt geschliffen. Die Umgebung kleben wir weich ab, damit später keine harte Linie entsteht.
++ Lackieren: Farbe und Klarlack kommen in dünnen Schichten auf die Stelle. Nach außen werden sie immer feiner, bis der Übergang im alten Lack verschwindet.
++ Aushärten und polieren: Wärme beschleunigt das Trocknen. Zum Schluss gleichen wir Glanz und Struktur an und sehen uns die Stelle bei verschiedenem Licht an.
+## Kosten | Größe, Lage und *Farbe*
+Ein einzelner Abplatzer ist günstiger als eine aufgeschürfte Stoßfängerecke. Farben mit starkem Metallic- oder Perleffekt brauchen mehr Zeit für den Übergang. Kommt eine Delle dazu, rechnen wir das Ausformen getrennt.
+Legen Sie für das Foto eine Münze neben den Schaden, dann sehen wir die Größe sofort. Ein zweites Bild aus zwei Metern zeigt uns die Lage. Danach sagen wir Ihnen, was die Reparatur kostet und was eine Lackierung wert wäre.
+## Warum | Wir sagen, wann es *zu groß* ist
+Smart Repair hat Grenzen. Wird die Stelle zu groß, sieht man später einen Fleck, und Sie ärgern sich länger als über den Kratzer. In solchen Fällen empfehlen wir den Lackierer. Entscheiden können Sie danach in Ruhe.
+Ist nur der Klarlack betroffen, geht es noch günstiger. Dann reicht oft das Auspolieren, wie wir es unter [[Lackkratzerentfernung]] beschreiben.
+## Einzugsgebiet | Poller, Parkhaus, *Steinschlag*
+Auf A6 und A61 fliegen Steine, in den Parkhäusern von Mannheim, Ludwigshafen und Heidelberg wird es eng. Kleine Schäden zeigen Sie uns am besten direkt in Oppau. Auch aus Worms, Speyer, Frankenthal, Viernheim, Grünstadt und Bad Dürkheim lohnt sich die Fahrt, wenn Sie uns vorher zwei Fotos schicken. Bitte waschen Sie die Stelle vorsichtig, Schmutz macht Schäden größer oder kleiner, als sie sind.
+## Fragen | Fragen zu *Smart Repair*
+? Wofür steht Smart Repair?
+Der Begriff steht für kleine Reparaturen an begrenzten Stellen mit speziellem Werkzeug. Gemeint sind Lack, Kunststoff, Polster und Dellen, ohne dass Teile komplett ersetzt werden.
+? Wie groß darf der Schaden sein?
+Als Anhaltspunkt gilt etwa die Größe einer Handfläche, bei Lack am Rand eines Teils. Entscheidend ist, ob der Übergang unsichtbar auslaufen kann.
+? Sieht man den Unterschied?
+Aus normalem Abstand nicht, wenn Farbe und Lage passen. Aus der Nähe und bei Gegenlicht kann ein geübtes Auge den Übergang erkennen.
+? Zahlt das die Versicherung?
+Eine Vollkasko deckt selbst verursachte Kratzer häufig ab, doch Selbstbeteiligung und Rückstufung übersteigen bei kleinen Schäden oft die Reparatur. Fragen Sie vorher nach.
+? Wann darf ich das Auto wieder waschen?
+Der neue Lack braucht einige Zeit, bis er durchgehärtet ist. Wir nennen Ihnen bei der Abholung, wie lange Sie auf Wäsche und Wachs verzichten sollten.
+? Muss Steinschlag sofort gemacht werden?
+Wenn Blech zu sehen ist, ja. Rost beginnt schnell und kriecht unter den Lackrand. Ein Tupfer Lackstift hilft bis zum Termin. Reinigen Sie die Stelle vorher und lassen Sie sie gut trocknen, damit keine Feuchtigkeit eingeschlossen wird.
+## Kontakt | Schaden *mit Münze* fotografieren
+Ein Foto aus der Nähe mit einer Münze als Maßstab, eines aus zwei Metern, dazu Modell und Farbcode. Wir prüfen, ob Smart Repair passt, und melden uns.
+
+=== fahrzeugaufbereitung/dellenentfernung/ | Dellenentfernung
+titel Dellenentfernung ohne Lackieren: Dellen drücken | HC
+text Parkdelle oder Hagelschaden? Ist der Lack heil, lässt sich das Blech von innen zurückdrücken. So geht es, und das sind die Grenzen.
+worte Dellenentfernung, Dellen, Hagelschaden, Parkdelle, Ausbeulen
+h1 Dellenentfernung ohne Lackieren: *Von innen* zurück in Form
+motiv 6873177 | Lichtstreifen spiegeln sich auf einer weißen Karosserie | 60% 45%
+objekt 6873177 | Weiße Karosserie unter Lichtstreifen | 80 23, 12 72, 85 87, 35 45
+nah 32692329 | Lichtkante auf grünem Metalliclack | 45% 20%
+bilder 6873177 18437082 32692329 10905352 6873177
+## Einleitung
+Eine fremde Autotür, ein Ball, ein Hagelkorn: Das Blech ist eingedrückt, der Lack aber heil. Dann lässt sich die Delle mit langen Hebeln von innen herausmassieren. Kein Spachtel, kein Lackieren, der Originalzustand Ihres Autos bleibt erhalten.
+## Beschreibung | Dellen zeigen sich *im Streiflicht*
+Dellen sieht man schlecht, solange man nur auf die Farbe schaut. Unter einer Lampe mit geraden Streifen verbiegt sich das Spiegelbild genau dort, wo das Blech nachgegeben hat.
++ Gerade Linien: Laufen die Streifen parallel, ist die Fläche eben. Jede Welle zeigt eine Vertiefung oder einen Hügel, oft kleiner als ein Fingernagel.
++ Weiche Mulden: Runde, flache Dellen von Bällen oder Ellenbogen lassen sich gut drücken. Das Blech wurde gebogen und kaum gedehnt, deshalb kehrt es bereitwillig zurück.
++ Kanten und Falze: An Türkanten und Sicken ist das Material steif. Hier braucht es mehr Zeit, und manchmal bleibt eine feine Spur, die man nur im Streiflicht findet.
++ Doppeltes Blech: An Säulen, Dachrahmen und Verstärkungen kommen wir nicht von innen heran. Dort arbeiten wir mit Klebetechnik von außen, soweit der Lack das zulässt.
+## Vorteile | Originallack *bleibt Originallack*
+Beim Drücken wird nichts abgeschliffen und nichts aufgetragen. Farbton und Schichtdicke stimmen weiterhin mit dem Rest des Autos überein. Für Käufer, Gutachter und Leasinggeber ist das ein klarer Vorteil.
+Es muss nichts trocknen. Das Auto steht nur so lange bei uns, wie die Arbeit am Blech dauert. Bei einer einzelnen Parkdelle ist das überschaubar, bei Hagel mit vielen kleinen Dellen entsprechend mehr.
+Auch die Umwelt hat etwas davon: kein Lack, kein Füller, kein Abklebematerial. Und Sie sparen sich die Sorge, ob der Lackierer den Ton Ihres mehrere Jahre alten Metalliclacks genau trifft.
+## Ablauf | Millimeter für *Millimeter*
++ Ausleuchten: Mit der Streifenlampe markieren wir jede Delle, auch die, die Sie noch nicht bemerkt haben. Dabei prüfen wir, ob der Lack Risse hat.
++ Zugang schaffen: Wir suchen einen Weg hinter das Blech, durch Fensterschacht, Klappen oder vorhandene Öffnungen. Verkleidungen und Leuchten nehmen wir bei Bedarf heraus.
++ Drücken: Mit einem Hebel arbeiten wir vom Rand der Delle zur Mitte. Viele kleine Bewegungen bringen das Metall zurück, ein einziger kräftiger Druck würde einen Hügel erzeugen.
++ Ausgleichen: Kleine Erhebungen klopfen wir von außen mit einem weichen Stift zurück, bis die Streifen im Spiegelbild wieder gerade laufen.
++ Schließen und prüfen: Verkleidungen kommen an ihren Platz, die Stelle wird poliert. Dann schauen Sie selbst aus verschiedenen Winkeln, ob noch etwas zu erkennen ist.
+## Kosten | Tiefe, Lage und *Anzahl*
+Eine Münze mitten in der Tür ist leichter als dieselbe Delle auf einer Sicke. Auch das Material zählt, denn Aluminium verhält sich anders als Stahl und verlangt mehr Geduld. Bei Hagel wird nach Anzahl und Größe der Dellen gerechnet.
+Fotografieren Sie die Stelle schräg gegen das Licht, sodass sich eine Dachrinne oder ein Fensterrahmen darin spiegelt. So sehen wir die Form. Einen festen Preis bekommen Sie, nachdem wir die Delle unter der Lampe hatten.
+## Warum | Erst prüfen, *dann hebeln*
+Ist der Lack gerissen oder das Blech geknickt, wird Drücken nichts Gutes. Das sagen wir Ihnen, bevor wir anfangen, und zeigen den Riss unter der Lupe.
+In diesem Fall gibt es andere Wege: [[Smart Repair]] für kleine Stellen oder den Karosseriebetrieb für größere. Sie bekommen von uns eine klare Empfehlung, mit der Sie weitergehen können.
+## Einzugsgebiet | Parkdellen und *Hagelkörner*
+Supermarktparkplätze in Ludwigshafen und Mannheim liefern das ganze Jahr Nachschub, dazu kommen Sommergewitter über der Rheinebene. Nach einem Hagelschlag aus Frankenthal, Worms, Speyer oder Grünstadt melden Sie sich bitte früh und klären Sie parallel den Schaden mit Ihrer Versicherung. Zur Begutachtung kommen Sie nach Oppau in den Nordring 48. Ohne Streifenlampe lässt sich eine Delle auch aus Heidelberg oder Bad Dürkheim nur grob einschätzen.
+## Fragen | Fragen zur *Dellenentfernung*
+? Verschwindet jede Delle?
+Nein. Weiche Dellen auf zugänglichem Blech gelingen sehr gut. Scharfe Knicke, gedehntes Metall und Stellen ohne Zugang lassen sich verbessern, aber selten ganz ausgleichen.
+? Kann ich die Delle mit Fön und Kältespray selbst entfernen?
+Die Videos dazu zeigen Glücksfälle. Mit starker Hitze riskieren Sie den Lack, und das Blech bewegt sich kaum. Lassen Sie lieber vorher jemanden darauf schauen.
+? Wer zahlt bei Hagel?
+In der Regel die Teilkasko, abzüglich Ihrer Selbstbeteiligung. Melden Sie den Schaden zuerst der Versicherung und beginnen Sie erst nach deren Freigabe mit der Reparatur.
+? Geht das auch bei Aluminium?
+Ja, mit Einschränkungen. Aluminium federt weniger zurück und reißt schneller. Wir prüfen das Material mit einem Magneten und planen mehr Zeit ein.
+? Was ist mit einer Delle samt Kratzer?
+Zuerst kommt die Form, danach die Oberfläche. Feine Kratzer lassen sich auspolieren, tiefere brauchen Farbe. Beides können wir an einem Termin ansehen.
+? Springt die Delle später wieder zurück?
+Nein. Das Metall wird in seine alte Form gebracht und bleibt dort, bis jemand erneut dagegenstößt. Auch Hitze und Kälte ändern daran nichts.
+## Kontakt | Delle *ins Licht* halten
+Schicken Sie uns ein schräges Foto mit Spiegelung und schreiben Sie, ob der Lack heil ist. Wir sagen Ihnen, ob Drücken möglich ist, und laden Sie zur Begutachtung ein.
+
+=== fahrzeugaufbereitung/scheibenfolierung-scheibentoenung/ | Scheibenfolierung und Scheibentönung
+titel Scheibenfolierung und Scheibentönung hinten | HC
+text Weniger Hitze, mehr Privatsphäre: Folie für Heck und hintere Seitenscheiben. Was in Deutschland erlaubt ist und wie die Folie auf das Glas kommt.
+worte Scheibenfolierung, Scheibentönung, Tönungsfolie, Autofolie, Sonnenschutz
+h1 Scheibenfolierung und Scheibentönung: *Schatten* für die Rückbank
+motiv 20036216 | Dunkel getönte Seitenscheibe eines Autos | 45% 40%
+objekt 20036216 | Auto mit getönten hinteren Scheiben | 35 45, 60 25, 75 70, 18 28
+nah 19129759 | Heckscheibe eines grünen Autos | 45% 42%
+bilder 19129759 20036216 41466032 31735831 20036216
+## Einleitung
+Im Sommer brennt die Sonne auf die Rückbank, Kinder kneifen die Augen zusammen, und jeder Passant sieht die Einkaufstaschen. Eine Tönungsfolie an den hinteren Scheiben nimmt Hitze und Blendung heraus und gibt dem Auto ein ruhigeres Aussehen.
+## Beschreibung | Welche Scheiben *Folie bekommen*
+Tönung ist in Deutschland geregelt. Folien brauchen eine Bauartgenehmigung und dürfen nur dort sitzen, wo der Fahrer nicht direkt hindurchsieht.
++ Hintere Seitenscheiben: Alles hinter der B-Säule darf mit genehmigter Folie getönt werden. Hier wirkt sie am stärksten, weil Mitfahrer und Kindersitze direkt daneben sind.
++ Gewölbtes Glas: An stark gebogenen Flächen würde eine flache Folie Falten werfen. Mit Wärme schrumpfen wir sie vorher in Form, bis sie sich spannungsfrei an die Scheibe legt.
++ Vordere Türen: Fahrer- und Beifahrerscheibe bleiben frei, ebenso die Frontscheibe. Dort sind Folien im Straßenverkehr nicht erlaubt, auch keine leicht getönten.
++ Heckscheibe: Sie wird als eine große Fläche beklebt. Heizdrähte und Antennen bleiben unter der Folie in Betrieb. Voraussetzung für die Tönung sind zwei Außenspiegel, und die hat heute praktisch jedes Auto.
+## Vorteile | Kühler sitzen, *ruhiger fahren*
+Die Folie hält einen großen Teil der UV-Strahlen und einen Teil der Wärme zurück. Hinten sitzt es sich an heißen Tagen angenehmer, und die Klimaanlage muss weniger gegen die Sonne anarbeiten.
+Polster, Hutablage und Verkleidungen bleichen langsamer aus. Taschen und Jacken auf der Rückbank sind von außen schwerer zu erkennen. Das ersetzt keine Vorsicht, nimmt aber manchem Blick die Neugier.
+Dazu kommt die Optik. Dunkle Scheiben betonen die Linie des Autos, besonders bei Kombis und Geländewagen. Sie wählen zwischen einer leichten Tönung, die kaum auffällt, und einem fast schwarzen Glas. Von innen bleibt die Sicht nach draußen in beiden Fällen klar.
+## Ablauf | Staubfrei bis *in die Ecken*
++ Farbton wählen: Wir halten Ihnen Muster an die Scheibe, bei Tageslicht und von innen wie außen. Gleiche Folie wirkt auf jedem Glas ein wenig anders.
++ Reinigen: Jedes Staubkorn wird unter der Folie zu einem Punkt. Deshalb reinigen wir Glas, Dichtungen und Umgebung mehrmals und ziehen die Scheibe mit einer Klinge ab.
++ Zuschneiden: Die Folie wird von außen angelegt, mit Wärme geformt und auf den Millimeter geschnitten. Erst wenn die Form stimmt, kommt sie nach innen.
++ Verkleben: Mit Wasser schwimmt die Folie an ihren Platz. Dann drücken wir es mit dem Rakel von der Mitte nach außen, bis keine Blase mehr zu sehen ist.
++ Trocknen: Eine leichte Trübung oder kleine Wasserstellen sind in den ersten Tagen normal und verschwinden von selbst. Lassen Sie die Fenster in dieser Zeit bitte geschlossen.
+## Kosten | Zahl und *Form der Scheiben*
+Ein Dreitürer hat drei Flächen, ein Kombi fünf oder mehr. Stark gewölbte Heckscheiben und kleine Dreiecksfenster brauchen mehr Zeit als glattes Glas. Alte, spröde Folie muss vorher herunter und wird extra gerechnet.
+Schreiben Sie uns Marke, Modell, Baujahr und Karosserieform. Fotos brauchen wir nur, wenn schon eine Folie klebt oder das Heck eine besondere Form hat. Dann nennen wir Ihnen den Preis für alle hinteren Scheiben.
+## Warum | Papiere *inklusive Durchblick*
+Zu einer Tönung gehört der Nachweis, dass die Folie genehmigt ist. [ERGÄNZEN: verwendete Folie und Unterlagen, die Kunden bekommen]. Bewahren Sie diese Papiere im Auto auf, bei einer Kontrolle sind sie schnell gezeigt.
+Wünsche für die vorderen Scheiben lehnen wir ab. Das schützt Sie vor Ärger bei der Hauptuntersuchung und bei Polizeikontrollen, und Sie behalten nachts die volle Sicht.
+## Einzugsgebiet | Schatten für die *Rheinebene*
+Zwischen Speyer und Worms sind die Sommer heiß. Wer in Ludwigshafen, Mannheim oder Heidelberg im Freien parkt, kennt den Backofen auf der Rückbank. Die Folie bringen wir in der Halle in Oppau an, geschützt vor Staub. Aus Frankenthal, Viernheim, Mutterstadt, Maxdorf, Grünstadt und Bad Dürkheim kommen Sie ebenso schnell zu uns. Sind die Scheiben innen stark verschmutzt, verbinden Sie den Termin mit einer [[Professionelle Innenraumreinigung|Innenraumreinigung]].
+## Fragen | Fragen zur *Tönung*
+? Muss die Folie eingetragen werden?
+Mit gültiger Bauartgenehmigung ist das nicht nötig. Auf der Folie muss das Prüfzeichen sichtbar sein. Führen Sie den Nachweis im Fahrzeug mit.
+? Warum darf vorne keine Folie hin?
+Durch diese Scheiben blickt der Fahrer. Bei Nacht und Regen würde jede Tönung die Sicht verschlechtern. Verstöße können zum Erlöschen der Betriebserlaubnis führen.
+? Wie dunkel darf es hinten sein?
+Dafür gibt es bei genehmigten Folien keine Grenze, solange das Auto zwei Außenspiegel hat. Denken Sie an das Rückwärtsfahren im Dunkeln, sehr dunkle Töne schlucken viel Licht.
+? Funktioniert die Heckscheibenheizung weiter?
+Ja. Die Folie liegt über den Drähten. Beim späteren Entfernen ist Vorsicht nötig, damit sie nicht beschädigt werden.
+? Wann kann ich die Scheiben wieder öffnen?
+Warten Sie, bis der Kleber fest ist. Wir schreiben Ihnen auf, wie lange das bei Ihrer Folie und der aktuellen Temperatur dauert.
+? Wie putze ich getönte Scheiben?
+Mit weichem Tuch und mildem Glasreiniger ohne Ammoniak. Scharfe Klingen, Scheuermilch und Aufkleber gehören nicht auf die Folie.
+? Kann man die Folie wieder abziehen?
+Ja, mit Wärme und Geduld. Kleberreste lösen wir anschließend vom Glas.
+## Kontakt | Tönung *planen*
+Marke, Modell, Baujahr und ob Limousine, Kombi oder Van: Das genügt für einen Preis. Den Farbton suchen wir gemeinsam am Auto aus.
+
+=== fahrzeugaufbereitung/leasingrueckgabe/ | Leasingrückgabe-Aufbereitung
+titel Leasingrückgabe-Aufbereitung: Vorher prüfen | HC
+text Kratzer, Flecken, Bordsteinschäden: Was bei der Leasingrückgabe zählt, was als normaler Gebrauch gilt und welche Arbeiten sich vorher lohnen.
+worte Leasingrückgabe, Leasing, Fahrzeugrückgabe, Minderwert, Gebrauchsspuren
+h1 Leasingrückgabe-Aufbereitung: *Sauber abgeben*, weniger diskutieren
+motiv 9702325 | Autos in einem hellen Ausstellungsraum | 50% 55%
+objekt 24960483 | Dunkles Auto mit Gebrauchsspuren am Kotflügel | 50 52, 75 60, 20 38, 60 26
+nah 11790383 | Sitz und Gurt im Innenraum | 50% 70%
+bilder 9702325 24960483 6873177 17791133 28995189
+## Einleitung
+Am Ende des Vertrags schaut ein Gutachter genau hin. Er unterscheidet zwischen normalen Spuren und Schäden, für die Sie bezahlen. Wir gehen das Auto vorher mit Ihnen durch, reinigen es gründlich und beheben, was sich vor der Rückgabe lohnt.
+## Beschreibung | Worauf Gutachter *zuerst schauen*
+Jede Leasinggesellschaft hat einen Katalog mit Beispielen. Holen Sie sich diesen Katalog vor unserem Termin, denn er entscheidet, was als Schaden gilt.
++ Lackflächen: Feine Waschkratzer sind häufig akzeptiert. Kratzer, die man mit dem Fingernagel spürt, stehen fast immer im Protokoll. Viele davon lassen sich auspolieren oder ausbessern.
++ Räder: Bordsteinschäden gehören zu den häufigsten Punkten. Jede beschädigte Felge wird einzeln aufgeführt. Eine Aufbereitung vor der Rückgabe ist deshalb oft der erste Posten auf der Liste.
++ Front und Leuchten: Steinschläge in üblicher Zahl gelten bei höherer Laufleistung als normal. Risse in Scheiben oder Scheinwerfern gehören dagegen in die Werkstatt oder zur Versicherung.
++ Karosserie: Kleine Parkdellen ohne Lackschaden lassen sich drücken. Ob sich das lohnt, zeigt der Vergleich mit dem Betrag, den die Leasinggesellschaft dafür ansetzt.
+## Vorteile | Vorbereitet ins *Protokoll*
+Ein sauberes Auto wird anders angesehen. Staub und Flecken lassen kleine Spuren schlimmer wirken, und auf schmutzigem Lack sucht der Gutachter doppelt gründlich. Sie selbst erkennen auf sauberem Lack auch, was wirklich ein Schaden ist.
+Sie entscheiden vor dem Termin, welche Reparatur günstiger ist als der drohende Abzug. Nach der Rückgabe haben Sie diese Wahl nicht mehr, dann zählt die Rechnung der Leasinggesellschaft.
+Alles, was gemacht wurde, belegen Fotos und unsere Rechnung. Das hilft, wenn später über den Zustand gesprochen wird. Und Sie geben das Auto mit einem ruhigen Gefühl ab, weil Sie wissen, was im Protokoll stehen kann.
+## Ablauf | Vier Wochen vorher *beginnen*
++ Unterlagen prüfen: Bringen Sie Rückgabekatalog und Vertrag mit. Wir gehen die Beispiele durch und vergleichen sie mit dem, was an Ihrem Auto zu sehen ist.
++ Rundgang: Lack, Räder, Scheiben und Innenraum kontrollieren wir unter gutem Licht. Jeder Punkt kommt mit Foto auf eine Liste, auch wenn er nach Katalog als Gebrauchsspur gilt.
++ Auswählen: Wir nennen Ihnen den Aufwand je Punkt. Sie streichen, was sich nicht rechnet. Übrig bleibt ein Auftrag mit klaren Kosten.
++ Aufbereiten: Handwäsche, Politur, Innenreinigung und Flecken stehen am Anfang. Danach folgen Felgen, Kratzer und Dellen, soweit wir sie gemeinsam ausgewählt haben.
++ Festhalten: Am Ende fotografieren Sie das saubere Auto rundum, dazu Tachostand und Innenraum. Diese Bilder nehmen Sie zur Rückgabe mit und bewahren sie danach auf.
+## Kosten | Rechnen statt *raten*
+Eine Grundreinigung mit Politur lohnt sich bei fast jedem Leasingwagen. Bei einzelnen Schäden kommt es auf den Vergleich an: Was kostet die Reparatur, was steht im Katalog oder in einem Vorabgutachten?
+Schicken Sie uns Fotos von allen Stellen, die Ihnen auffallen, und den Rückgabetermin. Wir sagen Ihnen, welche Punkte wir übernehmen können. Eine Zusage über das Urteil des Gutachters kann Ihnen niemand geben, eine saubere Rechnung über unsere Arbeit schon.
+## Warum | Wir reparieren nicht *auf Verdacht*
+Bei der Rückgabe zählt jeder Euro, auch der unnötig ausgegebene. Gilt eine Spur laut Katalog als normaler Gebrauch, lassen wir sie in Ruhe und schreiben Ihnen das auf die Liste.
+Lack, Innenraum, Räder und kleine Dellen bekommen Sie bei uns an einem Ort. Das spart Wege in den letzten Wochen, in denen oft schon das neue Auto kommt.
+## Einzugsgebiet | Rückgabe in der *Region*
+Viele Leasingwagen in Ludwigshafen, Mannheim und Heidelberg sind Dienstwagen und werden nach festen Terminen getauscht. Kommen Sie rechtzeitig, damit für Reparaturen Zeit bleibt. Auch Fahrer aus Frankenthal, Speyer, Worms, Viernheim, Mutterstadt, Maxdorf, Grünstadt und Bad Dürkheim bringen ihr Auto zu uns nach Oppau. Bei beschädigten Rädern lesen Sie [[Felgenaufbereitung bei Bordsteinschäden]]. Mehrere Fahrzeuge aus einer Firma planen wir gemeinsam, wie unter [[Fahrzeugaufbereitung für Autohäuser und Gewerbekunden|Gewerbekunden]] beschrieben.
+## Fragen | Fragen zur *Rückgabe*
+? Wann soll ich mich melden?
+Etwa vier Wochen vor dem Termin. Dann bleibt Zeit für Fotos, Entscheidung und Reparatur. Kurz vorher ist oft nur noch eine Reinigung möglich.
+? Was gilt als normale Gebrauchsspur?
+Das legt Ihre Leasinggesellschaft in ihrem Katalog fest. Üblich sind leichte Waschkratzer, kleine Steinschläge und Abnutzung am Fahrersitz, passend zu Alter und Kilometern.
+? Darf ich Schäden vorher selbst reparieren lassen?
+In vielen Verträgen ist das erlaubt, wenn fachgerecht gearbeitet wird. Manche verlangen eine Vertragswerkstatt für größere Schäden. Schauen Sie nach oder fragen Sie dort an.
+? Muss ich einen Unfallschaden angeben?
+Ja, auch wenn er repariert wurde. Legen Sie die Rechnung dazu. Verschwiegene Schäden werden beim Messen des Lacks entdeckt.
+? Lohnt sich ein unabhängiges Gutachten?
+Bei teuren Autos oder absehbarem Streit kann es helfen. Es hält den Zustand kurz vor der Rückgabe fest und dient als Vergleich.
+? Bekommen Sie Raucher- und Hundegeruch heraus?
+In vielen Fällen ja. Planen Sie dafür mehr Zeit ein, denn erst muss die Quelle gereinigt werden und danach das Auto lüften. Sprechen Sie das Thema gleich bei der Anfrage an, damit wir den Termin passend legen.
+## Kontakt | Rückgabetermin *nennen*
+Schreiben Sie uns, wann das Auto zurückgeht, und schicken Sie Fotos der auffälligen Stellen. Wir melden uns mit einer Liste, was sich vorher lohnt.
+
+=== fahrzeugaufbereitung/autohaeuser-gewerbekunden/ | Fahrzeugaufbereitung für Autohäuser und Gewerbekunden
+titel Aufbereitung für Autohäuser und Gewerbekunden | HC
+text Gebrauchtwagen verkaufsfertig, Dienstwagen gepflegt: Fahrzeugaufbereitung für Betriebe mit festen Ansprechpartnern, Terminen und Rechnung.
+worte Autohaus, Gewerbekunden, Fuhrpark, Gebrauchtwagenaufbereitung, Flottenpflege
+h1 Fahrzeugaufbereitung für Autohäuser und Gewerbekunden: *verkaufsfertig und fuhrparktauglich*
+motiv 30905268 | Autos in einem dunklen Ausstellungsraum | 50% 55%
+objekt 29566906 | Mehrere Fahrzeuge nebeneinander auf einem Platz | 48 78, 84 50, 20 42, 55 46
+nah 9702325 | Fahrzeuge im Verkaufsraum | 50% 55%
+bilder 30905268 28995189 10905352 17791133 29566906
+## Einleitung
+Ein Gebrauchter, der nicht aufbereitet ist, steht auf dem Hof und verdient nichts. Ein schmutziger Firmenwagen macht beim Kunden keinen guten Eindruck. Wir übernehmen die Aufbereitung für Händler, Handwerker, Pflegedienste und Fuhrparks, einzeln oder in Serie.
+## Beschreibung | Für wen wir *arbeiten*
+Betriebe brauchen vor allem Verlässlichkeit: klare Pakete, abgestimmte Tage und jemanden, der ans Telefon geht.
++ Autohäuser: Wir machen Inzahlungnahmen und Vorführwagen bereit für Fotos und Verkauf. Politur, Innenreinigung und kleine Schäden werden je Fahrzeug nach Zustand festgelegt. So entsteht kein Aufwand, den der Verkaufspreis nicht trägt.
++ Handwerk und Lieferdienste: Transporter sammeln Staub, Späne und Fett. Wir reinigen Fahrerhaus, Ladefläche und Beschriftung so, dass Ihre Werbung wieder lesbar ist und Mitarbeiter lieber einsteigen.
++ Fuhrparks: Dienstwagen wechseln Fahrer und gehen am Ende zurück. Regelmäßige Pflege hält den Aufwand bei der Rückgabe klein und den Zustand über alle Fahrzeuge gleich.
++ Pflege und Personenverkehr: Wo täglich viele Menschen sitzen, müssen Polster, Griffe und Gurte oft gereinigt werden. Wir planen das außerhalb Ihrer Einsatzzeiten, soweit es passt.
+## Vorteile | Autos, die *arbeiten statt stehen*
+Gute Fotos verkaufen Fahrzeuge, und gute Fotos brauchen saubere Autos. Klarer Lack, aufgeräumter Innenraum und schwarze Reifen heben ein Inserat von den Nachbarn ab.
+Ihr Team gewinnt Zeit. Verkäufer, Fahrer und Monteure müssen nicht am Freitagnachmittag Staub saugen. Sie geben den Schlüssel ab und bekommen ein fertiges Fahrzeug zurück. Das hält den Kopf frei für das eigentliche Geschäft.
+Für die Buchhaltung führen wir jedes Kennzeichen auf der Rechnung einzeln auf. So lassen sich Kosten dem richtigen Auto zuordnen. Bei wiederkehrenden Aufträgen sprechen wir Umfang und Preis einmal ab, danach genügt eine kurze Nachricht mit den Daten.
+## Ablauf | Vom ersten Auto zur *Routine*
++ Gespräch: Sie erzählen uns, wie viele Fahrzeuge anfallen und worauf es ankommt. Fotos für Inserate, Hygiene oder Werterhalt führen zu unterschiedlichen Paketen.
++ Probefahrzeug: Mit einem typischen Auto zeigen wir, was wir liefern. Sie sehen Ergebnis und Zeitbedarf, bevor Sie mehrere Fahrzeuge schicken.
++ Pakete festlegen: Aus der Probe entstehen zwei oder drei feste Leistungen mit Preis, etwa Verkaufsaufbereitung, Zwischenpflege und Rückgabe. Sonderwünsche kommen als Zusatz auf den Auftrag. So weiß jeder in Ihrem Betrieb, was enthalten ist.
++ Termine planen: Sie nennen uns Kennzeichen und Wunschtag. Wir bestätigen, wann das Fahrzeug fertig ist, und melden uns, sobald etwas dazwischenkommt.
++ Übergeben: Jedes Fahrzeug verlässt die Halle nach einer Kontrolle. Entdecken wir Schäden, schicken wir Ihnen ein Foto und warten auf Ihre Entscheidung, bevor wir etwas daran machen.
+## Kosten | Menge, Zustand und *Takt*
+Ein Händler mit wechselnden Gebrauchten braucht eine andere Rechnung als ein Pflegedienst mit gleichen Kleinwagen. Je ähnlicher die Fahrzeuge und je fester der Rhythmus, desto genauer lässt sich ein Paketpreis festlegen.
+Schicken Sie uns eine kurze Liste mit Anzahl, Modellen und gewünschten Arbeiten. Nach dem Probefahrzeug bekommen Sie ein Angebot je Paket. Zahlungsziel und Sammelrechnung stimmen wir direkt mit Ihnen ab.
+## Warum | Ein Ansprechpartner *statt Warteschleife*
+Bei uns rufen Sie in der Werkstatt an und sprechen mit Menschen, die Ihre Fahrzeuge kennen. Eilige Autos für einen Verkaufstermin können wir so auf kurzem Weg einschieben, oder Sie erfahren gleich, dass es nicht klappt.
+Außer dem Lack kümmern wir uns auch um Felgen, Dellen und Scheiben. Sie verhandeln einmal und müssen nicht für jede Kleinigkeit einen weiteren Betrieb suchen.
+## Einzugsgebiet | Kurze Wege zu *Industrie und Handel*
+Oppau liegt direkt neben der BASF, die Autobahn A6 und die B9 sind nah. Betriebe aus Ludwigshafen, Frankenthal, Mannheim und Worms bringen ihre Fahrzeuge ohne große Umwege vorbei. Auch aus Speyer, Viernheim, Heidelberg, Mutterstadt, Maxdorf, Grünstadt und Bad Dürkheim nehmen wir Aufträge an. Ob ein Hol- und Bringdienst für Ihre Fahrzeuge möglich ist, klären Sie bitte direkt mit uns. Für einzelne Dienstwagen genügt die Seite [[Leasingrückgabe-Aufbereitung]].
+## Fragen | Fragen von *Betrieben*
+? Ab wie vielen Fahrzeugen lohnt sich eine Absprache?
+Schon ab zwei oder drei Fahrzeugen im Jahr sparen Sie sich mit festen Paketen die Einzelanfragen. Eine Mindestmenge gibt es dafür nicht.
+? Wie ist die Rechnung aufgebaut?
+Mit Kennzeichen und Leistung je Fahrzeug. Teilen Sie uns Rechnungsanschrift und Bestellnummer gleich beim ersten Auftrag mit.
+? Können Sie Gebrauchte für Verkaufsfotos vorbereiten?
+Ja. Sagen Sie uns, wann der Fotograf kommt. Wir legen den Termin so, dass das Auto kurz vorher fertig wird und nicht wieder einstaubt.
+? Machen Sie auch Transporter und Kleinbusse?
+Ja, solange sie in unsere Halle passen. [ERGÄNZEN: maximale Höhe und Länge]. Nennen Sie uns bei der Anfrage Modell und Aufbau.
+? Was passiert mit Fundstücken?
+Papiere, Werkzeug und Privates sammeln wir je Fahrzeug in einer Tüte und legen sie auf den Beifahrersitz. Datenträger und Schlüssel übergeben wir persönlich.
+? Entfernen Sie alte Beschriftungen?
+Folienbuchstaben lassen sich mit Wärme lösen. Darunter ist der Lack oft dunkler. Eine Politur gleicht den Unterschied ein Stück weit aus.
+? Können Fahrer das Auto selbst abgeben?
+Ja. Teilen Sie uns vorher mit, wer kommt und was gemacht werden soll. Der Auftrag bleibt bei Ihnen, und Änderungen besprechen wir nur mit dem vereinbarten Ansprechpartner.
+## Kontakt | Fahrzeuge *anmelden*
+Schreiben Sie uns Anzahl, Modelle und Ansprechpartner. Wir vereinbaren ein kurzes Gespräch und einen Termin für das erste Probefahrzeug aus Ihrem Betrieb.

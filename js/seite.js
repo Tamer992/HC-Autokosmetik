@@ -110,6 +110,7 @@ if ($('.waehler')) {
 if ($('.buehne')) {
   const buehne = $('.buehne'), wechsel = $('.wechsel'), rundKnopf = $('.buehne .knopf');
   let bildStapel = 0, bildWeg;
+  const wege = new Map($$('header a[href]').map(a => [a.textContent, a.getAttribute('href')]));
   // Das alte Nahbild bleibt liegen, bis das neue geladen ist und es ganz verdeckt, sonst blitzt dazwischen das Auto durch
   const zeigeBild = async b => {
     const alle = $$('.szene'), neu = alle.find(s => s.dataset.b === b.value);
@@ -127,7 +128,11 @@ if ($('.buehne')) {
     zeigeBild(b);
     $('.rund-satz').textContent = b.dataset.text;
     $('.rund-liste').classList.toggle('lang', liste.length > 3);
-    $('.rund-liste').replaceChildren(...liste.map(l => Object.assign(document.createElement('li'), { textContent: l })));
+    $('.rund-liste').replaceChildren(...liste.map(l => {
+      const li = document.createElement('li');
+      li.append(Object.assign(document.createElement('a'), { textContent: l, href: wege.get(l) }));
+      return li;
+    }));
     rundKnopf.textContent = ganz ? 'Termin anfragen' : `${b.value} anfragen`;
     wechsel.classList.remove('neu'); void wechsel.offsetWidth; wechsel.classList.add('neu');
   };
