@@ -40,8 +40,8 @@ p { text-wrap: pretty; }
 .leiste { color: var(--auf-dunkel); font-size: .92rem; border-bottom: 1px solid var(--linie-d); }
 .leiste .rand { display: flex; gap: 2rem; align-items: center; height: 42px; }
 .netz { display: flex; margin: 0 -12px; } .leiste .netz { margin-left: auto; }
-.netz a, .wa-kopf { display: grid; place-items: center; width: 44px; height: 42px; color: #fff; transition: transform 160ms var(--aus), color 180ms ease; } .netz a:active, .wa-kopf:active { transform: scale(.92); }
-.netz svg { width: 20px; height: 20px; } .wa-kopf { display: none; height: 48px; } .wa-kopf svg { width: 25px; height: 25px; }
+.netz a { display: grid; place-items: center; width: 44px; height: 42px; color: #fff; transition: transform 160ms var(--aus), color 180ms ease; } .netz a:active { transform: scale(.92); }
+.netz svg { width: 20px; height: 20px; }
 .mobil .netz { margin-top: 1rem; } .mobil .netz a { width: 48px; height: 48px; } .mobil .netz svg { width: 24px; height: 24px; }
 .leiste a { transition: color 200ms ease; }
 .kopf { position: sticky; top: 0; z-index: 20; color: #fff; }
@@ -305,7 +305,7 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
 }
 @media (max-width: 860px) {
   :root { --kopf: 64px; }
-  .leiste, .kopf .knopf { display: none; } .kopf .rand { gap: .3rem; } .wa-kopf { display: grid; margin-left: auto; } .logo img { width: 200px; }
+  .leiste, .kopf .knopf { display: none; } .kopf .rand { gap: .3rem; } .burger { margin-left: auto; } .logo img { width: 200px; }
   .start { min-height: min(calc(100svh - var(--kopf)), 760px); }
   .film { height: 53%; } .film video { object-position: 53% 50%; }
   .film::after { background: linear-gradient(0deg, var(--tief) 2%, rgb(8 9 10 / .5) 45%, transparent 75%); }
