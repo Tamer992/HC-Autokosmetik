@@ -11,9 +11,16 @@
 <!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=21">
+<link rel="stylesheet" href="css/stil.css?v=22">
+<!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 6000); }</script>
 </head>
 <body>
+<div class="lader" aria-hidden="true"><div class="lader-rad">
+  <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="49.4"/><circle class="lader-ring" cx="50" cy="50" r="49.4" pathLength="1"/></svg>
+  <div class="glanz"><div class="schwung"><img class="lauf" src="bilder/lader-felge.webp" width="640" height="640" alt="" fetchpriority="high"></div></div>
+  <div class="nabe"><img src="bilder/lader-hc.webp" width="192" height="100" alt="" fetchpriority="high"></div>
+</div></div>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
 
 <aside class="leiste" aria-label="Kontakt und Netzwerke"><div class="rand">
@@ -167,6 +174,6 @@
 
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=13" defer></script>
+<script src="js/seite.js?v=14" defer></script>
 </body>
 </html>

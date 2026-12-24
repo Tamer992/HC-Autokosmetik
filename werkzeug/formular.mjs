@@ -10,7 +10,7 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
   const p = await b.newPage({ viewport: { width: w, height: h }, isMobile: w < 500, hasTouch: w < 500 }), fehler = [];
   p.on('pageerror', e => fehler.push(e.message));
   let weg = 0; p.on('requestfailed', r => { weg += r.url().includes(':8880') && r.failure().errorText.includes('REFUSED'); });
-  for (let i = 0; i < 4; i++) { weg = 0; await p.goto('http://127.0.0.1:8880/'); await p.waitForTimeout(1200); if (!weg) break; }
+  for (let i = 0; i < 4; i++) { weg = 0; await p.goto('http://127.0.0.1:8880/'); await p.locator('.lader').waitFor({ state: 'hidden' }); await p.waitForTimeout(1200); if (!weg) break; }
   assert.equal(weg, 0, 'Vorschau-Server überlastet');
   await p.addScriptTag({ content: axe });
   const stand = () => p.textContent('.stand'), foto = async n => { await p.waitForTimeout(500); assert.deepEqual(await p.evaluate(async () => (await axe.run('form')).violations.map(v => v.id + ' ' + v.nodes[0].target)), [], 'axe in Bild ' + n); await p.screenshot({ path: `${ziel}/f-${w}-${n}.png` }); };

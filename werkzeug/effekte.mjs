@@ -6,7 +6,7 @@ const ziel = process.argv[2], url = 'http://127.0.0.1:8880/';
 const b = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
 const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
 const fehler = []; p.on('pageerror', e => fehler.push(e.message));
-await p.goto(url); await p.waitForTimeout(1500);
+await p.goto(url); await p.locator('.lader').waitFor({ state: 'hidden' }); await p.waitForTimeout(1500);
 const stil = (s, k) => p.locator(s).first().evaluate((e, k) => getComputedStyle(e)[k], k);
 const mitte = async s => { const r = await p.locator(s).first().boundingBox(); return [r.x + r.width / 2, r.y + r.height / 2, r]; };
 const y = () => p.evaluate(() => scrollY);

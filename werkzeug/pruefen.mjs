@@ -12,7 +12,7 @@ const breite = async ([w, h]) => {
   const fehler = [];
   p.on('console', m => m.type() === 'error' && fehler.push(m.text())); p.on('pageerror', e => fehler.push(e.message));
   p.on('response', r => r.status() >= 400 && fehler.push(r.status() + ' ' + r.url()));
-  await p.goto('http://127.0.0.1:8880/', { waitUntil: 'load' });
+  await p.goto('http://127.0.0.1:8880/', { waitUntil: 'load' }); await p.locator('.lader').waitFor({ state: 'hidden' });
   await p.waitForTimeout(3500);
   await p.screenshot({ path: `${ziel}/${w}-start.png` });
   const m = await p.evaluate(() => {
@@ -35,7 +35,7 @@ await Promise.all([0, 1, 2].map(async i => { await new Promise(r => setTimeout(r
 if (process.argv[3] === 'breiten') { await b.close(); process.exit(); }
 // Bedienung: Menü per Tastatur, Wähler, Formular
 const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
-await p.goto('http://127.0.0.1:8880/'); await p.waitForTimeout(1500);
+await p.goto('http://127.0.0.1:8880/'); await p.locator('.lader').waitFor({ state: 'hidden' }); await p.waitForTimeout(1500);
 await p.hover('.menue .hat:nth-child(3)'); await p.waitForTimeout(400); await p.screenshot({ path: `${ziel}/menue.png` });
 await p.mouse.move(5, 600);
 await p.click('.wahl label:has([value=bronze])'); await p.waitForTimeout(1100);
@@ -45,6 +45,6 @@ const text = await p.inputValue('textarea'); if (text !== 'Gewünschte Oberfläc
 await p.fill('textarea', 'Eigener Text'); await p.click('[data-anfrage]');
 if (await p.inputValue('textarea') !== 'Eigener Text') throw Error('Eigener Text überschrieben');
 const r = await b.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
-await r.goto('http://127.0.0.1:8880/'); await r.waitForTimeout(1500);
+await r.goto('http://127.0.0.1:8880/'); await r.locator('.lader').waitFor({ state: 'hidden' }); await r.waitForTimeout(1500);
 if (!await r.evaluate(() => [...document.querySelectorAll('video')].every(v => v.paused))) throw Error('Film läuft trotz reduzierter Bewegung');
 console.log('Bedienung ok'); await b.close();

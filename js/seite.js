@@ -14,6 +14,21 @@ const laden = (v, n) => {
   v.addEventListener('loadedmetadata', () => { v.currentTime = anfang; }, { once: true });
 };
 laden(erster, 0);
+
+// Ladeanimation: wartet auf Schrift und Startfilm, mindestens 1,6 s ab sichtbarer Felge, höchstens 4,5 s
+const lader = $('.lader'), warte = ms => new Promise(r => setTimeout(r, ms));
+if (!document.documentElement.classList.contains('laedt')) lader?.remove();
+else Promise.race([warte(4500), Promise.all([
+  $('.lauf').decode().catch(() => {}).then(() => warte(1600)),
+  document.fonts.ready,
+  new Promise(r => ['canplay', 'error'].forEach(t => erster.addEventListener(t, r, { once: true }))),
+])]).then(async () => {
+  lader.classList.add('voll'); await warte(450);
+  lader.classList.add('offen'); await warte(420);
+  document.documentElement.classList.remove('laedt'); // jetzt blendet der Text ein
+  await warte(930); lader.remove();
+});
+
 if (!steht) laden(zweiter, 1);
 let wechselt = false;
 filme.forEach((v, i) => v.addEventListener('timeupdate', () => {

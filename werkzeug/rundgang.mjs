@@ -9,7 +9,7 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
   p.on('pageerror', e => fehler.push(e.message)); let weg = 0;
   p.on('requestfailed', r => { weg += r.url().includes(':8880') && r.failure().errorText.includes('REFUSED'); });
   // der Vorschau-Server lehnt unter Last Verbindungen ab, dann fehlt Skript oder Gestaltung
-  for (let i = 0; i < 4; i++) { weg = 0; await p.goto('http://127.0.0.1:8880/'); await p.waitForTimeout(1500); if (!weg) break; }
+  for (let i = 0; i < 4; i++) { weg = 0; await p.goto('http://127.0.0.1:8880/'); await p.locator('.lader').waitFor({ state: 'hidden' }); await p.waitForTimeout(1500); if (!weg) break; }
   assert.equal(weg, 0, 'Vorschau-Server überlastet');
   if (w > 500) { // Menü: alle Punkte bleiben weiß, egal wo die Maus steht
     for (const n of [1, 2, 3, 4, 5]) {
