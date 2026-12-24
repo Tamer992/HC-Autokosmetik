@@ -315,10 +315,10 @@ form small { font-size: inherit; line-height: 1.45; color: var(--leise); } form 
 form .knopf.gross { min-height: 54px; } .danke { outline: none; } .danke p { margin-top: .8rem; color: var(--leise); }
 
 footer { background: var(--schwarz); color: var(--auf-dunkel); border-top: 1px solid var(--linie-d); }
-/* Fuß: Aufruf, dann Firma und die elf Orte je Handwerk, unten das Rechtliche */
+/* Fuß: Aufruf, dann Firma und die elf Orte mit je einem Link für Felgen und Fahrzeug, unten das Rechtliche */
 .aufruf { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.2rem 3rem; padding-block: 2.2rem; } .aufruf p { font-size: var(--h3); font-weight: 700; line-height: 1.35; color: #fff; }
-.sitz { display: grid; grid-template-columns: 4fr 4fr 4fr; gap: 2.4rem clamp(2rem, 5vw, 6rem); padding-block: 2.6rem; } .aufruf + .sitz::before { content: ""; grid-column: 1 / -1; height: 1px; margin-top: -2.6rem; background: var(--linie-d); }
-.sitz img { width: 230px; height: auto; margin-bottom: 1.2rem; } .sitz h3 { color: #fff; margin-bottom: .5rem; } .sitz ul { columns: 2; column-gap: 1.5rem; } .sitz .netz { margin-top: .8rem; }
+.sitz { display: grid; grid-template-columns: 4fr 8fr; gap: 2.4rem clamp(2rem, 5vw, 6rem); padding-block: 2.6rem; } .aufruf + .sitz::before { content: ""; grid-column: 1 / -1; height: 1px; margin-top: -2.6rem; background: var(--linie-d); }
+.sitz img { width: 230px; height: auto; margin-bottom: 1.2rem; } .sitz h3 { color: #fff; margin-bottom: .5rem; } .orte ul { columns: 2; column-gap: clamp(2rem, 5vw, 6rem); } .orte li { display: flex; gap: 1.4rem; break-inside: avoid; border-bottom: 1px solid var(--linie-d); } .orte b { flex: 1; padding: .3rem 0; } .sitz .netz { margin-top: .8rem; }
 footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inline-block; padding: .3rem 0; } @media (hover: hover) and (pointer: fine) { footer a:not(.knopf):hover { color: #fff; } }
 .recht { display: flex; flex-wrap: wrap; gap: .2rem 1.8rem; padding-bottom: 2rem; }
 
@@ -374,7 +374,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
   .spalten { gap: 0; } .spalten h3 { border: 0; margin: 0; padding: 0; } .spalten details { border-bottom: 1px solid var(--linie-d); } .spalten details ul { padding-bottom: 1rem; }
   .spalten summary { display: flex; justify-content: space-between; align-items: center; min-height: 64px; cursor: pointer; padding-right: 6px; }
   .spalten summary::after { content: ""; width: 10px; height: 10px; border: solid var(--rot); border-width: 0 2.5px 2.5px 0; transform: translateY(-3px) rotate(45deg); } .index li a { padding: .62rem 0; }
-  .aufruf .knopf { width: 100%; } .sitz { grid-template-columns: 1fr; gap: 1.8rem; } footer li a, .sitz p a { padding: .62rem 0; } .recht { padding-bottom: calc(1.5rem + env(safe-area-inset-bottom)); }
+  .aufruf .knopf { width: 100%; } .sitz { grid-template-columns: 1fr; gap: 1.8rem; } .orte ul { columns: 1; } .orte b { padding: .62rem 0; } footer li a, .sitz p a { padding: .62rem 0; } .recht { padding-bottom: calc(1.5rem + env(safe-area-inset-bottom)); }
   /* Ab 16 px vergrößert das iPhone die Seite beim Antippen eines Feldes nicht */
   .feld :is(input:not([type]), textarea) { font-size: 16px; }
   .wand { grid-template-columns: 1fr 1fr; } .kopfzeile { gap: .8rem; margin-bottom: 1.6rem; } .werkstatt .reiter { display: flex; justify-self: stretch; margin-top: .4rem; } .werkstatt .reiter label { flex: 1 0 auto; }
@@ -396,3 +396,129 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
   .trenner p::before, .trenner p::after { transition: none; }
   .szene, .szene.an { transform: none; transition: opacity 200ms ease; } .wechsel.neu > * { animation: none; }
 }
+
+/* ---- Unterseiten ---- */
+/* Auftakt: dunkle Bühne, Text links, das Motiv der Leistung groß rechts */
+@property --schnitt { syntax: "<angle>"; inherits: true; initial-value: 146deg; }
+@property --mehr { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
+.auftakt { background: var(--tief); color: #fff; overflow: hidden; }
+.auftakt .rand { position: relative; display: grid; grid-template-columns: 5fr 7fr; align-items: center; gap: clamp(2rem, 4vw, 5rem); min-height: min(calc(100svh - var(--kopf) - 42px), 900px); padding-block: 3rem; }
+.auftakt-text { position: relative; z-index: 1; } .auftakt-text > p { max-width: 34em; margin: .9rem 0 1.8rem; color: #e3e6e9; }
+.krumen { margin-bottom: 1.6rem; color: #a3aab1; } .krumen ol { display: flex; flex-wrap: wrap; align-items: baseline; } .krumen li:not(:last-child)::after { content: "/"; margin: 0 .32rem; color: #6d747c; } .krumen a { display: inline-block; padding: .3rem 0; text-decoration: underline; text-decoration-color: #6d747c; text-underline-offset: 4px; }
+.krumen [aria-current] { color: #fff; }
+.auftakt figcaption, .objekt figcaption, .grenzen figcaption, .bildhinweis { color: #a3aab1; }
+
+/* Glanzdrehen: der Schnitt läuft einmal herum und bleibt stehen, beim Scrollen dreht er die Felge fertig */
+.dreher { position: relative; width: min(56vw, 1000px, 112svh); aspect-ratio: 1; margin: -4rem 0 -4rem; justify-self: start; }
+.dreher img { position: absolute; inset: 0; width: 100%; height: 100%; clip-path: circle(45.4% at 49.6% 50.7%); }
+.dreher .blank { -webkit-mask: conic-gradient(from 0deg at 49.6% 50.7%, #000 calc(var(--schnitt) + var(--mehr)), transparent 0); mask: conic-gradient(from 0deg at 49.6% 50.7%, #000 calc(var(--schnitt) + var(--mehr)), transparent 0); }
+.dreher i { position: absolute; left: 49.6%; bottom: 49.3%; width: 2px; height: 46.5%; margin-left: -1px; transform-origin: 50% 100%; transform: rotate(calc(var(--schnitt) + var(--mehr))); background: linear-gradient(0deg, transparent 24%, var(--rot-hell) 40%, #fff); }
+.dreher i::before { content: ""; position: absolute; left: 50%; top: -5px; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 16px 5px rgb(245 50 60 / .8); }
+.dreher figcaption { position: absolute; left: 82%; bottom: 8%; white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .dreher { animation: schnitt 2100ms cubic-bezier(.45, .05, .25, 1) 250ms backwards; }
+  @supports (animation-timeline: scroll()) { .dreher { animation: schnitt 2100ms cubic-bezier(.45, .05, .25, 1) 250ms backwards, fertig linear both; animation-timeline: auto, scroll(root); animation-range: normal, 0 70svh; } }
+}
+@keyframes schnitt { from { --schnitt: 0deg; } } @keyframes fertig { to { --mehr: 214deg; } }
+
+/* Mannheim: zwei Kreise links und rechts vom Rhein, dazwischen die Fahrt */
+.ueberfahrt { position: relative; width: 100%; max-width: 860px; aspect-ratio: 100/78; margin-inline: auto; }
+.ueberfahrt svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; }
+.rhein { stroke: #1a2027; stroke-width: 9; stroke-linecap: round; } .route { stroke: var(--rot-hell); stroke-width: .5; }
+.ueberfahrt figure { position: absolute; } .ueberfahrt figure img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; }
+.r-oppau { left: 0; top: 0; width: 46%; } .r-oppau img { clip-path: circle(45.4% at 49.6% 50.7%); } .r-stadt { right: 0; bottom: 6%; width: 45%; }
+.ueberfahrt figcaption { margin-top: .4rem; text-align: center; font-weight: 700; color: #fff; }
+.ueberfahrt > span { position: absolute; left: 57.5%; top: 9%; color: #98a2ac; letter-spacing: .04em; }
+@media (prefers-reduced-motion: no-preference) { .route { stroke-dasharray: 100; animation: fahrt 1500ms var(--hin-her) 500ms backwards; } }
+@keyframes fahrt { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+
+/* Übersicht: beschädigte Felge, die gewählte Stelle ist schon aufbereitet. Kommt ohne Skript aus */
+.befund .rand { grid-template-columns: 5fr 6fr; grid-template-rows: auto 1fr; column-gap: clamp(2rem, 6vw, 7rem); row-gap: 0; }
+.befund .auftakt-text { align-self: end; } .patient { grid-column: 2; grid-row: 1 / 3; } .diagnose { align-self: start; margin-top: 2.2rem; }
+.patient { position: relative; aspect-ratio: 1; width: 100%; max-width: min(720px, 84svh); margin-inline: auto; }
+.patient img { position: absolute; inset: 0; width: 100%; height: 100%; clip-path: circle(45.4% at 49.6% 50.7%); }
+.patient .heil { -webkit-mask: radial-gradient(45.4% 45.4% at 49.6% 50.7%, #000 99.6%, transparent); mask: radial-gradient(45.4% 45.4% at 49.6% 50.7%, #000 99.6%, transparent); clip-path: circle(var(--weit, 19%) at var(--x, 45%) var(--y, 88%)); transition: clip-path 700ms var(--aus); }
+.befund:has(#s2:checked) .heil { --x: 17%; --y: 43%; } .befund:has(#s3:checked) .heil { --x: 62%; --y: 24%; } .befund:has(#s4:checked) .heil { --x: 78%; --y: 60%; }
+.patient label { position: absolute; width: 48px; height: 48px; margin: -24px; display: grid; place-items: center; cursor: pointer; }
+.patient label::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 6px rgb(255 255 255 / .25); transition: transform 200ms var(--aus), background-color 200ms ease, box-shadow 200ms ease; }
+.befund:has(#s1:checked) [for=s1]::before, .befund:has(#s2:checked) .patient [for=s2]::before, .befund:has(#s3:checked) .patient [for=s3]::before, .befund:has(#s4:checked) .patient [for=s4]::before { background: var(--rot); box-shadow: 0 0 0 3px #fff; }
+.diagnose fieldset { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; max-width: 34rem; } .diagnose input { position: absolute; opacity: 0; }
+.diagnose label span { display: flex; align-items: center; min-height: 48px; padding: 0 1.1rem; border-radius: 12px; background: #1b1e22; font-weight: 700; line-height: 1.2; cursor: pointer; transition: background-color 160ms ease, color 160ms ease; }
+.diagnose :checked + span { background: #fff; color: var(--schwarz); } .diagnose :focus-visible + span { outline: 2px solid #fff; outline-offset: 3px; }
+.rat { display: grid; max-width: 34rem; margin-top: 1.4rem; } .rat > div { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity 240ms ease; }
+.befund:has(#s1:checked) .rat > :nth-child(1), .befund:has(#s2:checked) .rat > :nth-child(2), .befund:has(#s3:checked) .rat > :nth-child(3), .befund:has(#s4:checked) .rat > :nth-child(4) { visibility: visible; opacity: 1; }
+.rat p { margin-bottom: .7rem; color: #e3e6e9; } .rat a { display: table; padding: .5rem 0; font-weight: 700; text-decoration: underline; text-decoration-color: var(--rot-hell); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.diagnose small { display: block; margin-top: 1rem; font-size: inherit; color: #a3aab1; }
+
+/* Das Verfahren am Objekt */
+.objekt .rand { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(2rem, 6vw, 7rem); align-items: center; }
+.objekt figure { position: relative; } .objekt img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; border-radius: 14px; } .objekt figcaption { margin-top: .6rem; color: var(--leise); }
+.objekt figure b { position: absolute; display: grid; place-items: center; width: 34px; height: 34px; margin: -17px; border-radius: 50%; background: #fff; color: var(--schwarz); line-height: 1; box-shadow: 0 0 0 6px rgb(255 255 255 / .28); }
+.objekt h2 + p { margin-top: 1rem; max-width: 36em; } .objekt ol { counter-reset: s; margin-top: 1.4rem; }
+.objekt li { counter-increment: s; display: grid; grid-template-columns: 34px 1fr; column-gap: 1.1rem; padding: 1.1rem 0; border-top: 1px solid var(--linie-h); } .objekt li::before { content: counter(s); grid-row: span 2; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--schwarz); color: #fff; font-weight: 700; line-height: 1; }
+.objekt li h3 { min-height: 34px; display: flex; align-items: center; } .objekt li p { grid-column: 2; max-width: 36em; color: var(--leise); }
+
+/* Vorteile auf Weiß: Lauftext in Spalten, darunter ein breiter Bildstreifen */
+.vorteile { background: #fff; } .vorteile > .rand, .schritte > .rand, .verzeichnis > .rand, .gebiet > .rand { padding-block: var(--raum); }
+.vorteile .kopfzeile, .schritte .kopfzeile, .verzeichnis .kopfzeile { grid-template-columns: 1fr; margin-bottom: 1.8rem; } .vorteile h2 em, .schritte h2 em, .verzeichnis h2 em, .fragen h2 em { color: var(--rot); } .vorteile .dach, .schritte .dach, .verzeichnis .dach, .fragen .dach { color: var(--rot); }
+.satzspiegel { columns: 3; column-gap: clamp(2rem, 4vw, 4.5rem); } .satzspiegel p { break-inside: avoid; } .satzspiegel p + p { margin-top: 1rem; } @media (min-width: 861px) { .satzspiegel { columns: auto; display: grid; grid-template-columns: repeat(3, 1fr); } .satzspiegel p + p { margin-top: 0; } }
+.vorteile img { width: 100%; height: clamp(220px, 26vw, 520px); margin-top: clamp(1.8rem, 3.4vw, 3.4rem); object-fit: cover; object-position: 50% 34%; border-radius: 14px; filter: saturate(.5); }
+
+/* Bildstrecke: am Computer fünf Bilder über die ganze Breite, am Handy zum Wischen */
+.ablauf { background: var(--tief); color: #fff; } .ablauf .dach { color: var(--rot-hell); } .ablauf > .rand:first-child { padding-top: var(--raum); } .ablauf .kopfzeile { grid-template-columns: 1fr; margin-bottom: 1.8rem; }
+.strecke { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3px; }
+.strecke li { position: relative; min-height: clamp(460px, 38vw, 700px); display: flex; align-items: flex-end; overflow: hidden; }
+.strecke img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.25) brightness(.92); }
+.strecke li::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(8 9 10 / .97) 22%, rgb(8 9 10 / .8) 42%, transparent 72%); }
+.strecke li div { position: relative; z-index: 1; padding: 1.4rem clamp(1rem, 1.5vw, 2rem) 1.8rem; align-self: stretch; display: flex; flex-direction: column; justify-content: flex-end; } .strecke li p { margin-top: .5rem; min-height: 9.6em; color: #e3e6e9; }
+.strecke:focus-visible { outline-offset: -4px; } .ablauf .bildhinweis { padding-block: 1.1rem calc(var(--raum) * .7); }
+
+/* Kosten */
+.preis .rand { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.4rem, 7vw, 8rem); align-items: start; } .preis [data-teil] > p:not(.dach) { margin-top: 1rem; max-width: 38em; } .preis [data-teil] .knopf { margin-top: 1.6rem; }
+.zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; } .zwei > p, .zwei .knopf { grid-column: 1 / -1; } .zwei > p { font-size: var(--h3); } .zwei :is(img, i) { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 14px; background-color: var(--tief); }
+.zwei i { background: url(../bilder/felge-schaden.webp) 45% 103% / 330%; } .zwei figcaption { margin-top: .5rem; color: var(--leise); } .zwei .knopf { justify-self: start; }
+
+.gebiet { background: var(--schwarz); color: #fff; } .gebiet p:last-child { margin-top: 1rem; max-width: 52em; color: #e3e6e9; } .gebiet p:last-child { line-height: 2; } .gebiet a { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-color: var(--rot-hell); text-underline-offset: 5px; }
+
+/* Weg von Mannheim */
+.anfahrt .rand { display: grid; grid-template-columns: 6fr 5fr; gap: clamp(2rem, 7vw, 8rem); align-items: center; } .anfahrt h2 + p { margin-top: 1rem; max-width: 40em; }
+.anfahrt li { border-top: 1px solid var(--linie-h); } .anfahrt li:last-child { border-bottom: 1px solid var(--linie-h); }
+.anfahrt li a { position: relative; display: block; padding: 1.3rem 3rem 1.3rem 0; } .anfahrt li b { display: block; font-size: var(--h3); } .anfahrt li span { color: var(--leise); }
+.anfahrt li a::after { content: ""; position: absolute; right: .6rem; top: 50%; width: 11px; height: 11px; margin-top: -6px; border: solid var(--rot); border-width: 2.5px 2.5px 0 0; transform: rotate(45deg); transition: translate 220ms var(--aus); }
+@media (hover: hover) and (pointer: fine) { .anfahrt li a:hover::after { translate: 6px 0; } .verzeichnis h3 a:hover { color: var(--rot); } }
+
+/* Drei Schäden durch die Lupe */
+.lupe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2rem, 4vw, 4.5rem); margin-bottom: 1.8rem; font-weight: 700; } .lupe i { display: block; width: min(100%, 300px); aspect-ratio: 1; margin-bottom: 1rem; border-radius: 50%; background: var(--tief) url(../bilder/felge-schaden.webp) var(--x) var(--y) / 420%; filter: brightness(1.55); }
+.vorteile .bildhinweis, .bildhinweis { margin-top: 1.4rem; } .vorteile .bildhinweis { color: var(--leise); }
+
+/* Ablauf als Strecke von Mannheim nach Oppau und zurück */
+.schritte { background: var(--hell); } .schritte ol { display: grid; grid-template-columns: repeat(5, 1fr); } .schritte li { position: relative; padding: 1.9rem 1.6rem 0 0; border-top: 2px solid var(--rot); } .schritte li::before { content: ""; position: absolute; left: 0; top: -8px; width: 14px; height: 14px; border-radius: 50%; background: var(--rot); }
+.schritte li:last-child { border-image: linear-gradient(90deg, var(--rot) 60%, transparent) 1; } .schritte b { color: var(--leise); } .schritte h3 { margin: .2rem 0 .5rem; } .schritte p:not(.dach) { color: var(--leise); }
+.schritte + .preis { background: #fff; }
+
+/* Verzeichnis der Leistungen */
+.verzeichnis { background: #fff; } .verzeichnis li { display: grid; grid-template-columns: 4fr 5fr 4fr; gap: .4rem clamp(1.5rem, 4vw, 4rem); align-items: baseline; padding: 1.25rem 0; border-top: 1px solid var(--linie-h); } .verzeichnis li:last-child { border-bottom: 1px solid var(--linie-h); }
+.verzeichnis h3 a { display: block; padding: .3rem 0; transition: color 150ms ease; } .verzeichnis li p { color: var(--leise); } .staedte { display: flex; flex-wrap: wrap; gap: 0 1rem; } .staedte a { padding: .15rem 0; text-decoration: underline; text-decoration-color: #aab0b6; text-underline-offset: 4px; }
+
+/* Wo gearbeitet werden darf: 5 cm sind bei 18 Zoll rund 22 % des Halbmessers */
+.grenzen .rand { display: grid; grid-template-columns: 5fr 6fr; gap: clamp(2rem, 7vw, 8rem); align-items: center; } .grenzen figure { position: relative; } .grenzen img { width: 100%; height: auto; border-radius: 50%; clip-path: circle(45.4% at 49.6% 50.7%); }
+.grenzen i { position: absolute; left: 4.2%; top: 0; width: 90.8%; aspect-ratio: 1; margin-top: 5.3%; border-radius: 50%; background: radial-gradient(closest-side, transparent 77.6%, #fff 77.8% 78.3%, rgb(217 10 20 / .5) 78.5%); mix-blend-mode: normal; } .grenzen figcaption { color: var(--leise); text-align: center; }
+.grenzen h2 + p { margin-top: 1rem; max-width: 38em; } .grenzen dl { margin-top: 1.2rem; } .grenzen dt { margin: 0; padding-top: .9rem; border-top: 1px solid var(--linie-h); font-weight: 700; color: var(--text); } .grenzen dd { padding-bottom: .9rem; color: var(--leise); }
+.grenzen + .fragen { background: #fff; } .grenzen + .fragen > .rand { padding-block: var(--raum); } .grenzen + .fragen details { background: var(--hell); box-shadow: none; }
+
+@media (min-width: 861px) and (max-width: 1240px) { .strecke, .schritte ol { grid-template-columns: repeat(5, minmax(250px, 1fr)); } .strecke { overflow-x: auto; } .schritte ol { grid-template-columns: repeat(3, 1fr); row-gap: 2.4rem; } .auftakt .rand { min-height: 0; } }
+@media (max-width: 860px) {
+  .auftakt .rand, .befund .rand, .objekt .rand, .preis .rand, .anfahrt .rand, .grenzen .rand { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; } .auftakt .rand { min-height: 0; align-content: start; gap: 0; padding-block: 1rem 2rem; }
+  .krumen { margin-bottom: .7rem; } .auftakt-text > p { margin: .7rem 0 1.2rem; } .auftakt .knoepfe .knopf { min-height: 54px; }
+  .dreher { width: 122vw; margin: 1.2rem 0 -34vw -13vw; } .dreher figcaption { bottom: 30%; left: auto; right: 14%; padding: .2rem .7rem; border-radius: 8px; background: rgb(8 9 10 / .85); }
+  .ueberfahrt { margin-top: 1.6rem; }
+  .befund .rand { grid-template-rows: none; } .patient { grid-column: 1; grid-row: auto; width: 100%; max-width: min(100%, 62svh); margin-top: .6rem; } .diagnose { margin-top: .4rem; } .diagnose label span { padding: 0 .8rem; }
+  .satzspiegel { columns: 1; } .vorteile img { height: 62vw; } .vorteile .kopfzeile, .schritte .kopfzeile, .verzeichnis .kopfzeile, .ablauf .kopfzeile { margin-bottom: 1.1rem; }
+  .strecke { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(76vw, 330px); gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--seite); padding-inline: var(--seite); scrollbar-width: none; } .strecke li { min-height: 430px; scroll-snap-align: start; border-radius: 14px; } .strecke li p { min-height: 0; }
+  .lupe { gap: .8rem; line-height: 1.3; } .lupe i { margin-bottom: .6rem; }
+  .schritte ol { grid-template-columns: 1fr; } .schritte li { padding: 0 0 1.5rem 1.6rem; border: 0; border-left: 2px solid var(--rot); margin-left: 6px; } .schritte li::before { left: -8px; top: 5px; } .schritte li:last-child { border-image: none; border-color: transparent; padding-bottom: 0; }
+  .verzeichnis li { grid-template-columns: 1fr; padding: 1rem 0; } .verzeichnis h3 a { padding: .7rem 0; } .verzeichnis li { padding: .7rem 0 1rem; } .staedte { margin-top: .3rem; } .staedte a { padding: .55rem 0; } .rat a, .krumen a { padding-block: .62rem; }
+}
+@media (max-width: 960px) and (max-height: 480px) { .auftakt .rand { padding-top: .3rem; } .krumen { margin-bottom: .2rem; } .auftakt-text > p { margin: .5rem 0 .9rem; } }
+@media (min-width: 861px) and (orientation: portrait) { .auftakt .rand { min-height: 0; } }
+@media (prefers-reduced-motion: reduce) { .patient .heil { transition: none; } }

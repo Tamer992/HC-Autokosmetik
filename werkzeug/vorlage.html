@@ -11,7 +11,7 @@
 <!-- shortcut: Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preload" href="schrift/lato-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="schrift/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/stil.css?v=28">
+<link rel="stylesheet" href="css/stil.css?v=29">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 4000); }</script>
 </head>
@@ -57,7 +57,7 @@
   <div class="kopfzeile"><div><p class="dach">Leistungen</p><h2>Zwei Handwerke unter <em>einem Dach</em></h2></div><p>Räder und Karosserie in einer Werkstatt. Sie fahren eine Adresse an und haben für alles einen Ansprechpartner.</p></div>
   <div class="flaechen">
     <a class="flaeche a" href="#auto"><img loading="lazy" src="https://images.pexels.com/photos/3894048/pexels-photo-3894048.jpeg?auto=compress&cs=tinysrgb&w=1800" alt="Dunkles Fahrzeug mit geöffneter Tür und Blick auf braune Ledersitze"><span><b>Fahrzeugaufbereitung</b><em>Lack, Versiegelung, Innenraum, Leder, Dellen, Scheiben</em></span></a>
-    <a class="flaeche b" href="#" data-folgt><img loading="lazy" src="https://images.pexels.com/photos/20408753/pexels-photo-20408753.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Glanzgedrehte Speichen einer Leichtmetallfelge im Streiflicht"><span><b>Felgenaufbereitung</b><em>Glanzdrehen, Bordsteinschäden, Abholung</em></span></a>
+    <a class="flaeche b" data-ziel-uebersicht><img loading="lazy" src="https://images.pexels.com/photos/20408753/pexels-photo-20408753.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Glanzgedrehte Speichen einer Leichtmetallfelge im Streiflicht"><span><b>Felgenaufbereitung</b><em>Glanzdrehen, Bordsteinschäden, Abholung</em></span></a>
     <a class="flaeche c" href="#oberflaeche"><img loading="lazy" src="https://images.pexels.com/photos/38195055/pexels-photo-38195055.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Silberne Kreuzspeichenfelge im Streiflicht"><span><b>Felgenveredelung</b><em>Pulver, Chromoptik, Candy, auch für Motorrad- und Kleinteile</em></span></a>
   </div>
 </div></section>
@@ -169,13 +169,13 @@
     <div><img src="https://www.hc-autokosmetik.de/wp-content/uploads/2026/12/weiss-rot-scaled.png" width="2560" height="333" alt="HC Autokosmetik" loading="lazy">
       <p>Nordring 48, 67069 Ludwigshafen-Oppau<br><a href="tel:+4917664605068">0176 64605068</a><br><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></p>
       <div class="netz">{{NETZ}}</div></div>
-    {{ORTE}}
+    <div class="orte"><h3>Felgen und Fahrzeuge aufbereiten für</h3><ul>{{ORTE}}</ul></div>
   </div>
   <ul class="rand recht"><li><a href="#" data-folgt>Impressum</a></li><li><a href="#" data-folgt>Datenschutz</a></li></ul>
 </footer>
 
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=19" defer></script>
+<script src="js/seite.js?v=20" defer></script>
 </body>
 </html>

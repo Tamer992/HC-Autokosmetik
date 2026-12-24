@@ -3,53 +3,55 @@ const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.documentElement.classList.add('js');
 
 // Film: Auto, Innenraum, Felge. Zwei Ebenen blenden ineinander über, die hintere lädt schon die nächste Szene
-const SZENEN = [['6872081', 25, .6, 5.6, .7, '50% 60%'], ['6157907', 30, .3, 4.3, .7, '50% 50%'], ['13643108', 24, 1.6, 4.6, .5, '50% 45%']];
-const BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause');
-let vorn = 0, szene = 0, steht = ruhig;
-const [erster, zweiter] = filme;
-const laden = (v, n) => {
-  const [id, bilder, anfang, , tempo, mitte] = SZENEN[n];
-  v.src = `https://videos.pexels.com/video-files/${id}/${id}-hd_${innerWidth > 860 ? '1920_1080' : '1280_720'}_${bilder}fps.mp4`;
-  v.preload = 'auto'; v.playbackRate = v.defaultPlaybackRate = tempo; v.style.objectPosition = innerWidth > 860 ? mitte : '';
-  v.addEventListener('loadedmetadata', () => { v.currentTime = anfang; }, { once: true });
-};
-laden(erster, 0);
+if ($('.start')) {
+  const SZENEN = [['6872081', 25, .6, 5.6, .7, '50% 60%'], ['6157907', 30, .3, 4.3, .7, '50% 50%'], ['13643108', 24, 1.6, 4.6, .5, '50% 45%']];
+  const BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause');
+  let vorn = 0, szene = 0, steht = ruhig;
+  const [erster, zweiter] = filme;
+  const laden = (v, n) => {
+    const [id, bilder, anfang, , tempo, mitte] = SZENEN[n];
+    v.src = `https://videos.pexels.com/video-files/${id}/${id}-hd_${innerWidth > 860 ? '1920_1080' : '1280_720'}_${bilder}fps.mp4`;
+    v.preload = 'auto'; v.playbackRate = v.defaultPlaybackRate = tempo; v.style.objectPosition = innerWidth > 860 ? mitte : '';
+    v.addEventListener('loadedmetadata', () => { v.currentTime = anfang; }, { once: true });
+  };
+  laden(erster, 0);
 
-// Ladeanimation: der Ring läuft einmal gleichmäßig herum, danach wartet sie noch auf Schrift und Startfilm, höchstens 2 s
-const lader = $('.lader'), warte = ms => new Promise(r => setTimeout(r, ms));
-if (!document.documentElement.classList.contains('laedt')) lader?.remove();
-else Promise.race([warte(2000), Promise.all([
-  $('.lauf').decode().catch(() => {}),
-  ...$('.bahn b').getAnimations().map(a => a.finished.catch(() => {})),
-  document.fonts.ready,
-  new Promise(r => ['canplay', 'error'].forEach(t => erster.addEventListener(t, r, { once: true }))),
-])]).then(async () => {
-  lader.classList.add('offen'); await warte(250);
-  document.documentElement.classList.remove('laedt'); // jetzt blendet der Text ein
-  await warte(550); lader.remove();
-});
+  // Ladeanimation: der Ring läuft einmal gleichmäßig herum, danach wartet sie noch auf Schrift und Startfilm, höchstens 2 s
+  const lader = $('.lader'), warte = ms => new Promise(r => setTimeout(r, ms));
+  if (!document.documentElement.classList.contains('laedt')) lader?.remove();
+  else Promise.race([warte(2000), Promise.all([
+    $('.lauf').decode().catch(() => {}),
+    ...$('.bahn b').getAnimations().map(a => a.finished.catch(() => {})),
+    document.fonts.ready,
+    new Promise(r => ['canplay', 'error'].forEach(t => erster.addEventListener(t, r, { once: true }))),
+  ])]).then(async () => {
+    lader.classList.add('offen'); await warte(250);
+    document.documentElement.classList.remove('laedt'); // jetzt blendet der Text ein
+    await warte(550); lader.remove();
+  });
 
-if (!steht) laden(zweiter, 1);
-let wechselt = false;
-filme.forEach((v, i) => v.addEventListener('timeupdate', () => {
-  if (i !== vorn || steht || wechselt || v.currentTime < SZENEN[szene][3] - BLENDE) return;
-  const neu = filme[1 - i];
-  wechselt = true;
-  // play() lädt auch dort, wo das Vorladen gesperrt ist. Bis die nächste Szene läuft, bleibt diese stehen
-  neu.play().then(() => {
-    if (steht) { neu.pause(); wechselt = false; return; }
-    vorn = 1 - i; szene = (szene + 1) % SZENEN.length;
-    zweiter.classList.toggle('an', neu === zweiter);
-    setTimeout(() => { laden(v, (szene + 1) % SZENEN.length); wechselt = false; }, 1100);
-  }, () => { wechselt = false; });
-}));
-const filmZustand = () => {
-  pause.textContent = steht ? 'Film abspielen' : 'Film anhalten';
-  steht ? filme.forEach(v => v.pause()) : filme[vorn].play().catch(() => {});
-};
-pause.addEventListener('click', () => { steht = !steht; if (!steht && !zweiter.src) laden(zweiter, 1); filmZustand(); });
-filmZustand();
-new IntersectionObserver(([e]) => { if (!steht) e.isIntersecting ? filme[vorn].play().catch(() => {}) : filme.forEach(v => v.pause()); }).observe($('.start'));
+  if (!steht) laden(zweiter, 1);
+  let wechselt = false;
+  filme.forEach((v, i) => v.addEventListener('timeupdate', () => {
+    if (i !== vorn || steht || wechselt || v.currentTime < SZENEN[szene][3] - BLENDE) return;
+    const neu = filme[1 - i];
+    wechselt = true;
+    // play() lädt auch dort, wo das Vorladen gesperrt ist. Bis die nächste Szene läuft, bleibt diese stehen
+    neu.play().then(() => {
+      if (steht) { neu.pause(); wechselt = false; return; }
+      vorn = 1 - i; szene = (szene + 1) % SZENEN.length;
+      zweiter.classList.toggle('an', neu === zweiter);
+      setTimeout(() => { laden(v, (szene + 1) % SZENEN.length); wechselt = false; }, 1100);
+    }, () => { wechselt = false; });
+  }));
+  const filmZustand = () => {
+    pause.textContent = steht ? 'Film abspielen' : 'Film anhalten';
+    steht ? filme.forEach(v => v.pause()) : filme[vorn].play().catch(() => {});
+  };
+  pause.addEventListener('click', () => { steht = !steht; if (!steht && !zweiter.src) laden(zweiter, 1); filmZustand(); });
+  filmZustand();
+  new IntersectionObserver(([e]) => { if (!steht) e.isIntersecting ? filme[vorn].play().catch(() => {}) : filme.forEach(v => v.pause()); }).observe($('.start'));
+}
 
 // Kopf und Handymenü
 const kopf = $('.kopf'), burger = $('.burger'), mobil = $('.mobil');
@@ -57,7 +59,7 @@ const hoch = $('.hoch');
 const gescrollt = () => {
   kopf.classList.toggle('fest', scrollY > 42);
   // am Handy läge der Pfeil auf den Eingabefeldern und auf den Farben der Felge
-  const imWeg = innerWidth <= 860 && ['form', '.waehler'].some(s => { const r = $(s).getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; });
+  const imWeg = innerWidth <= 860 && ['form', '.waehler'].some(s => { const r = $(s)?.getBoundingClientRect(); return r && r.top < innerHeight && r.bottom > 0; });
   hoch.classList.toggle('an', scrollY > innerHeight && !imWeg);
   hoch.style.setProperty('--weit', scrollY / (document.documentElement.scrollHeight - innerHeight));
 };
@@ -72,25 +74,14 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && mobil.classList.con
 mobil.addEventListener('click', e => { if (e.target.closest('a')) menue(false); });
 matchMedia('(min-width: 1241px)').addEventListener('change', e => e.matches && menue(false));
 
-// Unterseiten gibt es in der Demo noch nicht
+// Die meisten Unterseiten gibt es in der Demo noch nicht
 const hinweis = $('.hinweis'); let uhr;
 const sag = t => { hinweis.textContent = t; hinweis.classList.add('an'); clearTimeout(uhr); uhr = setTimeout(() => hinweis.classList.remove('an'), 2600); };
-document.addEventListener('click', e => { if (e.target.closest('[data-folgt]')) { e.preventDefault(); sag('Diese Unterseite folgt nach der Freigabe der Startseite.'); } });
+document.addEventListener('click', e => { if (e.target.closest('[data-folgt]')) { e.preventDefault(); sag('Diese Unterseite folgt nach der Freigabe der Muster.'); } });
 
-// Veredelungs-Wähler
-const oben = $('.rad .oben'), unten = $('.rad .unten'), beschreibung = $('.wahl .text'), anfrage = $('[data-anfrage]');
+// Auswahl ins Anfrageformular übernehmen
 const name = r => r.parentElement.textContent.trim();
 const nachricht = $('textarea'); let vorschlag = '';
-$$('.wahl input').forEach(r => {
-  new Image().src = `bilder/felge-${r.value}.webp`;
-  r.addEventListener('change', () => {
-    unten.src = oben.src;
-    oben.src = `bilder/felge-${r.value}.webp`; oben.alt = `Felge in der Oberfläche ${name(r)}`;
-    oben.classList.remove('dreht'); void oben.offsetWidth; oben.classList.add('dreht');
-    beschreibung.textContent = r.dataset.text; anfrage.textContent = `${name(r)} anfragen`;
-  });
-});
-beschreibung.textContent = $('.wahl :checked').dataset.text;
 const uebernehmen = (leistung, text) => {
   if (!form.elements.leistung) return; // schon abgeschickt
   if (leistung) $(`form [value="${leistung}"]`).checked = true;
@@ -98,35 +89,52 @@ const uebernehmen = (leistung, text) => {
   if (!text || (nachricht.value && nachricht.value !== vorschlag)) return; // eigenen Text nie überschreiben
   nachricht.value = vorschlag = text;
 };
-anfrage.addEventListener('click', () => uebernehmen('Veredelung', `Gewünschte Oberfläche: ${name($('.wahl :checked'))}`));
+
+// Veredelungs-Wähler
+if ($('.waehler')) {
+  const oben = $('.rad .oben'), unten = $('.rad .unten'), beschreibung = $('.wahl .text'), anfrage = $('[data-anfrage]');
+  $$('.wahl input').forEach(r => {
+    new Image().src = `bilder/felge-${r.value}.webp`;
+    r.addEventListener('change', () => {
+      unten.src = oben.src;
+      oben.src = `bilder/felge-${r.value}.webp`; oben.alt = `Felge in der Oberfläche ${name(r)}`;
+      oben.classList.remove('dreht'); void oben.offsetWidth; oben.classList.add('dreht');
+      beschreibung.textContent = r.dataset.text; anfrage.textContent = `${name(r)} anfragen`;
+    });
+  });
+  beschreibung.textContent = $('.wahl :checked').dataset.text;
+  anfrage.addEventListener('click', () => uebernehmen('Veredelung', `Gewünschte Oberfläche: ${name($('.wahl :checked'))}`));
+}
 
 // Rundgang ums Auto
-const buehne = $('.buehne'), wechsel = $('.wechsel'), rundKnopf = $('.buehne .knopf');
-let bildStapel = 0, bildWeg;
-// Das alte Nahbild bleibt liegen, bis das neue geladen ist und es ganz verdeckt, sonst blitzt dazwischen das Auto durch
-const zeigeBild = async b => {
-  const alle = $$('.szene'), neu = alle.find(s => s.dataset.b === b.value);
-  if (neu) { neu.loading = 'eager'; await neu.decode().catch(() => {}); }
-  if (!b.checked) return;
-  clearTimeout(bildWeg);
-  const raeumen = () => alle.forEach(s => s !== neu && s.classList.remove('an'));
-  if (!neu) return raeumen();
-  neu.style.zIndex = ++bildStapel; neu.classList.add('an'); bildWeg = setTimeout(raeumen, 900);
-};
-const zeigeBereich = b => {
-  const liste = b.dataset.leistungen.split('|'), ganz = b.id === 'b0';
-  buehne.classList.toggle('nah', !ganz);
-  if (!ganz) $('.rahmen').style.setProperty('--ziel', b.dataset.ziel);
-  zeigeBild(b);
-  $('.rund-satz').textContent = b.dataset.text;
-  $('.rund-liste').classList.toggle('lang', liste.length > 3);
-  $('.rund-liste').replaceChildren(...liste.map(l => Object.assign(document.createElement('li'), { textContent: l })));
-  rundKnopf.textContent = ganz ? 'Termin anfragen' : `${b.value} anfragen`;
-  wechsel.classList.remove('neu'); void wechsel.offsetWidth; wechsel.classList.add('neu');
-};
-$$('.buehne .reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
-zeigeBereich($('.reiter :checked'));
-rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(b.id === 'b0' ? '' : b.value); });
+if ($('.buehne')) {
+  const buehne = $('.buehne'), wechsel = $('.wechsel'), rundKnopf = $('.buehne .knopf');
+  let bildStapel = 0, bildWeg;
+  // Das alte Nahbild bleibt liegen, bis das neue geladen ist und es ganz verdeckt, sonst blitzt dazwischen das Auto durch
+  const zeigeBild = async b => {
+    const alle = $$('.szene'), neu = alle.find(s => s.dataset.b === b.value);
+    if (neu) { neu.loading = 'eager'; await neu.decode().catch(() => {}); }
+    if (!b.checked) return;
+    clearTimeout(bildWeg);
+    const raeumen = () => alle.forEach(s => s !== neu && s.classList.remove('an'));
+    if (!neu) return raeumen();
+    neu.style.zIndex = ++bildStapel; neu.classList.add('an'); bildWeg = setTimeout(raeumen, 900);
+  };
+  const zeigeBereich = b => {
+    const liste = b.dataset.leistungen.split('|'), ganz = b.id === 'b0';
+    buehne.classList.toggle('nah', !ganz);
+    if (!ganz) $('.rahmen').style.setProperty('--ziel', b.dataset.ziel);
+    zeigeBild(b);
+    $('.rund-satz').textContent = b.dataset.text;
+    $('.rund-liste').classList.toggle('lang', liste.length > 3);
+    $('.rund-liste').replaceChildren(...liste.map(l => Object.assign(document.createElement('li'), { textContent: l })));
+    rundKnopf.textContent = ganz ? 'Termin anfragen' : `${b.value} anfragen`;
+    wechsel.classList.remove('neu'); void wechsel.offsetWidth; wechsel.classList.add('neu');
+  };
+  $$('.buehne .reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
+  zeigeBereich($('.reiter :checked'));
+  rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(b.id === 'b0' ? '' : b.value); });
+}
 
 // Anfrage auf einen Blick: Arbeiten im Klappfeld ankreuzen, das Feld nennt die Auswahl. Versendet in der Demo nichts
 const form = $('form'), auswahl = $('.datei input'), feld = $('.arbeiten summary'), haken = $$('[name=leistung]');
@@ -148,6 +156,10 @@ $$('.arbeiten').forEach(k => {
   document.addEventListener('pointerdown', e => { if (!k.contains(e.target)) k.open = false; });
   k.addEventListener('focusout', e => { if (e.relatedTarget && !k.contains(e.relatedTarget)) k.open = false; });
 });
+
+// Unterseiten: Leistung steht schon im Formular
+const seite = $('main').dataset;
+if (seite.leistung) uebernehmen(seite.leistung, `Anfrage zu: ${seite.anliegen}`);
 
 // Fotos: sammeln, zeigen, einzeln entfernen
 const FOTOS = 6, MB = 15; let fotos = [];
@@ -199,14 +211,16 @@ klappen(); schmal.addEventListener('change', klappen);
 listen.forEach(d => $('summary', d).addEventListener('click', e => { if (!schmal.matches) e.preventDefault(); }));
 
 // Einblenden beim Scrollen
-const zeigen = $$('.kopfzeile, .flaeche, .trenner p, .rad, .wahl, .wand, .index h2, .index .dach, .fragen h2, .fragen .dach, .fragen details, .spalten, .wege, form');
+const zeigen = $$('.kopfzeile, .flaeche, .trenner p, .rad, .wahl, .wand, .index h2, .index .dach, .fragen h2, .fragen .dach, .fragen details, .spalten, .wege, form, .objekt figure, .objekt li, .satzspiegel, .vorteile img, .strecke li, .preis .rand > *, .gebiet .rand, .anfahrt .rand > *, .lupe li, .schritte li, .verzeichnis li, .grenzen .rand > *');
 const io = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .05 });
 zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 
 // Firma: Licht in der Halle, sobald ein gutes Stück davon zu sehen ist
-const halle = $('.halle');
-const gesehen = new IntersectionObserver((l, o) => { if (l.some(e => e.isIntersecting)) { $('.betrieb').classList.add('an'); o.disconnect(); } }, { threshold: .4 });
-gesehen.observe(halle); gesehen.observe($('.google')); // auch wer schnell am Foto vorbeiwischt, sieht leuchtende Sterne
+if ($('.halle')) {
+  const halle = $('.halle');
+  const gesehen = new IntersectionObserver((l, o) => { if (l.some(e => e.isIntersecting)) { $('.betrieb').classList.add('an'); o.disconnect(); } }, { threshold: .4 });
+  gesehen.observe(halle); gesehen.observe($('.google')); // auch wer schnell am Foto vorbeiwischt, sieht leuchtende Sterne
+}
 
 // Effekte mit der Maus: Licht, Neigung, sanftes Scrollen
 if (!ruhig && matchMedia('(hover: hover) and (pointer: fine)').matches) {

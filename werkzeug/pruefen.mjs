@@ -49,7 +49,7 @@ for (const w of [1440, 390]) {
   await p.setViewportSize({ width: w, height: 844 }); await p.waitForTimeout(300);
   const v = await p.evaluate(() => {
     const c = e => getComputedStyle(e), t = [...document.querySelectorAll('body *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.data.trim()) && !e.matches('script, style') && e.checkVisibility());
-    return { klein: t.filter(e => parseFloat(c(e).fontSize) < 15 || !c(e).fontFamily.startsWith('Lato')).map(e => e.className + e.tagName + c(e).fontSize), knopf: [...new Set([...document.querySelectorAll('.knopf')].map(e => c(e).font.split(' ').slice(0, 2).join(' ')))], h1: c(document.querySelector('h1 strong')).fontSize, orte: document.querySelectorAll('.sitz li').length };
+    return { klein: t.filter(e => parseFloat(c(e).fontSize) < 15 || !c(e).fontFamily.startsWith('Lato')).map(e => e.className + e.tagName + c(e).fontSize), knopf: [...new Set([...document.querySelectorAll('.knopf')].map(e => c(e).font.split(' ').slice(0, 2).join(' ')))], h1: c(document.querySelector('h1 strong')).fontSize, orte: document.querySelectorAll('.orte li a').length };
   });
   if (v.klein.length || v.knopf.join() !== '700 15px' || v.orte !== 22) throw Error('Vorgaben: ' + JSON.stringify(v)); console.log(w, 'Vorgaben ok, h1', v.h1);
 }

@@ -1,5 +1,7 @@
-"""Baut index.html aus den Leistungslisten. Aufruf: python werkzeug/bauen.py"""
-import pathlib, html
+"""Baut die Startseite aus vorlage.html und die Unterseiten aus seiten/. Kopf, Anfrageformular und Fuß der Unterseiten kommen aus der Startseite.
+Aufruf: python werkzeug/bauen.py"""
+import pathlib, html, re
+from html.parser import HTMLParser
 W = pathlib.Path(__file__).parent
 L = {
  "Felgenaufbereitung": ["Felgenaufbereitung","Felgeninstandsetzung","Bordsteinschäden","CNC-Glanzdrehen","Felgenkratzer entfernen","Felgen entlacken","Felgen-Abholservice"],
@@ -26,19 +28,28 @@ AUTO = {
  "Leder": (10316820, "50% 40%", "50% 55%", "Leder wird gereinigt und gepflegt, damit es sauber, matt und weich bleibt.", ["Lederreinigung und Lederpflege"]),
 }
 assert sorted(x for a in AUTO.values() for x in a[4]) == sorted(L["Fahrzeugaufbereitung"])
-li = lambda v: "".join(f'<li><a href="#" data-folgt>{html.escape(x)}</a></li>' for x in v)
+# Ortsseiten je Leistung und die Unterseiten, die es schon gibt. Alles andere meldet beim Antippen „folgt“
+ORTSSEITEN = {"Felgenaufbereitung": ORTE, "CNC-Glanzdrehen": ORTE[:3], "Felgen-Pulverbeschichtung": [ORTE[i] for i in (0, 1, 2, 4, 5, 8)], "Professionelle Fahrzeugaufbereitung": ORTE, "Keramikversiegelung": [ORTE[i] for i in (0, 1, 2, 4, 5, 8)]}
+assert sum(map(len, ORTSSEITEN.values())) == 37
+NAMEN = {LANG.get(x, x) for v in L.values() for x in v} | {f"{k} {o}" for k, v in ORTSSEITEN.items() for o in v} | {f"Übersicht {k}" for k in L}
+assert len(NAMEN) == 36 + 37 + 3
+ZIEL = {"Übersicht Felgenaufbereitung": "felgenaufbereitung/", "CNC-Glanzdrehen": "felgenaufbereitung/cnc-glanzdrehen/", "Felgenaufbereitung Mannheim": "felgenaufbereitung/mannheim/"}
+def ziel(name):
+    assert name in NAMEN, name
+    return f'href="{ZIEL[name]}"' if name in ZIEL else 'href="#" data-folgt'
+li = lambda v: "".join(f'<li><a {ziel(LANG.get(x, x))}>{html.escape(x)}</a></li>' for x in v)
 SPALTEN = [("Ganzes Auto", "Wäsche"), ("Lack", "Versiegelung"), ("Dellen und Kratzer", "Scheiben", "Leder"), ("Innenraum",)]
 assert sorted(sum(SPALTEN, ())) == sorted(AUTO)
 gruppen = "".join("<div>" + "".join(f"<b>{k}</b><ul>{li(AUTO[k][4])}</ul>" for k in s) + "</div>" for s in SPALTEN)
-nav = "".join(f'<li class="hat"><a href="#" data-folgt aria-haspopup="true">{k}</a><div class="klapp{" breit" if len(v) > 10 else ""}">{gruppen if len(v) > 10 else f"<ul>{li(v)}</ul>"}</div></li>' for k, v in L.items())
+nav = "".join(f'<li class="hat"><a {ziel("Übersicht " + k)} aria-haspopup="true">{k}</a><div class="klapp{" breit" if len(v) > 10 else ""}">{gruppen if len(v) > 10 else f"<ul>{li(v)}</ul>"}</div></li>' for k, v in L.items())
 foto = lambda n, b: f"https://images.pexels.com/photos/{n}/pexels-photo-{n}.jpeg?auto=compress&cs=tinysrgb&w={b}"
 szenen = "".join(f'<img class="szene" data-b="{k}" src="{foto(a[0], 1920)}" srcset="{foto(a[0], 1100)} 1100w, {foto(a[0], 1920)} 1920w" sizes="100vw" style="object-position:{a[1]}" alt="" loading="lazy">' for k, a in AUTO.items() if a[0])
 punkte = "".join(f'<label for="b{i}" style="left:{a[2].split()[0]};top:{a[2].split()[1]}"><span>{k}</span></label>' for i, (k, a) in enumerate(AUTO.items()) if k in ("Wäsche", "Lack", "Scheiben", "Innenraum", "Dellen und Kratzer"))
 wahl = "".join(f'<label><input type="radio" name="b" id="b{i}" value="{k}" data-ziel="{a[2]}" data-text="{a[3]}" data-leistungen="{"|".join(a[4])}"{" checked" if not i else ""}><span>{k}</span></label>' for i, (k, a) in enumerate(AUTO.items()))
-mobil = "".join(f'<details name="m"><summary>{k}</summary><ul>{li(v)}</ul></details>' for k, v in L.items())
+mobil = "".join(f'<details name="m"><summary>{k}</summary><ul>{f"""<li><a {ziel("Übersicht " + k)}>Alle Leistungen im Überblick</a></li>""" if "Übersicht " + k in ZIEL else ""}{li(v)}</ul></details>' for k, v in L.items())
 index = "".join(f'<details open><summary><h3>{k}</h3></summary><ul>{li([LANG.get(x, x) for x in v])}</ul></details>' for k, v in L.items())
 wand = "".join(f'<li class="{a}"><img loading="lazy" src="{foto(n, 640)}&h=427&fit=crop" width="640" height="427" alt="{t}"></li>' for a, n, t in WAND)
-orte = "".join(f'<div><h3>{k} in</h3><ul>{"".join(f"""<li><a href="#" data-folgt aria-label="{k} {o}">{o}</a></li>""" for o in ORTE)}</ul></div>' for k in ("Felgenaufbereitung", "Fahrzeugaufbereitung"))
+orte = "".join(f'<li><b>{o}</b><a {ziel("Felgenaufbereitung " + o)} aria-label="Felgenaufbereitung {o}">Felgen</a><a {ziel("Professionelle Fahrzeugaufbereitung " + o)} aria-label="Fahrzeugaufbereitung {o}">Fahrzeug</a></li>' for o in ORTE)
 # Stand des Google-Profils, vor dem Live-Gang prüfen. Note, „alle mit fünf Sternen“ und Themen stehen in vorlage.html
 BEWERTUNGEN, STAND = 20, "24. Dezember 2026"
 WA = '''<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>'''
@@ -49,5 +60,63 @@ netz = "".join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}">{
 t = (W / "vorlage.html").read_text(encoding="utf8")
 for k, v in {"{{NAV}}": nav, "{{MOBIL}}": mobil, "{{INDEX}}": index, "{{WAND}}": wand, "{{ORTE}}": orte, "{{INSTA}}": INSTAGRAM, "{{SZENEN}}": szenen, "{{PUNKTE}}": punkte, "{{BEREICHE}}": wahl, "{{NETZ}}": netz, "{{WA}}": WA, "{{TEL}}": TELEFON, "{{ANZAHL}}": str(BEWERTUNGEN), "{{STAND}}": STAND}.items():
     assert k in t; t = t.replace(k, v)
+t = t.replace('data-ziel-uebersicht', ziel("Übersicht Felgenaufbereitung"))
 (W.parent / "index.html").write_text(t, encoding="utf8", newline="\n")
-print("index.html gebaut")
+
+# Unterseiten: Datei in seiten/, Titel, Beschreibung, Brotkrumen, Überschrift und Satz am Formular
+SEITEN = {
+ "felgenaufbereitung/": ("felgenaufbereitung", "Felgenaufbereitung Ludwigshafen: Schaden finden | HC", "Bordsteinschaden, Kratzer, alter Lack oder milchige Glanzfläche: die passende Felgenaufbereitung in Ludwigshafen-Oppau, mit Abholservice.",
+  ["Felgenaufbereitung"], "Felgenaufbereitung", "Felge <em>zeigen</em>", "Schicken Sie uns zwei Fotos Ihrer Felge per WhatsApp oder über das Formular. Wir sagen Ihnen, welche Leistung passt, und schlagen einen Termin vor."),
+ "felgenaufbereitung/cnc-glanzdrehen/": ("cnc-glanzdrehen", "CNC-Glanzdrehen für Felgen in Ludwigshafen | HC", "Glanzgedrehte Felgen mit Kratzern oder milchigen Stellen: So läuft CNC-Glanzdrehen ab, wovon der Preis abhängt und was im Straßenverkehr gilt.",
+  ["Felgenaufbereitung", "CNC-Glanzdrehen"], "CNC-Glanzdrehen", "Glanzdrehen <em>anfragen</em>", "Schicken Sie uns zwei Fotos Ihrer Felge per WhatsApp oder über das Formular. Sie bekommen eine Einschätzung und einen Terminvorschlag für die Werkstatt in Oppau."),
+ "felgenaufbereitung/mannheim/": ("mannheim", "Felgenaufbereitung für Mannheim mit Abholung | HC", "Bordsteinschaden, Kratzer oder stumpfer Lack? Felgenaufbereitung für Mannheim in der Werkstatt Oppau, mit Abholservice und Einschätzung per Foto.",
+  ["Felgenaufbereitung", "Mannheim"], "Felgenaufbereitung für Mannheim", "Felgen aus Mannheim <em>anfragen</em>", "Schreiben Sie uns Stadtteil und Radgröße und schicken Sie zwei Fotos mit. Wir melden uns mit einer Einschätzung und klären, ob Sie bringen oder wir abholen."),
+}
+assert {s for s in SEITEN} == set(ZIEL.values())
+# Cans Wortspannen je Abschnitt (Leistungs- und Ortsseiten)
+WORTE = {"Einleitung": (35, 60), "Beschreibung": (115, 170), "Vorteile": (85, 130), "Ablauf": (115, 170), "Kosten": (55, 100), "Warum": (55, 85), "Einzugsgebiet": (45, 70), "Fragen": (170, 285), "Kontaktaufforderung": (20, 35)}
+class Zaehler(HTMLParser):
+    """Zählt Wörter je data-teil, ohne Dachzeile, Überschrift h2 und Knöpfe."""
+    def __init__(self): super().__init__(); self.offen, self.zahl = [], {}
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag not in ("img", "input", "br", "meta", "link", "path", "source"): self.offen.append((tag, a.get("data-teil"), tag == "h2" or bool({"dach", "knopf"} & set((a.get("class") or "").split()))))
+    def handle_endtag(self, tag):
+        while self.offen and self.offen.pop()[0] != tag: pass
+    def handle_data(self, d):
+        teil = next((t for _, t, _ in self.offen if t), None)
+        if teil and not any(x for *_, x in self.offen): self.zahl[teil] = self.zahl.get(teil, 0) + len(re.findall(r"\w[\w\-.,]*", d))
+def einmal(muster, neu, text):
+    text, n = re.subn(muster, lambda m: neu, text, count=1, flags=re.S); assert n == 1, muster; return text
+stueck = lambda von, bis: t[t.index(von):t.index(bis, t.index(von))]
+halle, google = stueck('<figure class="halle">', "</figure>") + "</figure>", stueck('<div class="rand google">', "</section>")
+zweifotos = f"""<div class="zwei"><p><b>Diese zwei Fotos reichen</b></p>
+    <figure><img loading="lazy" src="bilder/felge-schaden.webp" width="955" height="955" alt="Beispiel: ganze Felge gerade von vorn fotografiert"><figcaption>Das ganze Rad von vorn</figcaption></figure>
+    <figure><i role="img" aria-label="Beispiel: Schaden am Felgenrand aus der Nähe"></i><figcaption>Der Schaden aus der Nähe</figcaption></figure>
+    <a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{WA}Fotos per WhatsApp schicken</a></div>"""
+def ortsindex(o):
+    zeile = lambda x: f'<li><a {ziel(x + " " + o)}>{x} {o}</a></li>' if o in ORTSSEITEN.get(x, []) else f"<li><a {ziel(x)}>{html.escape(x)}</a></li>"
+    return "".join(f'<details open><summary><h3>{k}</h3></summary><ul>{"".join(zeile(LANG.get(x, x)) for x in v)}</ul></details>' for k, v in L.items())
+for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
+    assert len(titel) <= 60 and len(text) <= 160, (pfad, len(titel), len(text))
+    kopf, kontakt, fuss = t[:t.index("<main")], stueck('<section class="kontakt"', "</main>"), t[t.index("</main>"):]
+    kopf = einmal(r"<title>.*?</title>", f"<title>{titel}</title>", kopf)
+    kopf = einmal(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{text}">', kopf)
+    kopf = einmal(r"<!-- Ladeanimation.*?</script>\n", "", kopf); kopf = einmal(r'<div class="lader".*?(?=<a class="sprung")', "", kopf)
+    kontakt = einmal(r"<h2>.*?</h2>\s*<p>.*?</p>", f'<h2>{frage}</h2>\n    <p data-teil="Kontaktaufforderung">{satz}</p>', kontakt)
+    inhalt = (W / "seiten" / f"{datei}.html").read_text(encoding="utf8")
+    krumen = "".join(f'<li><a href="{ZIEL["Übersicht " + weg[0]]}">{w}</a></li>' if i < len(weg) - 1 else f'<li aria-current="page">{w}</li>' for i, w in enumerate(weg))
+    for k, v in {"{{WEG}}": f'<nav class="krumen" aria-label="Pfad"><ol><li><a href="./">Startseite</a></li>{krumen}</ol></nav>', "{{HALLE}}": halle, "{{GOOGLE}}": google, "{{ZWEIFOTOS}}": zweifotos, "{{WA}}": WA}.items(): inhalt = inhalt.replace(k, v)
+    inhalt = re.sub(r"\{\{INDEX:(.+?)\}\}", lambda m: ortsindex(m[1]), inhalt)
+    inhalt = re.sub(r"\{\{ORTSLINKS:(.+?)\}\}", lambda m: "".join(f'<a {ziel(m[1] + " " + o)} aria-label="{m[1]} {o}">{o}</a>' for o in ORTSSEITEN[m[1]]), inhalt)
+    inhalt = re.sub(r'data-l="(.+?)"', lambda m: ziel(m[1]), inhalt); assert "{{" not in inhalt, pfad
+    s = f'{kopf}<main id="inhalt" data-leistung="Felgen" data-anliegen="{anliegen}">\n{inhalt}\n{kontakt}{fuss}'
+    z = Zaehler(); z.feed(s)
+    for k, w in z.zahl.items(): assert WORTE[k][0] <= w <= WORTE[k][1], f"{pfad}: {k} hat {w} Wörter, soll {WORTE[k]}"
+    if pfad != ZIEL["Übersicht Felgenaufbereitung"]: assert z.zahl.keys() == WORTE.keys() and 770 <= sum(z.zahl.values()) <= 1230, (pfad, z.zahl)
+    # Links zur Startseite und alle eigenen Dateien relativ, damit die Seite auch in einem Unterordner läuft
+    hoch = "../" * pfad.count("/")
+    s = s.replace('href="#start"', 'href="./"').replace('href="#betrieb"', 'href="./#betrieb"').replace(f'href="{pfad}"', f'href="{pfad}" aria-current="page"')
+    s = re.sub(r'(href|src)="(?=(?:bilder|css|js|schrift|felgenaufbereitung)/)', rf'\1="{hoch}', s); s = re.sub(r'href="\./(?=[#"])', f'href="{hoch}', s)
+    (W.parent / pfad).mkdir(parents=True, exist_ok=True); (W.parent / pfad / "index.html").write_text(s, encoding="utf8", newline="\n")
+print("Startseite und", len(SEITEN), "Unterseiten gebaut")
