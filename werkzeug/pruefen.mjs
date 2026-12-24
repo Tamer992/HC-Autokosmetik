@@ -16,15 +16,15 @@ const breite = async ([w, h]) => {
   await p.waitForTimeout(3500);
   await p.screenshot({ path: `${ziel}/${w}-start.png` });
   const m = await p.evaluate(() => {
-    const e = document.documentElement, leiste = document.querySelector('.handleiste').getBoundingClientRect();
-    return { ueber: e.scrollWidth - e.clientWidth, knopfSichtbar: document.querySelector('.start .knopf').getBoundingClientRect().bottom <= (leiste.height ? leiste.top : innerHeight), startHoehe: Math.round(document.querySelector('.start').getBoundingClientRect().bottom) };
+    const e = document.documentElement;
+    return { ueber: e.scrollWidth - e.clientWidth, knopfSichtbar: document.querySelector('.start .knopf').getBoundingClientRect().bottom <= innerHeight, startHoehe: Math.round(document.querySelector('.start').getBoundingClientRect().bottom) };
   });
   await p.evaluate(async () => { document.documentElement.style.scrollBehavior = 'auto'; for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } await Promise.all([...document.images].map(i => i.decode().catch(() => {}))); });
   await p.waitForTimeout(1000);
   await p.evaluate(() => scrollTo(0, 0));
   await p.addScriptTag({ content: axe });
   const v = await p.evaluate(async () => (await axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa', 'best-practice'] })).violations.map(v => `${v.id} x${v.nodes.length}: ${v.nodes.slice(0, 2).map(n => n.target + ' ' + (n.any[0]?.message || '').slice(0, 110)).join(' | ')}`));
-  await p.addStyleTag({ content: '.kopf{position:relative!important}.handleiste{display:none!important}.start{min-height:' + (m.startHoehe - 100) + 'px!important}.fahrt{height:100svh!important}' });
+  await p.addStyleTag({ content: '.kopf{position:relative!important}.start{min-height:' + (m.startHoehe - 100) + 'px!important}.fahrt{height:100svh!important}' });
   await p.screenshot({ path: `${ziel}/${w}-ganz.png`, fullPage: true });
   console.log(w, JSON.stringify(m), fehler.length ? fehler : 'keine Fehler', v.length ? '\n  ' + v.join('\n  ') : 'axe ok');
   await p.close();
