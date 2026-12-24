@@ -86,11 +86,22 @@ anfrage.addEventListener('click', () => uebernehmen('Veredelung', `Gewünschte O
 
 // Rundgang ums Auto
 const buehne = $('.buehne'), wechsel = $('.wechsel'), rundKnopf = $('.buehne .knopf');
+let bildStapel = 0, bildWeg;
+// Das alte Nahbild bleibt liegen, bis das neue geladen ist und es ganz verdeckt, sonst blitzt dazwischen das Auto durch
+const zeigeBild = async b => {
+  const alle = $$('.szene'), neu = alle.find(s => s.dataset.b === b.value);
+  if (neu) { neu.loading = 'eager'; await neu.decode().catch(() => {}); }
+  if (!b.checked) return;
+  clearTimeout(bildWeg);
+  const raeumen = () => alle.forEach(s => s !== neu && s.classList.remove('an'));
+  if (!neu) return raeumen();
+  neu.style.zIndex = ++bildStapel; neu.classList.add('an'); bildWeg = setTimeout(raeumen, 900);
+};
 const zeigeBereich = b => {
   const liste = b.dataset.leistungen.split('|'), ganz = b.id === 'b0';
   buehne.classList.toggle('nah', !ganz);
   if (!ganz) $('.rahmen').style.setProperty('--ziel', b.dataset.ziel);
-  $$('.szene').forEach(s => s.classList.toggle('an', s.dataset.b === b.value));
+  zeigeBild(b);
   $('.rund-satz').textContent = b.dataset.text;
   $('.rund-liste').classList.toggle('lang', liste.length > 3);
   $('.rund-liste').replaceChildren(...liste.map(l => Object.assign(document.createElement('li'), { textContent: l })));

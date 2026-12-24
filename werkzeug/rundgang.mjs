@@ -22,8 +22,18 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
   }
   await p.locator('.buehne').evaluate(e => scrollTo({ top: e.getBoundingClientRect().top + scrollY - (innerWidth > 500 ? 60 : 50), behavior: 'instant' })); await p.waitForTimeout(1500);
   await p.screenshot({ path: `${ziel}/r-${w}-0.png` });
+  if (w < 861) { // Auto (13,7 % bis 95 % des Rahmens) ganz im Bild und mittig
+    const r = await p.locator('.rahmen').boundingBox(), l = r.x + r.width * .137, re = w - r.x - r.width * .95;
+    assert(l > 10 && Math.abs(l - re) < 4, `Auto nicht mittig: ${l} / ${re}`); assert(r.x <= 0 && r.x + r.width >= w, 'Rand neben dem Autofoto');
+  }
   for (const [i, n] of namen.entries()) {
-    await p.locator('.reiter label').nth(i + 1).click(); await p.waitForTimeout(1700);
+    const luecke = p.evaluate(ms => new Promise(fertig => { // kleinste Deckung aller Nahbilder zusammen
+      let min = 1; const ende = performance.now() + ms;
+      const mess = () => { min = Math.min(min, 1 - [...document.querySelectorAll('.szene')].reduce((d, s) => d * (1 - getComputedStyle(s).opacity), 1)); performance.now() < ende ? requestAnimationFrame(mess) : fertig(min); };
+      mess();
+    }), 1700);
+    await p.locator('.reiter label').nth(i + 1).click(); const min = await luecke;
+    if (i) assert(min > .99, `Auto scheint durch beim Wechsel zu ${n}: ${min}`);
     assert.equal(await p.locator('.szene.an').getAttribute('data-b'), n); assert((await p.textContent('.buehne .knopf')).startsWith(n));
     assert(await p.locator('.szene.an').evaluate(e => e.naturalWidth > 0), 'Bild fehlt: ' + n);
     const ueber = await p.evaluate(() => document.querySelector('.rund-liste').getBoundingClientRect().bottom - document.querySelector('.buehne .knopf').getBoundingClientRect().top);

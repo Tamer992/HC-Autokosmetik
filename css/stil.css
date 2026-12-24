@@ -165,7 +165,7 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 /* Rundgang: Kamera fährt am ganzen Auto auf die Stelle zu, dann öffnet sich das Nahbild */
 .rundgang { background: var(--tief); color: #fff; }
 .buehne { position: relative; overflow: hidden; }
-.bilder { position: absolute; inset: 0; overflow: hidden; container-type: size; }
+.bilder { position: absolute; inset: 0; overflow: hidden; container-type: size; isolation: isolate; }
 /* Rahmen deckt die Bühne im festen Verhältnis 16:9, damit die Punkte immer auf derselben Stelle am Auto sitzen */
 .rahmen { position: absolute; left: 50%; bottom: 0; width: max(100cqw, 177.8cqh); aspect-ratio: 16/9; translate: -50% 0; transform-origin: var(--ziel, 50% 50%); transition: transform 900ms cubic-bezier(.6, 0, .2, 1); }
 .rahmen img, .szene { width: 100%; height: 100%; object-fit: cover; }
@@ -314,10 +314,11 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   .kopfzeile, .waehler .rand, .kontakt .rand, .spalten { grid-template-columns: 1fr; }
   .flaechen { grid-template-columns: 1fr; grid-template-rows: 320px 260px 260px; margin-inline: calc(var(--seite) * -1); gap: 8px; } .flaeche.a { grid-row: auto; }
   .rad { width: 100%; max-width: 560px; } .wahl fieldset { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; } .wahl label { font-size: 1.25rem; gap: .7rem; } .wahl i { width: 26px; height: 26px; } .wahl label:nth-of-type(3) { border-bottom: 1px solid var(--linie-d); }
-  .bilder { height: 66vw; inset: 0 0 auto; } .buehne::after { height: 66vw; inset: 0 0 auto; background: linear-gradient(0deg, var(--tief), transparent 34%); }
-  .buehne .rand { min-height: 0; justify-content: flex-start; gap: 0; padding-block: calc(66vw + .6rem) 3.5rem; } .rund-text { display: contents; }
-  .reiter { order: 1; margin-top: 1.2rem; } .wechsel { order: 2; min-height: 14rem; max-width: calc(100% - 3.6rem); } .rund-liste.lang { columns: 1; } .buehne .knopf { order: 3; }
-  .reiter span { min-height: 44px; padding: 0 .9rem; } .rund-satz { font-size: 1.08rem; }
+  /* 62vw und 54.4%: das Auto sitzt mittig und schließt links und rechts mit dem Text ab */
+  .bilder { height: 62vw; inset: 0 0 auto; } .rahmen { translate: -54.4% 0; } .buehne::after { height: 62vw; inset: 0 0 auto; background: linear-gradient(0deg, var(--tief), transparent 34%); }
+  .buehne .rand { min-height: 0; justify-content: flex-start; gap: 0; padding-block: calc(62vw + .6rem) 3.5rem; } .rund-text { display: contents; }
+  .reiter { order: 1; margin-top: 1.2rem; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; } .wechsel { order: 2; min-height: 14rem; max-width: calc(100% - 3.6rem); } .rund-liste.lang { columns: 1; } .buehne .knopf { order: 3; }
+  .reiter span { min-height: 48px; padding: 0 .6rem; justify-content: center; text-align: center; } .rund-satz { font-size: 1.08rem; }
   .halle { position: relative; width: 100%; aspect-ratio: 1; margin-bottom: -5.5rem; -webkit-mask: linear-gradient(0deg, transparent, #000 45%); mask: linear-gradient(0deg, transparent, #000 45%); } .halle img { object-position: 78% 50%; }
   .firma .rand { min-height: 0; padding-top: 0; gap: 2.8rem; } .stimmen ul { grid-template-columns: 1fr; gap: 1.6rem; } .google { grid-template-columns: auto 1fr; } .google > :is(figure, .knopf) { grid-column: 1 / -1; justify-self: start; } .google figure { padding: 1.4rem 0 .4rem; border: 0; }
   .spalten { gap: 0; } .spalten h3 { border: 0; margin: 0; padding: 0; } .spalten details { border-bottom: 1px solid var(--linie-d); } .spalten details ul { padding-bottom: 1rem; }
@@ -326,6 +327,7 @@ footer img { width: 230px; height: auto; } footer ul { display: flex; flex-wrap:
   footer .rand { flex-direction: column; align-items: flex-start; padding-bottom: calc(2.5rem + env(safe-area-inset-bottom)); } footer ul { margin: 0; } footer .netz { margin-left: -12px; }
   .hoch { bottom: calc(1rem + env(safe-area-inset-bottom)); width: 44px; height: 44px; }
 }
+@media (min-width: 620px) and (max-width: 860px) { .reiter { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 480px) { .kacheln { grid-template-columns: 1fr; } .kacheln span { min-height: 54px; } .spalten details:last-child ul { grid-template-columns: 1fr; columns: 1; } form .knopf { justify-self: stretch; } }
 @media (min-width: 861px) and (max-width: 1240px) { .stimmen ul { grid-template-columns: 1fr 1fr; } .vorstellung { max-width: 24rem; } .google { grid-template-columns: auto auto 1fr; } .google > .knopf { grid-column: 1 / -1; justify-self: start; } .start p { max-width: 25em; } }
 @media (min-width: 861px) and (orientation: portrait) { .start { min-height: 0; aspect-ratio: 1.15; } }

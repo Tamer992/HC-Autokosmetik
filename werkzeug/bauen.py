@@ -25,7 +25,7 @@ assert sorted(sum(SPALTEN, ())) == sorted(AUTO)
 gruppen = "".join("<div>" + "".join(f"<b>{k}</b><ul>{li(AUTO[k][4])}</ul>" for k in s) + "</div>" for s in SPALTEN)
 nav = "".join(f'<li class="hat"><a href="#" data-folgt aria-haspopup="true">{k}</a><div class="klapp{" breit" if len(v) > 10 else ""}">{gruppen if len(v) > 10 else f"<ul>{li(v)}</ul>"}</div></li>' for k, v in L.items())
 foto = lambda n, b: f"https://images.pexels.com/photos/{n}/pexels-photo-{n}.jpeg?auto=compress&cs=tinysrgb&w={b}"
-szenen = "".join(f'<img class="szene" data-b="{k}" src="{foto(a[0], 1920)}" style="object-position:{a[1]}" alt="" loading="lazy">' for k, a in AUTO.items() if a[0])
+szenen = "".join(f'<img class="szene" data-b="{k}" src="{foto(a[0], 1920)}" srcset="{foto(a[0], 1100)} 1100w, {foto(a[0], 1920)} 1920w" sizes="100vw" style="object-position:{a[1]}" alt="" loading="lazy">' for k, a in AUTO.items() if a[0])
 punkte = "".join(f'<label for="b{i}" style="left:{a[2].split()[0]};top:{a[2].split()[1]}"><span>{k}</span></label>' for i, (k, a) in enumerate(AUTO.items()) if k in ("Wäsche", "Lack", "Scheiben", "Innenraum", "Dellen und Kratzer"))
 wahl = "".join(f'<label><input type="radio" name="b" id="b{i}" value="{k}" data-ziel="{a[2]}" data-text="{a[3]}" data-leistungen="{"|".join(a[4])}"{" checked" if not i else ""}><span>{k}</span></label>' for i, (k, a) in enumerate(AUTO.items()))
 mobil = "".join(f'<details name="m"><summary>{k}</summary><ul>{li(v)}</ul></details>' for k, v in L.items())
