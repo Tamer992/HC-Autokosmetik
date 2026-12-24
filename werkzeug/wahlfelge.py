@@ -1,5 +1,5 @@
-"""Berechnet die Felge von vorn (Quelle: bilder/rad-blank.webp) in vier Oberflächen für den Wähler und in Schwarz für die Ladeanimation.
-Aufruf: python werkzeug/wahlfelge.py  ->  bilder/wahl-*.webp, bilder/lader-rad.webp"""
+"""Berechnet die Felge von vorn (Quelle: bilder/rad-blank.webp) in vier Oberflächen für den Wähler.
+Aufruf: python werkzeug/wahlfelge.py  ->  bilder/wahl-*.webp"""
 import pathlib, sys
 import cv2, numpy as np
 from PIL import Image
@@ -65,7 +65,3 @@ if __name__ == "__main__":
     N = 1200; R2 = round(.454 * N) + 1
     for n, a in bild.items():
         o = Image.new("RGB", (N, N), (5, 6, 8)); o.paste(fertig(a).resize((2 * R2, 2 * R2), Image.LANCZOS), (round(.496 * N) - R2, round(.507 * N) - R2)); o.save(B / f"wahl-{n}.webp", quality=88)
-    # Ladeanimation: Das Licht steht dort still, darum ohne Seitenlicht. Schwarzer Körper, helle Kanten, durchsichtige Fenster
-    f0 = np.clip(m / .68, 0, 1.25)
-    a = misch(ton(kurve(f0, .02, .03, .06, .13, .26, .4), (.96, .98, 1.04)), ton(.2 + .4 * f0 ** 2 + .6 * rand, (.96, .98, 1.03)), vorn)
-    o = np.dstack([np.clip(a, 0, 1), np.clip(leer * aussen, 0, 1)]); Image.fromarray((o * 255).astype("uint8")).resize((640, 640), Image.LANCZOS).save(B / "lader-rad.webp", quality=66, alpha_quality=70, method=6)
