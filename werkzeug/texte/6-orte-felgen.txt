@@ -110,7 +110,8 @@ titel Felgenaufbereitung Mutterstadt: 4 Räder, starker Lack | HC
 text Felgenaufbereitung für Mutterstadt: Viele Autobahnkilometer hinterlassen Steinschläge. Wir bereiten Räder in Oppau auf, einzeln oder als Satz.
 worte Felgenaufbereitung, Mutterstadt, Steinschlag, Felgenlack, Alufelgen
 h1 Felgenaufbereitung für *Mutterstadt*: Wenn Autobahn Spuren hinterlässt
-aufbau start_streifen strasse bogen kosten_warum regler ortsliste gebiet_karte fragen_karten
+aufbau start_streifen mittelbild bogen kosten_warum regler ortsliste gebiet_karte fragen_karten
+schritt 34357287 | Abmontierte Räder in einer Garage | 45% 60%
 start 17192357 | Graue Felge auf nassem Asphalt | 50% 50%
 bilder 17192357 13870797 9258991 31968465 4056596
 bogen bronze

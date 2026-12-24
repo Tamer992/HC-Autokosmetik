@@ -64,10 +64,10 @@ motiv schieber schwarz chrom
 objekt 27696673 | Hochglänzende Felge mit fünf Speichen an einem Oldtimer | 41 52, 57 66, 33 78, 50 25
 nah 38195055 | Silberne Kreuzspeichenfelge im Streiflicht | 50% 45%
 bilder 8712281 35088426 28293775 36202185 27696673
-aufbau start_regler platten lichtspiel fenster rotband doppel fragen_spalte
+aufbau start_regler randbild lichtspiel fenster rotband doppel fragen_spalte
+schritt 27696673 | Spiegelnde Felge an einem Oldtimer | 40% 52%
 start chrom | Felge in Chromoptik
 lupen 50 50 2.6 | 30 30 2.6 | 78 68 2.6 | 62 22 2.6
-platten chrom
 ## Einleitung
 Chromoptik wirft das Licht hart und hell zurück, fast wie ein Spiegel. Erreicht wird der Effekt mit einem silbernen Speziallack und einer klaren Deckschicht. Ein galvanisches Bad braucht es dafür nicht, und die Felge behält ihr Gewicht.
 ## Beschreibung | Woher der *Spiegel* kommt
@@ -412,8 +412,8 @@ motiv 14562088 | Altes Motorrad mit blankem Scheinwerfer und fleckigem Tank | 50
 objekt 28529942 | Altes Motorrad mit hellem Schutzblech und Beinschild | 75 61, 40 48, 56 33, 66 11
 nah 36678620 | Motorradscheinwerfer mit Rost am Gehäuse | 60% 62%
 bilder 38566888 26616676 20098118 37986590 5111316
-aufbau start_breit platten kosten_fotos kreuz band warum_gebiet fragen_zwei
-platten rost
+aufbau start_breit grundbild kosten_fotos kreuz band warum_gebiet fragen_zwei
+schritt 5111316 | Motorgehäuse aus blankem Aluminium | 50% 60%
 ## Einleitung
 Bevor ein altes Teil neu glänzt, muss die Vergangenheit herunter. Wir lösen Lack, Pulver und Rost von Motorradteilen und Metallteilen bis zu einem Quadratmeter Fläche. Zurück bekommen Sie blankes Metall, bereit für den nächsten Schritt.
 ## Beschreibung | Was unter der Farbe *zum Vorschein* kommt

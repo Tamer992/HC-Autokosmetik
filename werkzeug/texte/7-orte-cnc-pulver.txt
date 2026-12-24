@@ -166,7 +166,8 @@ titel Pulverbeschichtung Ludwigshafen: Neue Farbe in 5 Schritten
 text Farbe aus Pulver statt aus der Dose: Felgen-Pulverbeschichtung in Ludwigshafen-Oppau, mit Farbmustern vor Ort und Prüfung des Verfahrens.
 worte Pulverbeschichtung, Ludwigshafen, Felgenfarbe, Farbmuster, Glanzgrad
 h1 Felgen-Pulverbeschichtung in *Ludwigshafen*: Farbe vor Ort aussuchen
-aufbau start_rund rolle spalten ortsliste zettel strasse doppel fragen_zwei
+aufbau start_rund rolle spalten ortsliste zettel mittelbild doppel fragen_zwei
+schritt 28293775 | Türkis beschichtete Felge | 50% 50%
 start 36202185 | Felgen in verschiedenen Farben an einer Wand | 50% 50%
 rolle stumpf bronze candy-blau
 bild 9331811 | Goldfarbene Felgen an einem weißen Auto | 50% 55%
@@ -221,7 +222,8 @@ titel Pulverbeschichtung Mannheim: 5 Schritte zur neuen Farbe | HC
 text Neue Farbe für Ihre Räder in Mannheim: Welcher Ton zu welchem Lack passt und was bei der Pulverbeschichtung von Felgen zu beachten ist.
 worte Pulverbeschichtung, Mannheim, Felgenfarbe, Mattschwarz, Autolack
 h1 Felgen-Pulverbeschichtung für *Mannheim*: Welche Farbe steht Ihrem Auto?
-aufbau start_farben platten drei kosten_warum ortsliste spalten gebiet_foto fragen_zwei
+aufbau start_farben randbild drei kosten_warum ortsliste spalten gebiet_foto fragen_zwei
+schritt 9331811 | Goldfarbene Felge an einem weißen Auto | 58% 50%
 start schwarz bronze chrom candy-rot
 drei 26873593 17207531 36202185
 ortsfoto bilder/mannheim-wasserturm.webp | Mannheimer Wasserturm

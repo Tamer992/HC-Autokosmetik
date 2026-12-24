@@ -226,7 +226,8 @@ titel Fahrzeugaufbereitung Heidelberg: 1 Termin, klare Rechnung
 text Dienstwagen, Praxisauto, Kundentermine: Fahrzeugaufbereitung für Heidelberg mit planbarem Ablauf. Innenraum und Lack aus einer Hand in Oppau.
 worte Fahrzeugaufbereitung, Heidelberg, Dienstwagen, Innenreinigung, Firmenfahrzeug
 h1 Fahrzeugaufbereitung für *Heidelberg*: Der Dienstwagen macht guten Eindruck
-aufbau start_weg strasse lesetext ortsliste nutzen_kosten warum_mitte gebiet_foto fragen_karten
+aufbau start_weg mittelbild lesetext ortsliste nutzen_kosten warum_mitte gebiet_foto fragen_karten
+schritt 34247641 | Dunkles Auto von der Seite | 50% 80%
 bild 10320382 | Lenkrad mit Tasten aus der Nähe | 50% 45%
 ortsfoto 37726347 | Heidelberger Schloss und Alte Brücke über dem Neckar
 ## Einleitung

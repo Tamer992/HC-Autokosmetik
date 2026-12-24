@@ -236,10 +236,10 @@ objekt 6194275 | Alte Stahlfelge, von der heller Lack abplatzt | 50 50, 40 60, 6
 nah 364305 | Benutzte Felge mit abgeplatzter Farbe an der Nabe | 100% 60%
 bilder 19793975 17207531 4573308 8986102 8712281
 flaechen 4573308 23877465 6194275:unten 19857030
-aufbau start_kante quadrate platten paar rotband warum_gebiet fragen_linien
+aufbau start_kante quadrate randbild paar rotband warum_gebiet fragen_linien
+schritt 20408753 | Felge mit blanken, glanzgedrehten Speichen | 50% 45%
 start 19793975 | Stapel alter Felgen mit Rost und stumpfem Lack | 50% 60%
 bild 17207531 | Schwarz glänzende Felge | 50% 45%
-platten ab
 ## Einleitung
 Neue Farbe hält nur so gut wie das, was darunter liegt. Löst sich der alte Lack oder liegen schon mehrere Schichten übereinander, nehmen wir sie herunter. Übrig bleibt eine saubere Felge als Grundlage für den neuen Aufbau.
 ## Beschreibung | Wann der alte Lack *weg muss*

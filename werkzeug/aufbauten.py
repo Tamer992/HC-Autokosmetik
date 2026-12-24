@@ -348,7 +348,7 @@ def tropfen(c):
 </div></section>'''
 # --- Weitere Abläufe (fünf Schritte) ---
 def _schritte(c, klasse, breite, hoehe):
-    return f'''<section class="m-schritte {klasse} m-weiss m-raum"><div class="rand">
+    return f'''<section class="m-schritte {klasse}"><div class="rand">
   <figure>{_bild(c, "schritt", breite, hoehe)}<figcaption>Beispielbild</figcaption></figure>
   <div class="feld"><div>{c.h2("Ablauf", "Ablauf")}</div>
   <ol data-teil="Ablauf">
@@ -357,10 +357,19 @@ def _schritte(c, klasse, breite, hoehe):
 </div></section>'''
 def seitenbild(c):
     """Hohes Foto auf einer Seite, daneben Überschrift und fünf Schritte in zwei Spalten"""
-    return _schritte(c, "seite", 1000, 1400)
+    return _schritte(c, "seite m-weiss m-raum", 1000, 1400)
 def breitbild(c):
     """Breites Foto oben, darunter Überschrift und fünf Schritte in drei Spalten"""
-    return _schritte(c, "breit", 1900, 760)
+    return _schritte(c, "breit m-weiss m-raum", 1900, 760)
+def randbild(c):
+    """Dunkel, das Foto füllt die rechte Hälfte bis an den Bildschirmrand"""
+    return _schritte(c, "aussen m-dunkel", 1300, 1300)
+def grundbild(c):
+    """Dunkel, oben die Schritte in drei Spalten, darunter ein Foto über die ganze Breite"""
+    return _schritte(c, "unten m-dunkel", 1900, 760)
+def mittelbild(c):
+    """Hell, hohes Foto in der Mitte, die Schritte stehen links und rechts davon"""
+    return _schritte(c, "mitte hell", 1000, 1400)
 def _ablauf(c, klasse, liste, hinweis=""): return f'''<section class="{klasse}"><div class="rand">
   <div class="m-kopf"><div>{c.h2("Ablauf", "Ablauf")}</div></div>
   <ol data-teil="Ablauf">
@@ -372,7 +381,6 @@ treppe = lambda c: _ablauf(c, "m-treppe hell", _liste(c, "Ablauf"))
 filmband = lambda c: _ablauf(c, "m-film m-dunkel m-raum", _fotoliste(c, "Ablauf", 700), "Beispielbilder")
 mosaik = lambda c: _ablauf(c, "m-mosaik m-dunkel m-raum", _fotoliste(c, "Ablauf", 1000), "Beispielbilder")
 stapel = lambda c: _ablauf(c, "m-karten5 hell", _fotoliste(c, "Ablauf", 1000), "Beispielbilder")
-platten = lambda c: _ablauf(c, f"m-platten m-dunkel m-raum {c.s.get('platten', 'auf')}", "\n    ".join(f'<li><i aria-hidden="true"></i><div>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></div></li>' for w, x, y in c.punkte("Ablauf")))
 
 # --- Weitere Vorteile ---
 def fenster(c): return f'''<section class="m-fenster">{_bild(c, "breit", 1900, 1100)}
@@ -510,10 +518,6 @@ def bogen(c):
     {c.absaetze("Beschreibung")}
     <p class="bildhinweis">Beispieldarstellung</p></div>
 </section>'''
-def strasse(c):
-    """Fünf Ortsschilder an der Straße nach Oppau und zurück"""
-    teile = "\n    ".join(f'<li><b class="schild">{w}</b><h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>' for w, x, y in c.punkte("Ablauf"))
-    return _ablauf(c, "m-strasse hell", teile)
 def radbogen(c):
     """Fünf Schritte im Bogen über dem Rad"""
     return f'''<section class="m-radbogen m-dunkel"><div class="rand">
@@ -531,8 +535,8 @@ def gebiet_foto(c):
 </div></section>'''
 
 # --- Zusammenbau ---
-GRUND = {k: g for g, namen in {"dunkel": "schichtrad schnitt tiefe regler farbkosten mass gebiet_karte kreuz streifen lackbild linien tropfen filmband mosaik platten kosten_foto zettel fenster warum_gebiet halb dreispalt radbogen",
-    "hell": "lichtspiel kante pendel kosten_fotos ortsliste pfeiler rillen treppe stapel paar warum_mitte gebiet_hell fragen_spalte fragen_zwei fragen_linien fragen_karten rund strasse",
+GRUND = {k: g for g, namen in {"dunkel": "schichtrad schnitt tiefe regler farbkosten mass gebiet_karte kreuz streifen lackbild linien tropfen filmband mosaik randbild grundbild kosten_foto zettel fenster warum_gebiet halb dreispalt radbogen",
+    "hell": "lichtspiel kante pendel kosten_fotos ortsliste pfeiler rillen treppe stapel paar warum_mitte gebiet_hell fragen_spalte fragen_zwei fragen_linien fragen_karten rund mittelbild",
     "weiss": "lesetext geteilt versetzt nutzen_kosten doppel zeile quadrate seitenbild breitbild band toenung rolle drei gebiet_foto schraeg leitsatz bogen", "rot": "spalten rotband", "halb": "kosten_warum", "schwarz": "warum"}.items() for k in namen.split()}
 START = [n for n in globals() if n.startswith("start_")]
 

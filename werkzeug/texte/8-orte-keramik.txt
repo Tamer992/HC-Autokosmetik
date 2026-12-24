@@ -55,7 +55,8 @@ titel Keramikversiegelung Mannheim: Neuwagen sicher in 5 Schritten
 text Neues Auto, alter Parkplatz: Keramikversiegelung für Mannheim, direkt nach der Übergabe oder nach einer Politur. Werkstatt in Ludwigshafen-Oppau.
 worte Keramikversiegelung, Mannheim, Neuwagen, Lackschutz, Kalkflecken
 h1 Keramikversiegelung für *Mannheim*: Schutz ab dem ersten Kilometer
-aufbau start_breit rund warum ortsliste nutzen_kosten strasse gebiet_foto fragen_spalte
+aufbau start_breit rund warum ortsliste nutzen_kosten mittelbild gebiet_foto fragen_spalte
+schritt 10905352 | Spiegelungen auf einer dunkelblauen Motorhaube | 50% 55%
 start 31968459 | Dunkles Auto mit eingeschalteten Scheinwerfern | 50% 55%
 bild 2127044 | Scheinwerfer und roter Lack eines neuen Autos | 60% 50%
 ortsfoto bilder/mannheim-wasserturm.webp | Mannheimer Wasserturm
@@ -164,7 +165,8 @@ titel Keramikversiegelung Speyer: 5 Schritte zum neuen Lackglanz
 text Viel Sonne, viel Blütenstaub: Keramikversiegelung für Autos aus Speyer. So bleibt die Farbe klar, und das müssen Sie bei der Pflege wissen.
 worte Keramikversiegelung, Speyer, UV-Schutz, Blütenstaub, Lackglanz
 h1 Keramikversiegelung für *Speyer*: Klare Farbe trotz Sommer und Sonne
-aufbau start_weg leitsatz strasse versetzt ortsliste doppel kosten_foto fragen_linien
+aufbau start_weg leitsatz mittelbild versetzt ortsliste doppel kosten_foto fragen_linien
+schritt 37826614 | Schwarzer Kotflügel mit Wassertropfen | 50% 50%
 breit 32081745 | Wasser perlt von einer blaugrünen Motorhaube | 50% 40%
 bild 32692329 | Lichtkante auf grünem Metalliclack | 45% 50%
 ## Einleitung
