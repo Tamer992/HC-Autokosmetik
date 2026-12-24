@@ -25,6 +25,8 @@
 .hc-einzelteil { background: #24282d; } .hc-einzelteil main { max-width: 1200px; margin: 2rem auto; padding-inline: 1rem; }
 .hc-einzelteil .kontakt { padding: 1.5rem; }
 
+.hc-bearbeiten main .anruf { display: inline-flex; } /* am PC sonst ausgeblendet */
+
 /* Leiste unten */
 .hc-leiste { position: fixed; left: 0; right: 0; bottom: 0; z-index: 99990; max-height: 50vh; overflow: auto; background: #fff; color: #111; border-top: 3px solid #1b5db3; box-shadow: 0 -6px 24px rgb(0 0 0 / .25); font: 400 14px/1.4 system-ui, sans-serif; padding: 8px 12px calc(8px + env(safe-area-inset-bottom)); }
 .hc-zeile { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }

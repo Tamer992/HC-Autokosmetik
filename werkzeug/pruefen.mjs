@@ -19,7 +19,7 @@ const breite = async ([w, h]) => {
     const e = document.documentElement;
     return { ueber: e.scrollWidth - e.clientWidth, knopfSichtbar: document.querySelector('.start .knopf').getBoundingClientRect().bottom <= innerHeight, startHoehe: Math.round(document.querySelector('.start').getBoundingClientRect().bottom) };
   });
-  await p.evaluate(async () => { document.documentElement.style.scrollBehavior = 'auto'; for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } await Promise.all([...document.images].map(i => i.decode().catch(() => {}))); });
+  await p.evaluate(async () => { document.documentElement.style.scrollBehavior = 'auto'; for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } await Promise.all([...document.images].filter(i => !i.closest('.vorrat')).map(i => i.decode().catch(() => {}))); });
   await p.waitForTimeout(1000);
   await p.evaluate(() => scrollTo(0, 0));
   await p.addScriptTag({ content: axe });

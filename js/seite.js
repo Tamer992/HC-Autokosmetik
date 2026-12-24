@@ -1,13 +1,18 @@
 const $ = (s, w = document) => w.querySelector(s), $$ = (s, w = document) => [...w.querySelectorAll(s)];
 const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.documentElement.classList.add('js');
+// In WordPress stehen diese Texte unter HC-Autokosmetik → Einstellungen
+const TEXTE = window.hcSeite?.texte || {
+  name: 'Bitte tragen Sie Ihren Namen ein.', kontakt: 'Bitte tragen Sie eine Telefonnummer oder E-Mail-Adresse ein.', leistung: 'Bitte wählen Sie etwas aus, auch „Weiß ich noch nicht“ geht.',
+  danke: 'Danke für Ihre Anfrage', danach: 'Demo: Es wurde noch nichts verschickt. Auf der fertigen Seite gehen Ihre Angaben und Fotos an HC-Autokosmetik.',
+  fotos: 'Nicht alles wurde übernommen. Möglich sind 6 Bilder mit je höchstens 15 MB.', spielen: 'Film abspielen', anfragen: 'anfragen', zu: 'Anfrage zu:', farbe: 'Gewünschte Oberfläche:' };
 
 // Film: Auto, Innenraum, Felge. Zwei Ebenen blenden ineinander über, die hintere lädt schon die nächste Szene
 if ($('.start .film') && window.hcSeite?.film.length !== 0) {
   // In WordPress kommen die Szenen aus den Einstellungen: [Datei am PC, Datei am Handy, Anfang, Ende, Tempo, Bildmitte]
   const pexels = (id, bilder) => ['1920_1080', '1280_720'].map(g => `https://videos.pexels.com/video-files/${id}/${id}-hd_${g}_${bilder}fps.mp4`);
   const SZENEN = window.hcSeite?.film || [[...pexels('6872081', 25), .6, 5.6, .7, '50% 60%'], [...pexels('6157907', 30), .3, 4.3, .7, '50% 50%'], [...pexels('13643108', 24), 1.6, 4.6, .5, '50% 45%']];
-  const BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause');
+  const BLENDE = 0.55, filme = $$('.film video'), pause = $('.pause'), anhalten = pause.textContent;
   let vorn = 0, szene = 0, steht = ruhig;
   const [erster, zweiter] = filme;
   const laden = (v, n) => {
@@ -47,7 +52,7 @@ if ($('.start .film') && window.hcSeite?.film.length !== 0) {
     }, () => { wechselt = false; });
   }));
   const filmZustand = () => {
-    pause.textContent = steht ? 'Film abspielen' : 'Film anhalten';
+    pause.textContent = steht ? TEXTE.spielen : anhalten;
     steht ? filme.forEach(v => v.pause()) : filme[vorn].play().catch(() => {});
   };
   pause.addEventListener('click', () => { steht = !steht; if (!steht && !zweiter.src) laden(zweiter, 1); filmZustand(); });
@@ -99,10 +104,10 @@ if ($('.waehler')) {
       unten.src = oben.src;
       oben.src = bild.src; oben.alt = bild.alt;
       oben.classList.remove('dreht'); void oben.offsetWidth; oben.classList.add('dreht');
-      beschreibung.textContent = text; anfrage.textContent = `${name(r)} anfragen`;
+      beschreibung.textContent = text; anfrage.textContent = `${name(r)} ${TEXTE.anfragen}`;
     });
   });
-  anfrage.addEventListener('click', () => uebernehmen('Veredelung', `Gewünschte Oberfläche: ${name($('.wahl :checked'))}`));
+  anfrage.addEventListener('click', () => uebernehmen('Veredelung', `${TEXTE.farbe} ${name($('.wahl :checked'))}`));
 }
 
 // Rundgang ums Auto
@@ -125,7 +130,7 @@ if ($('.buehne')) {
     if (!ganz) $('.rahmen').style.setProperty('--ziel', b.dataset.ziel);
     zeigeBild(b);
     $$('.tafel').forEach(t => t.classList.toggle('an', t.dataset.b === b.value));
-    rundKnopf.textContent = ganz ? termin : `${name(b)} anfragen`;
+    rundKnopf.textContent = ganz ? termin : `${name(b)} ${TEXTE.anfragen}`;
     wechsel.classList.remove('neu'); void wechsel.offsetWidth; wechsel.classList.add('neu');
   };
   $$('.buehne .reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
@@ -136,10 +141,10 @@ if ($('.buehne')) {
 // Anfrage auf einen Blick: Arbeiten im Klappfeld ankreuzen, das Feld nennt die Auswahl. Versendet nur in WordPress
 // Impressum, Datenschutz und Fehlerseite haben kein Formular
 if (form) {
-  const auswahl = $('.datei input'), feld = $('.arbeiten summary'), haken = $$('[name=leistung]');
+  const auswahl = $('.datei input'), feld = $('.arbeiten summary'), haken = $$('[name=leistung]'), leer = $('b', feld).textContent;
   zeigeArbeiten = () => {
     const gewaehlt = haken.filter(k => k.checked).map(name);
-    $('b', feld).textContent = gewaehlt.join(', ') || 'Bitte wählen';
+    $('b', feld).textContent = gewaehlt.join(', ') || leer;
     if (gewaehlt.length) $('#e-leistung').textContent = '';
   };
   haken.forEach(k => k.addEventListener('change', zeigeArbeiten));
@@ -158,14 +163,14 @@ if (form) {
 
   // Unterseiten: Leistung steht schon im Formular
   const seite = $('main').dataset;
-  if (seite.leistung !== undefined) uebernehmen(seite.leistung, seite.anliegen && `Anfrage zu: ${seite.anliegen}`);
+  if (seite.leistung !== undefined) uebernehmen(seite.leistung, seite.anliegen && `${TEXTE.zu} ${seite.anliegen}`);
 
   // Fotos: sammeln, zeigen, einzeln entfernen
   const FOTOS = 6, MB = 15; let fotos = [];
   const nimm = neu => {
     const gut = [...neu].filter(d => (d.type.startsWith('image/') || /\.hei[cf]$/i.test(d.name)) && d.size <= MB * 1e6).slice(0, FOTOS - fotos.length);
     fotos.push(...gut);
-    $('#e-fotos').textContent = gut.length < neu.length ? `Nicht alles wurde übernommen. Möglich sind ${FOTOS} Bilder mit je höchstens ${MB} MB.` : '';
+    $('#e-fotos').textContent = gut.length < neu.length ? TEXTE.fotos : '';
     zeigeFotos();
   };
   const zeigeFotos = () => {
@@ -184,9 +189,6 @@ if (form) {
     if (t === 'drop') nimm(e.dataTransfer.files);
   }));
 
-  const TEXTE = window.hcSeite?.texte || {
-    name: 'Bitte tragen Sie Ihren Namen ein.', kontakt: 'Bitte tragen Sie eine Telefonnummer oder E-Mail-Adresse ein.', leistung: 'Bitte wählen Sie etwas aus, auch „Weiß ich noch nicht“ geht.',
-    danke: 'Danke für Ihre Anfrage', danach: 'Demo: Es wurde noch nichts verschickt. Auf der fertigen Seite gehen Ihre Angaben und Fotos an HC-Autokosmetik.' };
   // Handyfotos vor dem Senden auf 2000 px verkleinern. Was der Browser nicht lesen kann (HEIC), geht im Original raus
   const kleiner = async f => {
     try {

@@ -25,7 +25,7 @@ add_action('wp_enqueue_scripts', function () {
     wp_add_inline_script('hc', 'window.hcSeite=' . wp_json_encode([
         'ajax' => admin_url('admin-ajax.php'),
         'film' => hc_film(),
-        'texte' => array_combine(['name', 'kontakt', 'leistung', 'danke', 'danach', 'sendet', 'senden'], array_map('hc', ['f_name', 'f_kontakt', 'f_leistung', 'f_danke', 'f_danach', 'f_sendet', 'f_senden'])),
+        'texte' => array_combine($t = ['name', 'kontakt', 'leistung', 'danke', 'danach', 'sendet', 'senden', 'fotos', 'spielen', 'anfragen', 'zu', 'farbe'], array_map(fn($k) => hc("f_$k"), $t)),
     ], JSON_HEX_TAG | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), 'before');
 });
 
