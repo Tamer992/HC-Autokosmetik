@@ -11,7 +11,7 @@
 <!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=25">
+<link rel="stylesheet" href="css/stil.css?v=26">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 6000); }</script>
 </head>
@@ -143,7 +143,8 @@
     <div class="feld"><details class="arbeiten"><summary aria-describedby="e-leistung"><small>Was sollen wir machen?</small><b>Bitte wählen</b></summary>
       <div class="arbeiten-liste" role="group" aria-label="Was sollen wir machen?"><label><input type="checkbox" name="leistung" value="Wäsche"><span>Außen waschen</span></label><label><input type="checkbox" name="leistung" value="Innenraum"><span>Innenraum reinigen</span></label><label><input type="checkbox" name="leistung" value="Lack"><span>Lack polieren</span></label><label><input type="checkbox" name="leistung" value="Versiegelung"><span>Lack versiegeln</span></label><label><input type="checkbox" name="leistung" value="Dellen und Kratzer"><span>Dellen und Schäden beheben</span></label><label><input type="checkbox" name="leistung" value="Leder"><span>Leder pflegen</span></label><label><input type="checkbox" name="leistung" value="Scheiben"><span>Scheiben tönen</span></label><label><input type="checkbox" name="leistung" value="Ganzes Auto"><span>Alles innen und außen</span></label><label><input type="checkbox" name="leistung" value="Felgen"><span>Felgen reparieren</span></label><label><input type="checkbox" name="leistung" value="Veredelung"><span>Felgen neu beschichten</span></label><label><input type="checkbox" name="leistung" value="Teile"><span>Einzelteile beschichten</span></label><label><input type="checkbox" name="leistung" value="Beratung"><span>Weiß ich noch nicht</span></label><button class="knopf" type="button">Fertig</button></div></details>
       <small class="fehler" id="e-leistung" role="alert"></small></div>
-    <div class="feld"><label for="f-wann">Wann passt es Ihnen?</label><select id="f-wann" name="wann"><option>Noch offen</option><option>So schnell wie möglich</option><option>In den nächsten 2 Wochen</option><option>Später</option><option>Nur Preis erfragen</option></select></div>
+    <div class="feld"><details class="arbeiten zeit"><summary><small>Wann passt es Ihnen?</small><b>Noch offen</b></summary>
+      <div class="arbeiten-liste" role="radiogroup" aria-label="Wann passt es Ihnen?"><label><input type="radio" name="wann" value="Noch offen" checked><span>Noch offen</span></label><label><input type="radio" name="wann" value="So schnell wie möglich"><span>So schnell wie möglich</span></label><label><input type="radio" name="wann" value="In den nächsten 2 Wochen"><span>In den nächsten 2 Wochen</span></label><label><input type="radio" name="wann" value="Später"><span>Später</span></label><label><input type="radio" name="wann" value="Nur Preis erfragen"><span>Nur Preis erfragen</span></label></div></details></div>
     <div class="feld"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" maxlength="80" required aria-describedby="e-name"><small class="fehler" id="e-name" role="alert"></small></div>
     <div class="feld"><label for="f-kontakt">Telefon oder E-Mail</label><input id="f-kontakt" name="kontakt" maxlength="120" required aria-describedby="e-kontakt"><small class="fehler" id="e-kontakt" role="alert"></small></div>
     <div class="feld breit"><label for="f-text">Nachricht (freiwillig)</label><textarea id="f-text" name="text" rows="2" maxlength="2000"></textarea></div>
@@ -164,6 +165,6 @@
 
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=16" defer></script>
+<script src="js/seite.js?v=17" defer></script>
 </body>
 </html>

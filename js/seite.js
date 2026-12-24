@@ -129,7 +129,7 @@ zeigeBereich($('.reiter :checked'));
 rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(b.id === 'b0' ? '' : b.value); });
 
 // Anfrage auf einen Blick: Arbeiten im Klappfeld ankreuzen, das Feld nennt die Auswahl. Versendet in der Demo nichts
-const form = $('form'), auswahl = $('.datei input'), arbeiten = $('.arbeiten'), feld = $('summary', arbeiten), haken = $$('[name=leistung]');
+const form = $('form'), auswahl = $('.datei input'), feld = $('.arbeiten summary'), haken = $$('[name=leistung]');
 const zeigeArbeiten = () => {
   const gewaehlt = haken.filter(k => k.checked).map(name);
   $('b', feld).textContent = gewaehlt.join(', ') || 'Bitte wählen';
@@ -137,11 +137,17 @@ const zeigeArbeiten = () => {
 };
 haken.forEach(k => k.addEventListener('change', zeigeArbeiten));
 zeigeArbeiten();
-const zuklappen = () => { arbeiten.open = false; feld.focus({ preventScroll: true }); };
-$('button', arbeiten).addEventListener('click', zuklappen);
-arbeiten.addEventListener('keydown', e => { if (e.key === 'Escape' && arbeiten.open) zuklappen(); });
-document.addEventListener('pointerdown', e => { if (!arbeiten.contains(e.target)) arbeiten.open = false; });
-arbeiten.addEventListener('focusout', e => { if (e.relatedTarget && !arbeiten.contains(e.relatedTarget)) arbeiten.open = false; });
+const zeigeZeit = () => { $('.zeit b').textContent = name($('[name=wann]:checked')); };
+$$('[name=wann]').forEach(r => r.addEventListener('change', zeigeZeit));
+zeigeZeit();
+$$('.arbeiten').forEach(k => {
+  const zu = () => { k.open = false; $('summary', k).focus({ preventScroll: true }); };
+  // Beim Zeitpunkt schließt das Antippen sofort, mit den Pfeiltasten bleibt die Liste offen bis Enter
+  k.addEventListener('click', e => { if (e.target.matches('button, [name=wann]:not(:focus-visible)')) zu(); });
+  k.addEventListener('keydown', e => { if (k.open && (e.key === 'Escape' || (e.key === 'Enter' && e.target.name === 'wann'))) { e.preventDefault(); zu(); } });
+  document.addEventListener('pointerdown', e => { if (!k.contains(e.target)) k.open = false; });
+  k.addEventListener('focusout', e => { if (e.relatedTarget && !k.contains(e.relatedTarget)) k.open = false; });
+});
 
 // Fotos: sammeln, zeigen, einzeln entfernen
 const FOTOS = 6, MB = 15; let fotos = [];

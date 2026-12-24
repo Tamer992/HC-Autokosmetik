@@ -277,12 +277,12 @@ form h3, form .breit, .danke { grid-column: 1 / -1; } form h3 { font: 800 1.7rem
 form small { font-size: .88rem; line-height: 1.45; color: var(--leise); } form small a { text-decoration: underline; text-underline-offset: 3px; }
 .feld { position: relative; min-width: 0; } .feld label, .arbeiten summary small { font-size: .84rem; font-weight: 600; line-height: 1.2; color: var(--leise); }
 .feld > label { position: absolute; left: 1px; right: 1px; top: 1px; padding: 8px 1rem 2px; border-radius: 12px 12px 0 0; background: #fff; pointer-events: none; }
-.feld :is(input:not([type]), textarea, select), .arbeiten summary { display: block; width: 100%; height: 58px; padding: 26px 1rem 7px; background: #fff; border: 1px solid #7b828a; border-radius: 12px; color: var(--text); font: 400 max(16px, 1.02rem)/1.35 "Sofia Sans", sans-serif; }
+.feld :is(input:not([type]), textarea), .arbeiten summary { display: block; width: 100%; height: 58px; padding: 26px 1rem 7px; background: #fff; border: 1px solid #7b828a; border-radius: 12px; color: var(--text); font: 400 max(16px, 1.02rem)/1.35 "Sofia Sans", sans-serif; }
 .feld textarea { height: auto; min-height: 82px; resize: vertical; }
-.feld select, .arbeiten summary { -webkit-appearance: none; appearance: none; padding-right: 2.6rem; cursor: pointer; text-overflow: ellipsis; }
-.feld:has(> select)::after, .arbeiten summary::after { content: ""; position: absolute; right: 1.2rem; top: 23px; width: 9px; height: 9px; border: solid var(--text); border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none; }
-.feld :is(input, textarea, select):focus, .arbeiten summary:focus-visible { outline: 2px solid var(--text); outline-offset: 0; }
-.feld :is(input, textarea, select)[aria-invalid=true], .feld:has(#e-leistung:not(:empty)) summary { border-color: var(--rot); } form .fehler { display: block; margin-top: .3rem; color: var(--rot-tief); font-weight: 600; } form .fehler:empty { display: none; }
+.arbeiten summary { padding-right: 2.6rem; cursor: pointer; }
+.arbeiten summary::after { content: ""; position: absolute; right: 1.2rem; top: 23px; width: 9px; height: 9px; border: solid var(--text); border-width: 0 2px 2px 0; transform: rotate(45deg); pointer-events: none; }
+.feld :is(input:not([type]), textarea):focus, .arbeiten summary:focus-visible { outline: 2px solid var(--text); outline-offset: 0; }
+.feld :is(input, textarea)[aria-invalid=true], .feld:has(#e-leistung:not(:empty)) summary { border-color: var(--rot); } form .fehler { display: block; margin-top: .3rem; color: var(--rot-tief); font-weight: 600; } form .fehler:empty { display: none; }
 /* Arbeiten zum Ankreuzen: klappt über den anderen Feldern auf, die Karte bleibt gleich hoch */
 .arbeiten summary { list-style: none; padding-top: 9px; } .arbeiten summary::-webkit-details-marker { display: none; }
 .arbeiten[open] summary::after { top: 26px; }
@@ -291,6 +291,7 @@ form small { font-size: .88rem; line-height: 1.45; color: var(--leise); } form s
 .arbeiten-liste label { position: relative; display: flex; align-items: center; gap: .65rem; min-height: 44px; padding: .3rem .5rem; border-radius: 8px; color: var(--text); font-size: 1rem; line-height: 1.2; cursor: pointer; }
 .arbeiten-liste input { -webkit-appearance: none; appearance: none; flex: none; width: 22px; height: 22px; margin: 0; border: 1.5px solid #7b828a; border-radius: 6px; background: #fff; cursor: pointer; }
 .arbeiten-liste :checked { border-color: var(--rot); background: var(--rot) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.6 4.5L19 7.5'/%3E%3C/svg%3E"); }
+.zeit .arbeiten-liste { width: 100%; grid-template-columns: 1fr; } .zeit input { border-radius: 50%; }
 .arbeiten-liste .knopf { grid-column: 1 / -1; margin-top: .4rem; background: var(--schwarz); }
 @media (hover: hover) and (pointer: fine) { .arbeiten-liste label:hover { background: var(--hell); } .datei:hover { border-color: var(--text); } }
 .datei { position: relative; display: flex; align-items: center; justify-content: center; gap: .6rem; min-height: 54px; padding: 0 1rem; border: 1.5px dashed #7b828a; border-radius: 12px; transition: border-color 180ms ease; }
