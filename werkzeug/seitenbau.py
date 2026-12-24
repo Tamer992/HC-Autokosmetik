@@ -134,7 +134,7 @@ LUPE = '<ul class="lupe"><li><i style="--x:45%;--y:97%"></i>Bordstein&shy;schade
 def ortsseite(s, nr, ort, text, h2, absaetze, punkte, bild, betrieb, fragen, knopf, bereich):
     felge = bereich in ("Felgen", "Veredelung"); n, alt = ORTSFOTO.get(ort, (0, ""))
     schritte = "\n    ".join(f"<li><b>{w}</b><h3>{x}</h3><p>{y}</p></li>" for w, x, y in punkte("Ablauf")); assert schritte.count("<li>") == 5, s["name"]
-    if "objekt" in s: beschreibung = f'''<section class="objekt text{" spiegel" if nr % 2 else ""}"><div class="rand">
+    if "objekt" in s: beschreibung = f'''<section class="objekt halb{" spiegel" if nr % 2 else ""}"><div class="rand">
   <figure>{bild("objekt", 1100)}<figcaption>Beispielbild</figcaption></figure>
   <div data-teil="Beschreibung">{h2("Beschreibung", "Beschreibung")}
     {absaetze("Beschreibung")}</div>

@@ -29,6 +29,36 @@
   "weg": 2,
   "raster": false
  },
+ "ueber-uns/": {
+  "anliegen": "HC-Autokosmetik",
+  "leistung": "",
+  "weg": 2,
+  "raster": false
+ },
+ "kontakt/": {
+  "anliegen": "",
+  "leistung": "",
+  "weg": 2,
+  "raster": false
+ },
+ "impressum/": {
+  "anliegen": "",
+  "leistung": "Felgen",
+  "weg": 2,
+  "raster": false
+ },
+ "datenschutz/": {
+  "anliegen": "",
+  "leistung": "Felgen",
+  "weg": 2,
+  "raster": false
+ },
+ "404.html": {
+  "anliegen": "",
+  "leistung": "Felgen",
+  "weg": 2,
+  "raster": false
+ },
  "felgenaufbereitung/felgen-aufbereiten/": {
   "anliegen": "Felgenaufbereitung",
   "leistung": "Felgen",

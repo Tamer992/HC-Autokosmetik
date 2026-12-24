@@ -32,11 +32,11 @@
 
 <header class="kopf"><div class="rand">
   <a class="logo" href="#start" aria-label="HC Autokosmetik, Startseite"><img src="https://www.hc-autokosmetik.de/wp-content/uploads/2026/12/weiss-rot-scaled.png" width="2560" height="333" alt="HC Autokosmetik"></a>
-  <nav aria-label="Hauptmenü"><ul class="menue">{{NAV}}<li><a href="#betrieb">Über uns</a></li><li><a href="#kontakt">Kontakt</a></li></ul></nav>
+  <nav aria-label="Hauptmenü"><ul class="menue">{{NAV}}<li><a data-l="Über uns">Über uns</a></li><li><a data-l="Kontakt">Kontakt</a></li></ul></nav>
   <a class="knopf" href="#kontakt">Termin anfragen</a>
   <button class="burger" aria-expanded="false" aria-controls="mobil" aria-label="Menü"><i></i><i></i><i></i></button>
 </div></header>
-<div class="mobil" id="mobil" inert><div class="mobil-in">{{MOBIL}}<a href="#betrieb">Über uns</a><a href="#kontakt">Kontakt</a>
+<div class="mobil" id="mobil" inert><div class="mobil-in">{{MOBIL}}<a data-l="Über uns">Über uns</a><a data-l="Kontakt">Kontakt</a>
   <p><a class="knopf gross anruf" href="tel:+4917664605068">{{TEL}}Anrufen</a><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></p><div class="netz">{{NETZ}}</div></div></div>
 
 <main id="inhalt">
@@ -158,7 +158,7 @@
     <ul class="fotos breit"></ul><small class="fehler breit" id="e-fotos" role="alert"></small>
     <label class="datei"><input type="file" name="fotos" accept="image/*" multiple aria-describedby="e-fotos"><b>Fotos hinzufügen</b><span>bis zu 6</span></label>
     <button class="knopf gross">Anfrage senden</button>
-    <small class="breit">Wir nutzen Ihre Angaben nur für Ihre Anfrage. Mehr in der <a href="#" data-folgt>Datenschutzerklärung</a>.</small>
+    <small class="breit">Wir nutzen Ihre Angaben nur für Ihre Anfrage. Mehr in der <a data-l="Datenschutz">Datenschutzerklärung</a>.</small>
   </form>
 </div></section>
 </main>
@@ -171,11 +171,10 @@
       <div class="netz">{{NETZ}}</div></div>
     <div class="orte"><h3>Felgen und Fahrzeuge aufbereiten für</h3><ul>{{ORTE}}</ul></div>
   </div>
-  <ul class="rand recht"><li><a href="#" data-folgt>Impressum</a></li><li><a href="#" data-folgt>Datenschutz</a></li></ul>
+  <ul class="rand recht"><li><a data-l="Impressum">Impressum</a></li><li><a data-l="Datenschutz">Datenschutz</a></li></ul>
 </footer>
 
 <button class="hoch" aria-label="Nach oben"></button>
-<div class="hinweis" role="status"></div>
 <script src="js/seite.js?v=21" defer></script>
 </body>
 </html>

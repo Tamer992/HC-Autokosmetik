@@ -56,7 +56,7 @@ worte Chromoptik, Chromfelgen, Pulverbeschichtung, Felgenveredelung, Spiegelglan
 h1 Felgen in Chromoptik: *Heller Spiegelglanz* aus der Beschichtung
 motiv schieber schwarz chrom
 objekt 27696673 | Hochglänzende Felge mit fünf Speichen an einem Oldtimer | 41 52, 57 66, 33 78, 50 25
-nah 15731397 | Verchromte Drahtspeichen in dunkler Umgebung | 50% 50%
+nah 38195055 | Silberne Kreuzspeichenfelge im Streiflicht | 50% 45%
 bilder 8712281 35088426 28293775 36202185 27696673
 ## Einleitung
 Chromoptik wirft das Licht hart und hell zurück, fast wie ein Spiegel. Erreicht wird der Effekt mit einem silbernen Speziallack und einer klaren Deckschicht. Ein galvanisches Bad braucht es dafür nicht, und die Felge behält ihr Gewicht.

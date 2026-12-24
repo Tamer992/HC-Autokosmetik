@@ -15,7 +15,7 @@ const fall = async (name, { sperre, von = 0, bis, bilder, ...o }) => {
   assert(dauer >= von && dauer <= bis, `${name}: ${dauer} ms`);
   assert.equal(await p.locator('h1 strong').evaluate(e => getComputedStyle(e).opacity), '1', name + ': Überschrift fehlt');
   if (!String(sperre).includes('css')) assert(await p.evaluate(() => !!document.elementFromPoint(innerWidth / 2, innerHeight / 2).closest('.start')), name + ': Seite verdeckt');
-  if (name === 'handy') { await p.click('.burger'); await p.click('#mobil > div > a[href="#kontakt"]', { timeout: 3000 }); await p.waitForTimeout(1500); assert(await p.evaluate(() => scrollY > 2000), 'Menü reagiert nicht'); }
+  if (name === 'handy') { await p.click('.burger'); await p.click('#mobil > div > a[href="kontakt/"]', { timeout: 3000 }); await p.waitForURL('**/kontakt/'); }
   assert.deepEqual(fehler, []); console.log(name, dauer, 'ms ok'); await c.close();
 };
 await fall('handy', { von: 1500, bis: 3800, bilder: [300, 700, 1100], deviceScaleFactor: 2 });

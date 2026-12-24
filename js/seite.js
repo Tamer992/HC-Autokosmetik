@@ -74,14 +74,9 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && mobil.classList.con
 mobil.addEventListener('click', e => { if (e.target.closest('a')) menue(false); });
 matchMedia('(min-width: 1241px)').addEventListener('change', e => e.matches && menue(false));
 
-// Die meisten Unterseiten gibt es in der Demo noch nicht
-const hinweis = $('.hinweis'); let uhr;
-const sag = t => { hinweis.textContent = t; hinweis.classList.add('an'); clearTimeout(uhr); uhr = setTimeout(() => hinweis.classList.remove('an'), 2600); };
-document.addEventListener('click', e => { if (e.target.closest('[data-folgt]')) { e.preventDefault(); sag('Diese Unterseite folgt nach der Freigabe der Muster.'); } });
-
 // Auswahl ins Anfrageformular übernehmen
 const name = r => r.parentElement.textContent.trim();
-const nachricht = $('textarea'); let vorschlag = '';
+const form = $('form'), nachricht = $('textarea'); let vorschlag = '', zeigeArbeiten;
 const uebernehmen = (leistung, text) => {
   if (!form.elements.leistung) return; // schon abgeschickt
   if (leistung) $(`form [value="${leistung}"]`).checked = true;
@@ -142,75 +137,78 @@ if ($('.buehne')) {
 }
 
 // Anfrage auf einen Blick: Arbeiten im Klappfeld ankreuzen, das Feld nennt die Auswahl. Versendet in der Demo nichts
-const form = $('form'), auswahl = $('.datei input'), feld = $('.arbeiten summary'), haken = $$('[name=leistung]');
-const zeigeArbeiten = () => {
-  const gewaehlt = haken.filter(k => k.checked).map(name);
-  $('b', feld).textContent = gewaehlt.join(', ') || 'Bitte wählen';
-  if (gewaehlt.length) $('#e-leistung').textContent = '';
-};
-haken.forEach(k => k.addEventListener('change', zeigeArbeiten));
-zeigeArbeiten();
-const zeigeZeit = () => { $('.zeit b').textContent = name($('[name=wann]:checked')); };
-$$('[name=wann]').forEach(r => r.addEventListener('change', zeigeZeit));
-zeigeZeit();
-$$('.arbeiten').forEach(k => {
-  const zu = () => { k.open = false; $('summary', k).focus({ preventScroll: true }); };
-  // Beim Zeitpunkt schließt das Antippen sofort, mit den Pfeiltasten bleibt die Liste offen bis Enter
-  k.addEventListener('click', e => { if (e.target.matches('button, [name=wann]:not(:focus-visible)')) zu(); });
-  k.addEventListener('keydown', e => { if (k.open && (e.key === 'Escape' || (e.key === 'Enter' && e.target.name === 'wann'))) { e.preventDefault(); zu(); } });
-  document.addEventListener('pointerdown', e => { if (!k.contains(e.target)) k.open = false; });
-  k.addEventListener('focusout', e => { if (e.relatedTarget && !k.contains(e.relatedTarget)) k.open = false; });
-});
+// Impressum, Datenschutz und Fehlerseite haben kein Formular
+if (form) {
+  const auswahl = $('.datei input'), feld = $('.arbeiten summary'), haken = $$('[name=leistung]');
+  zeigeArbeiten = () => {
+    const gewaehlt = haken.filter(k => k.checked).map(name);
+    $('b', feld).textContent = gewaehlt.join(', ') || 'Bitte wählen';
+    if (gewaehlt.length) $('#e-leistung').textContent = '';
+  };
+  haken.forEach(k => k.addEventListener('change', zeigeArbeiten));
+  zeigeArbeiten();
+  const zeigeZeit = () => { $('.zeit b').textContent = name($('[name=wann]:checked')); };
+  $$('[name=wann]').forEach(r => r.addEventListener('change', zeigeZeit));
+  zeigeZeit();
+  $$('.arbeiten').forEach(k => {
+    const zu = () => { k.open = false; $('summary', k).focus({ preventScroll: true }); };
+    // Beim Zeitpunkt schließt das Antippen sofort, mit den Pfeiltasten bleibt die Liste offen bis Enter
+    k.addEventListener('click', e => { if (e.target.matches('button, [name=wann]:not(:focus-visible)')) zu(); });
+    k.addEventListener('keydown', e => { if (k.open && (e.key === 'Escape' || (e.key === 'Enter' && e.target.name === 'wann'))) { e.preventDefault(); zu(); } });
+    document.addEventListener('pointerdown', e => { if (!k.contains(e.target)) k.open = false; });
+    k.addEventListener('focusout', e => { if (e.relatedTarget && !k.contains(e.relatedTarget)) k.open = false; });
+  });
 
-// Unterseiten: Leistung steht schon im Formular
-const seite = $('main').dataset;
-if (seite.leistung) uebernehmen(seite.leistung, `Anfrage zu: ${seite.anliegen}`);
+  // Unterseiten: Leistung steht schon im Formular
+  const seite = $('main').dataset;
+  if (seite.leistung !== undefined) uebernehmen(seite.leistung, seite.anliegen && `Anfrage zu: ${seite.anliegen}`);
+
+  // Fotos: sammeln, zeigen, einzeln entfernen
+  const FOTOS = 6, MB = 15; let fotos = [];
+  const nimm = neu => {
+    const gut = [...neu].filter(d => (d.type.startsWith('image/') || /\.hei[cf]$/i.test(d.name)) && d.size <= MB * 1e6).slice(0, FOTOS - fotos.length);
+    fotos.push(...gut);
+    $('#e-fotos').textContent = gut.length < neu.length ? `Nicht alles wurde übernommen. Möglich sind ${FOTOS} Bilder mit je höchstens ${MB} MB.` : '';
+    zeigeFotos();
+  };
+  const zeigeFotos = () => {
+    const ablage = new DataTransfer(); fotos.forEach(f => ablage.items.add(f)); auswahl.files = ablage.files;
+    $$('.fotos img').forEach(b => URL.revokeObjectURL(b.src));
+    $('.fotos').replaceChildren(...fotos.map((f, i) => {
+      const li = document.createElement('li'), weg = Object.assign(document.createElement('button'), { type: 'button' });
+      weg.setAttribute('aria-label', `Foto ${i + 1} entfernen`);
+      weg.addEventListener('click', () => { fotos.splice(i, 1); $('#e-fotos').textContent = ''; zeigeFotos(); auswahl.focus(); });
+      li.append(Object.assign(new Image(), { src: URL.createObjectURL(f), alt: f.name }), weg); return li;
+    }));
+  };
+  auswahl.addEventListener('change', () => nimm(auswahl.files));
+  ['dragover', 'dragleave', 'drop'].forEach(t => $('.datei').addEventListener(t, e => {
+    e.preventDefault(); $('.datei').classList.toggle('drueber', t === 'dragover');
+    if (t === 'drop') nimm(e.dataTransfer.files);
+  }));
+
+  const PRUEFEN = {
+    name: v => v.length > 1 ? '' : 'Bitte tragen Sie Ihren Namen ein.',
+    kontakt: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || (/^[0-9 +()\/-]+$/.test(v) && v.replace(/\D/g, '').length > 5) ? '' : 'Bitte tragen Sie eine Telefonnummer oder E-Mail-Adresse ein.',
+  };
+  const felder = Object.keys(PRUEFEN).map(n => form.elements[n]);
+  const falsch = f => { const text = PRUEFEN[f.name](f.value.trim()); f.setAttribute('aria-invalid', !!text); $(`#e-${f.name}`).textContent = text; return !!text; };
+  felder.forEach(f => {
+    f.addEventListener('blur', () => f.value && falsch(f));
+    f.addEventListener('input', () => f.getAttribute('aria-invalid') === 'true' && falsch(f));
+  });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const fehler = felder.filter(falsch);
+    if (!haken.some(k => k.checked)) { $('#e-leistung').textContent = 'Bitte wählen Sie etwas aus, auch „Weiß ich noch nicht“ geht.'; fehler.unshift(feld); }
+    if (fehler.length) { fehler[0].focus(); return; }
+    const danke = Object.assign(document.createElement('div'), { className: 'danke', tabIndex: -1, innerHTML: '<h3>Danke für Ihre Anfrage</h3><p>Demo: Es wurde noch nichts verschickt. Auf der fertigen Seite gehen Ihre Angaben und Fotos an HC-Autokosmetik.</p>' });
+    form.replaceChildren(danke); danke.focus();
+  });
+}
 
 // Vorher/Nachher-Regler
 $$('.schieber input').forEach(r => r.addEventListener('input', () => { r.parentNode.style.animation = 'none'; r.parentNode.style.setProperty('--teil', r.value + '%'); }));
-
-// Fotos: sammeln, zeigen, einzeln entfernen
-const FOTOS = 6, MB = 15; let fotos = [];
-const nimm = neu => {
-  const gut = [...neu].filter(d => (d.type.startsWith('image/') || /\.hei[cf]$/i.test(d.name)) && d.size <= MB * 1e6).slice(0, FOTOS - fotos.length);
-  fotos.push(...gut);
-  $('#e-fotos').textContent = gut.length < neu.length ? `Nicht alles wurde übernommen. Möglich sind ${FOTOS} Bilder mit je höchstens ${MB} MB.` : '';
-  zeigeFotos();
-};
-const zeigeFotos = () => {
-  const ablage = new DataTransfer(); fotos.forEach(f => ablage.items.add(f)); auswahl.files = ablage.files;
-  $$('.fotos img').forEach(b => URL.revokeObjectURL(b.src));
-  $('.fotos').replaceChildren(...fotos.map((f, i) => {
-    const li = document.createElement('li'), weg = Object.assign(document.createElement('button'), { type: 'button' });
-    weg.setAttribute('aria-label', `Foto ${i + 1} entfernen`);
-    weg.addEventListener('click', () => { fotos.splice(i, 1); $('#e-fotos').textContent = ''; zeigeFotos(); auswahl.focus(); });
-    li.append(Object.assign(new Image(), { src: URL.createObjectURL(f), alt: f.name }), weg); return li;
-  }));
-};
-auswahl.addEventListener('change', () => nimm(auswahl.files));
-['dragover', 'dragleave', 'drop'].forEach(t => $('.datei').addEventListener(t, e => {
-  e.preventDefault(); $('.datei').classList.toggle('drueber', t === 'dragover');
-  if (t === 'drop') nimm(e.dataTransfer.files);
-}));
-
-const PRUEFEN = {
-  name: v => v.length > 1 ? '' : 'Bitte tragen Sie Ihren Namen ein.',
-  kontakt: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || (/^[0-9 +()\/-]+$/.test(v) && v.replace(/\D/g, '').length > 5) ? '' : 'Bitte tragen Sie eine Telefonnummer oder E-Mail-Adresse ein.',
-};
-const felder = Object.keys(PRUEFEN).map(n => form.elements[n]);
-const falsch = f => { const text = PRUEFEN[f.name](f.value.trim()); f.setAttribute('aria-invalid', !!text); $(`#e-${f.name}`).textContent = text; return !!text; };
-felder.forEach(f => {
-  f.addEventListener('blur', () => f.value && falsch(f));
-  f.addEventListener('input', () => f.getAttribute('aria-invalid') === 'true' && falsch(f));
-});
-form.addEventListener('submit', e => {
-  e.preventDefault();
-  const fehler = felder.filter(falsch);
-  if (!haken.some(k => k.checked)) { $('#e-leistung').textContent = 'Bitte wählen Sie etwas aus, auch „Weiß ich noch nicht“ geht.'; fehler.unshift(feld); }
-  if (fehler.length) { fehler[0].focus(); return; }
-  const danke = Object.assign(document.createElement('div'), { className: 'danke', tabIndex: -1, innerHTML: '<h3>Danke für Ihre Anfrage</h3><p>Demo: Es wurde noch nichts verschickt. Auf der fertigen Seite gehen Ihre Angaben und Fotos an HC-Autokosmetik.</p>' });
-  form.replaceChildren(danke); danke.focus();
-});
 
 // Leistungsliste: am Computer immer offen, am Handy zugeklappt
 const schmal = matchMedia('(max-width: 860px)'), listen = $$('.spalten details');
