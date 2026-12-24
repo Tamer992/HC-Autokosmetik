@@ -17,6 +17,7 @@ const server = http.createServer((q, a) => {
 }).listen(0, '127.0.0.1'); await new Promise(r => server.once('listening', r));
 const basis = `http://127.0.0.1:${server.address().port}/HC-Autokosmetik/`;
 const SEITEN = JSON.parse(fs.readFileSync(path.join(wurzel, 'werkzeug/seiten.json'), 'utf8')), OHNE = ['impressum/', 'datenschutz/', '404.html'];
+delete SEITEN['']; // Startseite prüft pruefen.mjs
 
 // Alle Links aller Seiten: Datei vorhanden, Anker vorhanden, jede Seite ist verlinkt
 const verlinkt = new Set(), inhalte = new Map(), lies = f => { if (!inhalte.has(f)) inhalte.set(f, fs.readFileSync(f, 'utf8')); return inhalte.get(f); };

@@ -102,6 +102,15 @@ def formularwert(name):
     if x in (LANG.get(y, y) for y in L["Felgenveredelung"]): return "Teile" if "Motorrad" in x or "Kleinteile" in x else "Veredelung"
     return "Felgen"
 bereich = lambda p: next(k for k in L if p.startswith(ZIEL["Übersicht " + k]))
+# Fokus-Keyword für Rank Math zuerst, danach vier einzelne Wörter. Die übrigen Seiten haben sie in texte/ (Feld worte)
+KEYWORDS = {"": "Autokosmetik, Felgenaufbereitung, Fahrzeugaufbereitung, Ludwigshafen, Felgenveredelung",
+ "felgenaufbereitung/": "Felgenaufbereitung, Ludwigshafen, Felgen, Bordsteinschaden, Kratzer",
+ "felgenaufbereitung/cnc-glanzdrehen/": "Glanzdrehen, CNC, Felgen, Ludwigshafen, Aluminiumfelgen",
+ "felgenaufbereitung/mannheim/": "Felgenaufbereitung, Mannheim, Felgen, Abholung, Bordsteinschaden",
+ "felgenveredelung/": "Felgenveredelung, Felgenfarbe, Chromoptik, Bronze, Oberfläche",
+ "fahrzeugaufbereitung/": "Fahrzeugaufbereitung, Autoaufbereitung, Lack, Innenraum, Scheiben",
+ "ueber-uns/": "Autokosmetik, Werkstatt, Oppau, Lack, Felgen", "kontakt/": "Kontakt, Anfahrt, Oppau, Termin, WhatsApp"}
+KEYWORDS = {k: v.split(", ") for k, v in KEYWORDS.items()} | {p: s["worte"].split(", ") for p, s in TEXTE.items()}
 INHALT, FORMULAR = {}, {"ueber-uns/": "", "kontakt/": "", "felgenveredelung/": "Veredelung", "fahrzeugaufbereitung/": "Ganzes Auto"}
 for nr, (p, s) in enumerate(TEXTE.items()):
     FORMULAR[p] = formularwert(s["name"]); INHALT[p] = SB.baue(s, nr, ziel, FORMULAR[p], WA)
@@ -166,5 +175,5 @@ for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     s = re.sub(r'(href|src)="(?=(?:bilder|css|js|schrift|felgenaufbereitung|felgenveredelung|fahrzeugaufbereitung|ueber-uns|kontakt|impressum|datenschutz)/)', rf'\1="{hoch}', s); s = re.sub(r'(srcset="|webp \d+w, )bilder/', rf'\1{hoch}bilder/', s); s = re.sub(r'href="\./(?=[#"])', f'href="{hoch}', s)
     datei = W.parent / (pfad if pfad == "404.html" else pfad + "index.html"); datei.parent.mkdir(parents=True, exist_ok=True); datei.write_text(s, encoding="utf8", newline="\n")
 assert not fehler, "\n" + "\n".join(fehler)
-(W / "seiten.json").write_text(json.dumps({p: {"anliegen": s[4], "leistung": FORMULAR.get(p, "Felgen"), "weg": len(s[3]) + 1, "raster": p not in EINFACH} for p, s in SEITEN.items()}, ensure_ascii=False, indent=1), encoding="utf8", newline="\n")
+(W / "seiten.json").write_text(json.dumps({p: {"anliegen": s[4], "leistung": FORMULAR.get(p, "Felgen"), "weg": len(s[3]) + 1, "raster": p not in EINFACH, "worte": KEYWORDS.get(p, [])} for p, s in SEITEN.items()} | {"": {"worte": KEYWORDS[""]}}, ensure_ascii=False, indent=1), encoding="utf8", newline="\n")
 print("Startseite und", len(SEITEN), "Unterseiten gebaut", f"| größte Ähnlichkeit {SB.aehnlich(TEXTE):.1%}")
