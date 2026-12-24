@@ -6,7 +6,7 @@ worte Pulverbeschichtung, Frankenthal, Winterfelgen, Anhängerfelgen, Korrosions
 h1 Felgen-Pulverbeschichtung für *Frankenthal*: Zähe Farbe für harte Arbeit
 aufbau start_schraeg rolle platten ortsliste gebiet_karte warum_mitte nutzen_kosten fragen_spalte
 start 30474839 | Dunkle Felge an einem hellen Auto | 55% 50%
-rolle schaden chrom schwarz
+rolle stumpf chrom schwarz
 platten rost
 ## Einleitung
 Manche Räder müssen nicht glänzen, sie müssen halten. Am Anhänger, am Motorrad oder im Winterdienst zählt eine Schicht, die Salz und Steine wegsteckt. Pulver kann das gut. Für Räder aus Frankenthal klären wir in Oppau, wo es passt und wo Lack die bessere Wahl ist.

@@ -4,7 +4,8 @@ titel Fahrzeugaufbereitung Speyer: Echter Werterhalt, 5 Schritte
 text Ihr Auto soll noch viele Jahre halten? Fahrzeugaufbereitung für Speyer, die Lack, Leder und Dichtungen schützt. Besichtigung und Arbeit in Oppau.
 worte Fahrzeugaufbereitung, Speyer, Werterhalt, Lederpflege, Lackschutz
 h1 Fahrzeugaufbereitung für *Speyer*: Für Autos, die bleiben sollen
-aufbau start_rund weg dreispalt ortsliste kosten_warum gebiet_foto fenster fragen_spalte
+aufbau start_rund seitenbild dreispalt ortsliste kosten_warum gebiet_foto fenster fragen_spalte
+schritt 18262223 | Offener Klassiker mit braunen Ledersitzen | 50% 70%
 start 29811111 | Klassiker mit Blick auf Lenkrad und Armaturen | 50% 50%
 bild 28355523 | Ledersitz und Seitenfenster in einem älteren Auto | 50% 60%
 ortsfoto 38696264 | Dom zu Speyer von der Chorseite
@@ -60,7 +61,8 @@ titel Fahrzeugaufbereitung Worms: 5 klare Schritte nach dem Winter
 text Salz raus, Glanz rein: Fahrzeugaufbereitung für Worms nach der kalten Jahreszeit. Teppiche, Radkästen, Lack und Scheiben in einem Termin in Oppau.
 worte Fahrzeugaufbereitung, Worms, Frühjahrsputz, Salzränder, Unterboden
 h1 Fahrzeugaufbereitung für *Worms*: Frühjahrsputz fürs ganze Auto
-aufbau start_karte drei warum_gebiet weg ortsliste versetzt zettel fragen_karten
+aufbau start_karte drei warum_gebiet seitenbild ortsliste versetzt zettel fragen_karten
+schritt 15469368 | Scheinwerfer unter Schaum | 50% 50%
 start 4870737 | Autospiegel und Scheibe unter Schaum bei der Handwäsche | 50% 56%
 drei 8886311 770536 6873177
 breit 37112139 | Eingeschäumtes Auto mit Rad | 50% 60%
@@ -113,7 +115,8 @@ titel Fahrzeugaufbereitung Viernheim: 5 Schritte zum neuen Gefühl
 text Gerade einen Gebrauchten gekauft? Fahrzeugaufbereitung für Viernheim entfernt Spuren des Vorbesitzers aus Sitzen, Lüftung und Lack. In Oppau.
 worte Fahrzeugaufbereitung, Viernheim, Gebrauchtwagen, Innenraumreinigung, Vorbesitzer
 h1 Fahrzeugaufbereitung für *Viernheim*: Ihr Gebrauchter fängt neu an
-aufbau start_breit schraeg warum_mitte gebiet_karte weg ortsliste nutzen_kosten fragen_zwei
+aufbau start_breit schraeg warum_mitte gebiet_karte breitbild ortsliste nutzen_kosten fragen_zwei
+schritt 27692895 | Cockpit mit Lenkrad und hellen Türen | 50% 45%
 start 5111946 | Lenkrad und Armaturen in weichem Licht | 60% 45%
 bild 4956900 | Cockpit und Stoffsitz eines Kleinwagens | 45% 50%
 ## Einleitung
@@ -167,7 +170,8 @@ titel Fahrzeugaufbereitung Bad Dürkheim: Cabrio, 5 klare Schritte
 text Verdeck, Leder, Lack: Fahrzeugaufbereitung für Cabrios und Sonntagsautos aus Bad Dürkheim. Vor der Saison oder vor der Winterpause, in Oppau.
 worte Fahrzeugaufbereitung, Dürkheim, Cabrio, Verdeckpflege, Lederpflege
 h1 Fahrzeugaufbereitung für *Bad Dürkheim*: Pflege für offene Autos
-aufbau start_rahmen halb weg fenster warum_mitte rotband ortsliste gebiet_karte fragen_linien
+aufbau start_rahmen halb breitbild fenster warum_mitte rotband ortsliste gebiet_karte fragen_linien
+schritt 8673507 | Offenes Cabrio mit roten Ledersitzen von oben | 50% 55%
 start 37519371 | Blick über die Dächer von Bad Dürkheim | 50% 50%
 bild 10316820 | Braune Ledersitze in einem Sportwagen | 40% 50%
 breit 7343052 | Ledersitz mit gelber Ziernaht | 50% 50%

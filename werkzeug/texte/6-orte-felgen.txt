@@ -5,8 +5,8 @@ text Werkstatt im Stadtteil Oppau: Felgenaufbereitung für Ludwigshafen, vom Bor
 worte Felgenaufbereitung, Ludwigshafen, Bordsteinschaden, Felgenreparatur, Felgenlackierung
 h1 Felgenaufbereitung in *Ludwigshafen*: Ihre Werkstatt im Norden der Stadt
 aufbau start_weg rolle treppe rotband ortsliste regler doppel fragen_spalte
-rolle schaden schwarz glanzgedreht
-regler schaden schwarz
+rolle stumpf schwarz glanzgedreht
+regler stumpf schwarz
 ## Einleitung
 Unsere Werkstatt steht im Nordring 48 in Oppau. Wer in Ludwigshafen wohnt oder arbeitet, zeigt uns die beschädigte Felge direkt am Auto. Sie bekommen eine Einschätzung am Rad, einen Vorschlag für den Ablauf und einen Termin für ein Rad oder den ganzen Satz.
 ## Beschreibung | Vom Bordstein bis zum *neuen Lack*
@@ -59,7 +59,7 @@ h1 Felgenaufbereitung für *Frankenthal*, passend zum nächsten Radwechsel
 aufbau start_mitte rund regler warum rotband radbogen ortsliste zeile fragen_linien
 start 17785018 | Rad mit Regentropfen an einem dunklen Auto | 50% 78%
 bild 770536 | Verschmutztes Rad mit eingebranntem Staub | 34% 60%
-regler schaden glanzgedreht
+regler stumpf glanzgedreht
 nabe schwarz
 ## Einleitung
 Nach dem Radwechsel liegen vier Felgen im Keller, und zum ersten Mal sieht man sie bei Licht: Kratzer, Rostpunkte, stumpfer Lack. Das ist der beste Moment für eine Aufbereitung. Ihr Auto fährt auf dem anderen Satz weiter, während wir in Oppau arbeiten.
@@ -113,8 +113,8 @@ h1 Felgenaufbereitung für *Mutterstadt*: Wenn Autobahn Spuren hinterlässt
 aufbau start_streifen strasse bogen kosten_warum regler ortsliste gebiet_karte fragen_karten
 start 17192357 | Graue Felge auf nassem Asphalt | 50% 50%
 bilder 17192357 13870797 9258991 31968465 4056596
-bogen schaden
-regler schaden schwarz
+bogen bronze
+regler stumpf schwarz
 ## Einleitung
 Mutterstadt liegt zwischen A61 und A65, und viele hier fahren jeden Tag Autobahn. Kleine Steine schlagen Punkte in den Felgenlack, dazu kommt Bremsstaub in Mengen. Wir nehmen die beschädigte Schicht ab und bauen den Lack in unserer Werkstatt neu auf.
 ## Beschreibung | Viele kleine Punkte statt *ein großer Kratzer*

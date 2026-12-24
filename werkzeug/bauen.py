@@ -145,9 +145,12 @@ def einmal(muster, neu, text):
 stueck = lambda von, bis: t[t.index(von):t.index(bis, t.index(von))]
 halle, google = stueck('<figure class="halle">', "</figure>") + "</figure>", stueck('<div class="rand google">', "</section>")
 zweifotos = f"""<div class="zwei"><p><b>Diese zwei Fotos reichen</b></p>
-    <figure><img loading="lazy" src="bilder/felge-schaden.webp" width="955" height="955" alt="Beispiel: ganze Felge gerade von vorn fotografiert"><figcaption>Das ganze Rad von vorn</figcaption></figure>
-    <figure><i role="img" aria-label="Beispiel: Schaden am Felgenrand aus der Nähe"></i><figcaption>Der Schaden aus der Nähe</figcaption></figure>
+    <figure>{SB.stelle(18371969, "Beispiel: ganzes Rad mit gelber Felge", 50, 48)}<figcaption>Das ganze Rad</figcaption></figure>
+    <figure>{SB.stelle(18371970, "Beispiel: abgeplatzter Lack an derselben Felge", 72, 66, 1.9)}<figcaption>Der Schaden aus der Nähe</figcaption></figure>
     <a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{WA}Fotos per WhatsApp schicken</a></div>"""
+vierfotos = "".join(f"<figure>{SB.stelle(n, 'Beispielfoto für den Kontakt: ' + alt, *l)}<figcaption>{x}</figcaption></figure>" for n, alt, x, *l in (
+    (9120441, "silbernes Auto von der Seite", "Das Auto von der Seite", 100, 100), (9120440, "vordere Ecke desselben Autos", "Die Stelle am Lack", 55, 58, 1.5),
+    (18371969, "ganzes Rad mit gelber Felge", "Das ganze Rad", 50, 48), (18371970, "abgeplatzter Lack an derselben Felge", "Der Schaden aus der Nähe", 72, 66, 1.9)))
 SPALTENBILD = {"Felgenaufbereitung": (5661690, "Dunkle Felgen im Regal"), "Felgenveredelung": (36202185, "Felgen in verschiedenen Farben an einer Wand"), "Fahrzeugaufbereitung": (32692329, "Grüner Metalliclack im Streiflicht")}
 def ortsindex(o, pfad, bilder=True):
     wort = KEYWORDS[pfad][0]; hier = "" if pfad in FEST.values() else bereich(pfad)
@@ -205,7 +208,7 @@ for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     kontakt = "" if pfad in OHNE_FORMULAR else einmal(r"<h2>.*?</h2>\s*<p>.*?</p>", f'<h2>{frage}</h2>\n    <p data-teil="Kontaktaufforderung">{satz}</p>', kontakt)
     inhalt = INHALT.get(pfad) or (W / "seiten" / f"{datei}.html").read_text(encoding="utf8")
     krumen = "".join(f'<li><a {ziel(w if i else "Übersicht " + w)}>{w}</a></li>' if i < len(weg) - 1 else f'<li aria-current="page">{w}</li>' for i, w in enumerate(weg))
-    for k, v in {"{{RUNDGANG}}": rundgang, "{{WEG}}": f'<nav class="krumen" aria-label="Pfad"><ol><li><a href="./">Startseite</a></li>{krumen}</ol></nav>', "{{HALLE}}": halle, "{{GOOGLE}}": google, "{{ZWEIFOTOS}}": zweifotos, "{{WA}}": WA, "{{KARTE}}": SB.karte(ORTE, True)}.items(): inhalt = inhalt.replace(k, v)
+    for k, v in {"{{RUNDGANG}}": rundgang, "{{VIERFOTOS}}": vierfotos, "{{WEG}}": f'<nav class="krumen" aria-label="Pfad"><ol><li><a href="./">Startseite</a></li>{krumen}</ol></nav>', "{{HALLE}}": halle, "{{GOOGLE}}": google, "{{ZWEIFOTOS}}": zweifotos, "{{WA}}": WA, "{{KARTE}}": SB.karte(ORTE, True)}.items(): inhalt = inhalt.replace(k, v)
     inhalt = re.sub(r"\{\{ORTSLISTE:(.*?)\}\}", lambda m: ortsindex(m[1], pfad, False), inhalt)
     inhalt = re.sub(r"\{\{INDEX:(.*?)\}\}", lambda m: ortsindex(m[1], pfad), inhalt)
     inhalt = re.sub(r"\{\{ORTSLINKS:(.+?)\}\}", lambda m: "".join(f'<a {ziel(m[1] + " " + o)} aria-label="{m[1]} {o}">{o}</a>' for o in ORTSSEITEN[m[1]]), inhalt)

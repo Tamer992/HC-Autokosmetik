@@ -3,7 +3,7 @@ titel Felgenaufbereitung: In 5 Schritten zum neuen Glanz | HC
 text Vom stumpfen Rad zur sauberen Fläche: Was zur Felgenaufbereitung gehört, wie sie abläuft, was den Preis bestimmt und wo die Grenzen liegen.
 worte Felgenaufbereitung, Felgenlackierung, Felgenreparatur, Alufelgen, Felgen
 h1 Felgenaufbereitung: Ihre Räder *sauber, glatt* und neu lackiert
-motiv schieber schaden chrom
+motiv schieber stumpf chrom
 objekt 17192357 | Silberne Felge mit vielen schmalen Speichen | 56 90, 40 37, 54 51, 77 44
 nah 30474839 | Dunkle Felge mit feinen Speichen aus der Nähe | 50% 45%
 bilder 37112139 3894037 8986102 5661690 17207531
@@ -59,13 +59,13 @@ titel Felgeninstandsetzung: Klare Diagnose in 5 Schritten | HC
 text Felgeninstandsetzung bei Kerben, Kratzern und Lackschäden: So prüfen wir Ihr Rad, was sich instand setzen lässt und wann ein neues die Antwort ist.
 worte Felgeninstandsetzung, Felgenreparatur, Felgenschaden, Instandsetzung, Felgen
 h1 Felgeninstandsetzung, wenn ein Rad *mehrere Schäden* hat
-motiv schieber schaden glanzgedreht
+motiv schieber stumpf glanzgedreht
 objekt 8712281 | Silberne Felge mit breiten, kantigen Speichen | 49 94, 30 34, 51 51, 73 62
 nah 17192357 | Speichen einer silbernen Felge im Streiflicht | 50% 55%
 bilder 770536 34357287 28293775 41253512 17192357
 aufbau start_links pfeiler mosaik kosten_fotos regler zeile warum fragen_zwei
 start 17192357 | Speichen einer silbernen Felge im Streiflicht | 50% 55%
-regler schaden glanzgedreht
+regler stumpf glanzgedreht
 ## Einleitung
 Eine Kerbe am Rand, zwei Kratzer auf der Speiche, dazu Lack, der sich an der Nabe löst: Viele Räder kommen mit mehr als einem Problem zu uns. Wir nehmen das ganze Rad auf und bringen es in einem Auftrag in Ordnung.
 ## Beschreibung | Erst die Diagnose, dann die *Reparatur*
@@ -116,14 +116,13 @@ titel Bordsteinschaden: Direkte Reparatur in 5 Schritten | HC
 text Bordsteinschaden nach dem Einparken? Was am Felgenrand passiert ist, was wir reparieren dürfen und wie die Kante wieder glatt wird.
 worte Bordsteinschaden, Felgenrand, Felgenhorn, Felgenreparatur, Bordsteinkratzer
 h1 Bordsteinschaden an der Felge: *Die Kante* wird wieder glatt
-motiv schieber schaden glanzgedreht 40 104 3
-objekt 30474839 | Dunkle Felge mit schmalem Rand | 21 72, 27 42, 67 78, 56 50
+motiv schieber stumpf glanzgedreht
+objekt 364305 | Benutzte Felge mit abgeriebenem Rand und kleinen Abplatzern | 30 45, 45 28, 20 70, 55 62 | 100% 50%
 nah 37112139 | Eingeschäumtes Rad an einem hellen Auto | 50% 62%
 bilder 17192357 28293775 17207531 5661690 30474839
-aufbau start_kante szenen mass kante regler doppel fragen_spalte
+aufbau start_kante pfeiler mass kante regler doppel fragen_spalte
 start 35088426 | Rand einer Aluminiumfelge aus der Nähe | 50% 66%
-lupen 47 85 3 | 24 82 3 | 80 66 3 | 67 18 3.1
-regler schaden glanzgedreht
+regler stumpf glanzgedreht
 ## Einleitung
 Ein kurzes Schleifen beim Einparken, und der Felgenrand ist rau. Bordsteinschäden sehen schlimm aus, sitzen aber oft nur an der äußeren Kante. Genau dort lässt sich gut arbeiten. Wir schleifen, füllen und lackieren die Stelle neu.
 ## Beschreibung | Was der Bordstein *hinterlässt*
@@ -174,13 +173,14 @@ titel Felgenkratzer entfernen: Der klare Weg in 5 Schritten
 text Felgenkratzer auf der Speiche lassen sich gut behandeln, solange sie flach sind. So testen Sie die Tiefe selbst und so entfernen wir die Spur.
 worte Felgenkratzer, Kratzer, Felgenlack, Felgenpolitur, Lackstift
 h1 Felgenkratzer entfernen, bevor *Wasser und Salz* hineinkriechen
-motiv schieber schaden chrom 9 41 2.5
+motiv schieber stumpf chrom
 objekt 17207531 | Schwarz glänzende Felge mit schlanken Speichen | 66 27, 80 47, 38 68, 50 49
 nah 5661690 | Dunkle Felgen in einem Regal | 60% 40%
 bilder 28293775 17207531 3894037 30474839 8712281
-aufbau start_breit rillen regler weg kosten_warum zeile fragen_karten
+aufbau start_breit rillen regler seitenbild kosten_warum zeile fragen_karten
+schritt 41081738 | Helle Felge mit poliertem Rand | 50% 62%
 start 17207531 | Schwarz glänzende Felge mit schlanken Speichen | 50% 45%
-regler schaden chrom 9 41 2.5
+regler stumpf chrom
 ## Einleitung
 Ein Kratzer auf der Speiche fängt das Licht und zieht jeden Blick auf sich. Oft sitzt er nur im Klarlack. Wir finden heraus, wie tief er geht, schleifen die Stelle fein an und bauen die Schicht wieder auf.
 ## Beschreibung | Der Fingernagel verrät die *Tiefe*
@@ -232,12 +232,12 @@ text Felgen entlacken bei Blasen, Abplatzern und mehreren Farbschichten: Wann es
 worte Entlacken, Felgenentlackung, Lackschichten, Abbeizen, Neulackierung
 h1 Felgen entlacken: *Alte Schichten* runter, neue Farbe drauf
 motiv schieber schwarz glanzgedreht
-objekt 5684803 | Blau lackiertes Metall, von dem der Lack abplatzt | 41 17, 76 21, 40 76, 86 50
-nah 27866004 | Gelber Lack, der sich an einer Metallkante löst | 50% 50%
-bilder 5684803 17207531 21050460 8986102 8712281
-flaechen 4573308 27866004 5684803 17207531
+objekt 6194275 | Alte Stahlfelge, von der heller Lack abplatzt | 50 50, 40 60, 60 60, 50 70
+nah 364305 | Benutzte Felge mit abgeplatzter Farbe an der Nabe | 100% 60%
+bilder 19793975 17207531 4573308 8986102 8712281
+flaechen 4573308 23877465 6194275:50%:88% 19857030
 aufbau start_kante quadrate platten paar rotband warum_gebiet fragen_linien
-start 5684803 | Blau lackiertes Metall, von dem der Lack abplatzt | 50% 45%
+start 19793975 | Stapel alter Felgen mit Rost und stumpfem Lack | 50% 60%
 bild 17207531 | Schwarz glänzende Felge | 50% 45%
 platten ab
 ## Einleitung
@@ -296,7 +296,8 @@ motiv karte
 objekt 34357287 | Abmontierte Räder in einer Garage | 62 30, 24 48, 20 90, 48 57
 nah 36202185 | Felgen in verschiedenen Farben an einer dunklen Wand | 50% 40%
 bilder 37002235 15392185 5661690 17192357 16023877
-aufbau start_rahmen weg fenster pfeiler zettel warum_mitte gebiet_karte fragen_karten
+aufbau start_rahmen seitenbild fenster pfeiler zettel warum_mitte gebiet_karte fragen_karten
+schritt 34357281 | Rad auf einem Reifenstapel vor einem Garagentor | 50% 45%
 start 34357287 | Abmontierte Räder, aufeinandergestapelt | 50% 58%
 bild 5661690 | Dunkle Felgen in einem Regal | 60% 40%
 ## Einleitung

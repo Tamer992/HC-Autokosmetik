@@ -42,18 +42,6 @@ def start_spalte(c):
 </section>'''
 
 # --- Beschreibung ---
-def szenen(c):
-    """Je Punkt ein Ausschnitt aus der beschädigten Felge, zwei versetzte Spalten"""
-    teile = "\n    ".join(f"<li>{lupe('bilder/felge-schaden.webp', f'{c.wort}, Beispieldarstellung: {x}', *lage.split())}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>" for (_, x, y), lage in zip(c.punkte("Beschreibung"), c.feld("lupen"), strict=True))
-    return f'''<section class="m-szenen hell"><div class="rand" data-teil="Beschreibung">
-  <div>{c.h2("Beschreibung", "Die Leistung")}
-    {c.absaetze("Beschreibung")}</div>
-  <ul>
-    {teile}
-  </ul>
-  <p class="bildhinweis">Beispieldarstellungen</p>
-</div></section>'''
-
 def lichtspiel(c):
     """Vier hohe Ausschnitte derselben Felge, unterschiedlich lang"""
     ton = c.feld("start")[0]
@@ -99,7 +87,7 @@ def schichtrad(c):
     ton = c.feld("start")[0]; teile = "\n    ".join(f"<li><h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>" for _, x, y in c.punkte("Ablauf"))
     return f'''<section class="m-rad"><div class="rand">
   {c.h2("Ablauf", "Ablauf")}
-  <figure><img loading="lazy" src="bilder/felge-schaden.webp" width="955" height="955" alt="Beispieldarstellung: Felge vor der Beschichtung"><img loading="lazy" src="bilder/felge-chrom.webp" width="955" height="955" alt="Beispieldarstellung: Metallton als Untergrund"><img loading="lazy" src="bilder/felge-{ton}.webp" width="955" height="955" alt="Beispieldarstellung: Farbe auf dem Metallton"><img loading="lazy" src="bilder/felge-{ton}.webp" width="955" height="955" alt="Beispieldarstellung: Farbe unter Klarlack"><figcaption>Beispieldarstellung</figcaption></figure>
+  <figure><img loading="lazy" src="bilder/felge-stumpf.webp" width="955" height="955" alt="Beispieldarstellung: Felge vor der Beschichtung"><img loading="lazy" src="bilder/felge-chrom.webp" width="955" height="955" alt="Beispieldarstellung: Metallton als Untergrund"><img loading="lazy" src="bilder/felge-{ton}.webp" width="955" height="955" alt="Beispieldarstellung: Farbe auf dem Metallton"><img loading="lazy" src="bilder/felge-{ton}.webp" width="955" height="955" alt="Beispieldarstellung: Farbe unter Klarlack"><figcaption>Beispieldarstellung</figcaption></figure>
   <ol data-teil="Ablauf">
     {teile}
   </ol>
@@ -229,7 +217,7 @@ def _liste(c, teil): return "\n    ".join(f"<li>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{
 _route = lambda c: f"""
     <p class="knoepfe"><a class="knopf gross linie" href="{RIND.format(c.ort.replace(" ", "+"))}" target="_blank" rel="noopener">Route ab {c.ort} öffnen</a></p>""" if c.ort else ""
 def _fotoliste(c, teil, breite):
-    lage = lambda n: f' style="object-position:{n.split(":")[1]} 50%"' if ":" in n else ""  # 7343052:100% zeigt den rechten Bildrand
+    lage = lambda n: f' style="object-position:{" ".join((n.split(":") + ["50%"])[1:3])}"' if ":" in n else ""  # 7343052:100% zeigt den rechten Bildrand, 6194275:50%:90% den unteren
     p = c.punkte(teil); return "\n    ".join(f'<li><img loading="lazy" src="{c.foto(n.split(":")[0], breite)}"{lage(n)} alt=""><div>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></div></li>' for n, (w, x, y) in zip((teil == "Beschreibung" and c.s.get("flaechen") or c.s["bilder"]).split(), p))
 def _bild(c, feld, breite, hoehe):
     n, alt, lage = c.feld(feld); return f'<img loading="lazy" src="{c.foto(n, breite)}" width="{breite}" height="{hoehe}" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}">'
@@ -237,8 +225,8 @@ def _start(c, breite, hoehe):
     n, alt, lage = c.feld("start"); q = f'src="{c.foto(n, breite)}" srcset="{c.foto(n, 900)} 900w, {c.foto(n, breite)} {breite}w" sizes="100vw"' if n.isdigit() else f'src="{n}"'
     return f'<img {q} width="{breite}" height="{hoehe}" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}" fetchpriority="high">'
 def _marken(c):
-    n, alt, punkte = c.feld("objekt"); b = "".join(f'<b style="left:{x.split()[0]}%;top:{x.split()[1]}%">{k}</b>' for k, x in enumerate(punkte.split(","), 1))
-    return f'<figure class="m-marken"><img loading="lazy" src="{c.foto(n, 1100)}" width="1100" height="1375" alt="{c.wort}, Beispielbild: {alt}">{b}<figcaption>Beispielbild</figcaption></figure>'
+    n, alt, punkte, *lage = c.feld("objekt"); b = "".join(f'<b style="left:{x.split()[0]}%;top:{x.split()[1]}%">{k}</b>' for k, x in enumerate(punkte.split(","), 1))
+    return f'<figure class="m-marken"><img loading="lazy" src="{c.foto(n, 1100)}" width="1100" height="1375" alt="{c.wort}, Beispielbild: {alt}"{f' style="object-position:{lage[0]}"' if lage else ""}>{b}<figcaption>Beispielbild</figcaption></figure>'
 _kopf = lambda c, teil, dach: f'<div class="m-kopf"><div>{c.h2(teil, dach)}</div>\n    <div>{c.absaetze(teil)}</div></div>'
 
 # --- Weitere Startbereiche ---
@@ -358,20 +346,21 @@ def tropfen(c):
     {_liste(c, "Beschreibung")}
   </ul>
 </div></section>'''
-def _welle(c, teil, dach, klasse):
-    p = c.punkte(teil); n = len(p); b = 1000 / n; d = f"M0 60C{b * .2:.0f} 60 {b * .25:.0f} 20 {b / 2:.0f} 20" + "".join(f"S{b * (k + .2):.0f} {100 if k % 2 else 20} {b * (k + .5):.0f} {100 if k % 2 else 20}" for k in range(1, n)) + f"S{1000 - b * .1:.0f} 60 1000 60"
-    kopf = f'<div class="m-kopf"><div>{c.h2(teil, dach)}</div></div>' if teil == "Ablauf" else _kopf(c, teil, dach)
-    return f'''<section class="m-welle n{n} {klasse} m-raum"><div class="rand" data-teil="{teil}">
-  {kopf}
-  <div class="schiene"><svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path d="{d}"/></svg>
-  <ol>
-    {_liste(c, teil)}
+# --- Weitere Abläufe (fünf Schritte) ---
+def _schritte(c, klasse, breite, hoehe):
+    return f'''<section class="m-schritte {klasse} m-weiss m-raum"><div class="rand">
+  <figure>{_bild(c, "schritt", breite, hoehe)}<figcaption>Beispielbild</figcaption></figure>
+  <div class="feld"><div>{c.h2("Ablauf", "Ablauf")}</div>
+  <ol data-teil="Ablauf">
+    {_liste(c, "Ablauf")}
   </ol></div>
 </div></section>'''
-luftweg = lambda c: _welle(c, "Beschreibung", "Die Leistung", "hell")
-
-# --- Weitere Abläufe (fünf Schritte) ---
-weg = lambda c: _welle(c, "Ablauf", "Ablauf", "m-weiss")
+def seitenbild(c):
+    """Hohes Foto auf einer Seite, daneben Überschrift und fünf Schritte in zwei Spalten"""
+    return _schritte(c, "seite", 1000, 1400)
+def breitbild(c):
+    """Breites Foto oben, darunter Überschrift und fünf Schritte in drei Spalten"""
+    return _schritte(c, "breit", 1900, 760)
 def _ablauf(c, klasse, liste, hinweis=""): return f'''<section class="{klasse}"><div class="rand">
   <div class="m-kopf"><div>{c.h2("Ablauf", "Ablauf")}</div></div>
   <ol data-teil="Ablauf">
@@ -466,8 +455,8 @@ def start_farben(c):
   <div class="reihe">{raeder}</div>
 </section>'''
 def rolle(c):
-    """Drei Absätze, über jedem steht das Rad einen Schritt weiter: beschädigt, neu lackiert, fertig"""
-    raeder = "".join(f'<img loading="lazy" src="bilder/felge-{t}.webp" width="955" height="955" alt="{f"{c.wort}, Beispieldarstellung: Rad mit Schaden, neu lackiert und fertig" if not k else ""}">' for k, t in enumerate(c.s["rolle"].split()))
+    """Drei Absätze, über jedem steht das Rad einen Schritt weiter: matt, neu lackiert, fertig"""
+    raeder = "".join(f'<img loading="lazy" src="bilder/felge-{t}.webp" width="955" height="955" alt="{f"{c.wort}, Beispieldarstellung: matte Felge, neu lackiert und fertig" if not k else ""}">' for k, t in enumerate(c.s["rolle"].split()))
     return f'''<section class="m-rolle m-weiss m-raum"><div class="rand">
   <div class="m-kopf"><div>{c.h2("Beschreibung", "Beschreibung")}</div></div>
   <div class="schiene">{raeder}</div>
@@ -543,8 +532,8 @@ def gebiet_foto(c):
 
 # --- Zusammenbau ---
 GRUND = {k: g for g, namen in {"dunkel": "schichtrad schnitt tiefe regler farbkosten mass gebiet_karte kreuz streifen lackbild linien tropfen filmband mosaik platten kosten_foto zettel fenster warum_gebiet halb dreispalt radbogen",
-    "hell": "szenen lichtspiel kante pendel kosten_fotos ortsliste pfeiler rillen luftweg treppe stapel paar warum_mitte gebiet_hell fragen_spalte fragen_zwei fragen_linien fragen_karten rund strasse",
-    "weiss": "lesetext geteilt versetzt nutzen_kosten doppel zeile quadrate weg band toenung rolle drei gebiet_foto schraeg leitsatz bogen", "rot": "spalten rotband", "halb": "kosten_warum", "schwarz": "warum"}.items() for k in namen.split()}
+    "hell": "lichtspiel kante pendel kosten_fotos ortsliste pfeiler rillen treppe stapel paar warum_mitte gebiet_hell fragen_spalte fragen_zwei fragen_linien fragen_karten rund strasse",
+    "weiss": "lesetext geteilt versetzt nutzen_kosten doppel zeile quadrate seitenbild breitbild band toenung rolle drei gebiet_foto schraeg leitsatz bogen", "rot": "spalten rotband", "halb": "kosten_warum", "schwarz": "warum"}.items() for k in namen.split()}
 START = [n for n in globals() if n.startswith("start_")]
 
 def baue(c):

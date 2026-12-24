@@ -122,7 +122,8 @@ motiv 14786437 | Sportsitz mit blauem Stoffmuster | 50% 45%
 objekt 11790383 | Schwarzer Sitz mit rotem Gurt | 55 70, 22 30, 6 90, 75 20
 nah 41063022 | Sitz mit kariertem Stoff in der Mitte | 50% 62%
 bilder 11790383 17632031 17791133 17079839 35449175
-aufbau start_mitte weg kreuz band kosten_warum zeile fragen_linien
+aufbau start_mitte breitbild kreuz band kosten_warum zeile fragen_linien
+schritt 17079839 | Stoffsitze eines Kleinwagens bei offener Tür | 50% 62%
 ## Einleitung
 Der Becher kippt, die Kurve kommt zu schnell, und schon ist der Fleck im Polster. Was oben trocken aussieht, sitzt darunter im Schaumstoff. Wir spülen Stoffsitze aus und saugen den Schmutz mit dem Wasser wieder heraus.
 ## Beschreibung | Was ein Sitz *alles aufnimmt*
@@ -347,10 +348,11 @@ text Klimaanlagenreinigung gegen muffigen Geruch: So reinigen wir Verdampfer und
 worte Klimaanlagenreinigung, Klimaanlage, Desinfektion, Verdampfer, Innenraumfilter
 h1 Klimaanlagenreinigung und Desinfektion: *Frische Luft* aus jeder Düse
 motiv 33825776 | Lüftungsdüsen im Armaturenbrett | 50% 34%
-objekt 13850014 | Runde Lüftungsdüse im Armaturenbrett | 50 47, 22 26, 78 66, 30 82
+objekt 18581810 | Drei Lüftungsdüsen unter der Windschutzscheibe | 18 50, 62 29, 49 65, 92 66
 nah 33825776 | Lüftungsdüse aus der Nähe | 50% 34%
 bilder 33825776 7241841 13850014 4956900 12765620
-aufbau start_spalte luftweg mosaik geteilt rotband doppel fragen_karten
+aufbau start_spalte pfeiler mosaik geteilt rotband doppel fragen_karten
+bild 28262075 | Lüftungsdüsen für die Rückbank | 50% 50%
 ## Einleitung
 Sie schalten die Klimaanlage ein, und es riecht nach feuchtem Keller. Der Grund sitzt tief im Armaturenbrett am Verdampfer: Dort ist es dunkel, feucht und staubig. Wir reinigen diese Stelle und die Wege, durch die Ihre Atemluft kommt.
 ## Beschreibung | Der Weg der *Luft*

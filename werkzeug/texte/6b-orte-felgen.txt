@@ -4,7 +4,8 @@ titel Felgenaufbereitung Viernheim: 5 Schritte klar erklärt | HC
 text Enge Rampen, hohe Randsteine: Felgenaufbereitung für Viernheim bei Kratzern aus dem Parkhaus. Werkstatt in Ludwigshafen-Oppau, Abholung möglich.
 worte Felgenaufbereitung, Viernheim, Parkhaus, Felgenkratzer, Bordstein
 h1 Felgenaufbereitung für *Viernheim*: Kratzer aus Parkhaus und Kreisel
-aufbau start_schraeg paar leitsatz ortsliste weg mass gebiet_hell warum fragen_karten
+aufbau start_schraeg paar leitsatz ortsliste seitenbild mass gebiet_hell warum fragen_karten
+schritt 39077896 | Rad eines dunklen Autos im Parkhaus | 50% 60%
 start 364305 | Rad und Kotflügel mit Kratzern an einem roten Auto | 60% 50%
 bild 12152878 | Rad eines dunklen Autos | 60% 60%
 breit 9258991 | Silberne Felge mit vielen Speichen | 45% 55%
@@ -57,7 +58,7 @@ h1 Felgenaufbereitung für *Bad Dürkheim*: Bereit für die Weinstraße
 aufbau start_regler kante fenster rolle warum_gebiet ortsliste zettel fragen_linien
 motiv schieber schwarz chrom
 breit 27696673 | Spiegelnde Felge an einem goldfarbenen Klassiker | 50% 55%
-rolle schaden bronze chrom
+rolle stumpf bronze chrom
 bild 13387443 | Goldene Felge mit poliertem Rand | 60% 60%
 ## Einleitung
 Mit den ersten Mandelblüten rollen in Bad Dürkheim die Cabrios aus den Garagen. Dann fällt auf, was der letzte Sommer an den Felgen hinterlassen hat. Wir bringen Ihre Räder über die Wintermonate in Form, damit die Saison mit frischem Glanz beginnt.
@@ -217,7 +218,7 @@ worte Felgenaufbereitung, Maxdorf, Einzelfelge, Farbabgleich, Felgenreparatur
 h1 Felgenaufbereitung für *Maxdorf*: Auch für ein einzelnes Rad
 aufbau start_karte kante rolle ortsliste warum geteilt gebiet_hell rotband fragen_zwei
 start 24403519 | Helle Felge mit poliertem Rand | 50% 55%
-rolle schaden schwarz glanzgedreht
+rolle stumpf schwarz glanzgedreht
 bild 31968465 | Felge mit feinen Speichen im Abendlicht | 50% 55%
 ## Einleitung
 Drei Räder sind in Ordnung, eines hat es am Garagentor erwischt. Dafür brauchen Sie keinen neuen Satz. Wir bereiten auch einzelne Felgen auf und passen Farbe und Glanz an die übrigen an. Von Maxdorf ist es nur ein kurzer Weg nach Oppau.

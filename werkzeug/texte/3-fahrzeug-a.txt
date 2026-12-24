@@ -7,7 +7,8 @@ motiv bilder/auto-rot-2400.webp | Roter Sportwagen von der Seite in dunkler Hall
 objekt 37826614 | Schwarzer Oldtimer mit Regentropfen auf dem Kotflügel | 55 22, 66 58, 14 72, 84 30
 nah 10905352 | Dunkelblauer Lack mit Spiegelungen auf der Motorhaube | 50% 40%
 bilder 28995189 32692329 17216298 17791133 11908415
-aufbau start_karte kreuz weg spalten warum_mitte kosten_foto zeile fragen_zwei
+aufbau start_karte kreuz breitbild spalten warum_mitte kosten_foto zeile fragen_zwei
+schritt 35252961 | Graues Auto von der Seite | 50% 70%
 bild 10905352 | Dunkelblauer Lack mit Spiegelungen auf der Motorhaube | 50% 40%
 ## Einleitung
 Eine Wäsche nimmt den Staub vom Auto. Eine Aufbereitung kümmert sich um das, was darunter liegt: stumpfen Lack, Flecken im Polster, Schmutz in Fugen und Falzen. Wir gehen Ihr Fahrzeug einmal komplett durch und geben es Ihnen sauber, glatt und geschützt zurück.
@@ -176,12 +177,12 @@ titel Lackkratzer entfernen: 4 Schichten, klare Antwort | HC
 text Lackkratzer vom Schlüssel, vom Parken oder vom Gebüsch: So finden wir heraus, wie tief die Spur sitzt und welcher Weg sie verschwinden lässt.
 worte Lackkratzer, Kratzer, Parkschaden, Lackreparatur, Auspolieren
 h1 Lackkratzer entfernen: *Auspolieren, ausbessern* oder lackieren?
-motiv 24960483 | Zerkratzter Kotflügel eines dunklen Autos | 60% 40%
-objekt 24960483 | Dunkles Auto mit Schrammen am Kotflügel | 30 20, 18 38, 74 47, 62 26
+motiv 364305 | Roter Lack mit feinen Kratzern am Radlauf | 0% 50%
+objekt 364305 | Roter Lack mit feinen Kratzern am Radlauf | 30 20, 18 38, 40 47, 45 26 | 0% 50%
 nah 10905352 | Dunkler Lack im Gegenlicht | 50% 55%
-bilder 24960483 32692329 10905352 18437082 37826614
+bilder 364305 32692329 10905352 18437082 37826614
 aufbau start_breit schnitt kosten_fotos tiefe versetzt gebiet_karte warum fragen_karten
-start 24960483 | Dunkles Auto mit Schrammen an Kotflügel und Stoßfänger | 50% 42%
+start 364305 | Roter Lack mit feinen Kratzern am Radlauf | 0% 50%
 bild 10905352 | Dunkler Lack im Gegenlicht | 50% 74%
 breit 32692329 | Grüner Metalliclack im Streiflicht | 50% 55%
 ## Einleitung

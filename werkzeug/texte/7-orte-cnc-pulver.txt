@@ -7,7 +7,7 @@ h1 CNC-Glanzdrehen in *Ludwigshafen*: Milchige Felgen prüfen lassen
 aufbau start_spalte kante dreispalt zeile ortsliste regler kosten_warum fragen_spalte
 start 36542654 | Speichen einer Leichtmetallfelge aus der Nähe | 50% 50%
 bild 20408753 | Glanzgedrehte Speichen einer Leichtmetallfelge | 50% 45%
-regler schaden glanzgedreht 40 104 3
+regler stumpf glanzgedreht
 ## Einleitung
 Ihre Felge hat eine silbern glänzende Front mit feinen Rillen, und darunter ziehen sich weiße Fäden durch den Klarlack? Dann ist die Schutzschicht undicht. Zeigen Sie uns das Rad in Oppau, wir prüfen Material, Schaden und die Möglichkeiten für diese besondere Oberfläche.
 ## Beschreibung | Eine Fläche aus *blankem Metall*
@@ -167,8 +167,8 @@ text Farbe aus Pulver statt aus der Dose: Felgen-Pulverbeschichtung in Ludwigsha
 worte Pulverbeschichtung, Ludwigshafen, Felgenfarbe, Farbmuster, Glanzgrad
 h1 Felgen-Pulverbeschichtung in *Ludwigshafen*: Farbe vor Ort aussuchen
 aufbau start_rund rolle spalten ortsliste zettel strasse doppel fragen_zwei
-start 10665635 | Bunt beschichtete Metallhaken in Rot, Blau, Grün und Gelb | 50% 50%
-rolle schaden bronze candy-blau
+start 36202185 | Felgen in verschiedenen Farben an einer Wand | 50% 50%
+rolle stumpf bronze candy-blau
 bild 9331811 | Goldfarbene Felgen an einem weißen Auto | 50% 55%
 ## Einleitung
 Farben gibt es auf dem Bildschirm viele, am Auto wirken sie anders. In Oppau legen wir Muster direkt neben Ihren Lack. Sie sehen matt, seidig und glänzend im Tageslicht, und wir klären dabei, ob Pulver für Ihre Räder das richtige Verfahren ist.

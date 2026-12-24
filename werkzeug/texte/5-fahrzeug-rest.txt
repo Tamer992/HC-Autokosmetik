@@ -8,7 +8,8 @@ objekt 37112139 | Eingeschäumtes Auto mit Rad | 50 62, 30 34, 72 30, 18 80
 nah 15469368 | Scheinwerfer unter Schaum | 50% 47%
 bilder 15469368 37112139 28995189 4870737 17216298
 flaechen 37112139 31735831 4870737 28995189
-aufbau start_breit weg streifen paar zettel doppel fragen_spalte
+aufbau start_breit breitbild streifen paar zettel doppel fragen_spalte
+schritt 17216298 | Wassertropfen auf sauberem Lack | 50% 60%
 ## Einleitung
 Schmutz auf dem Lack besteht zum Teil aus Sand. Wer ihn mit Bürsten verreibt, kratzt. Wir weichen ihn mit Schaum ein, spülen ihn ab und waschen den Rest mit weichem Handschuh von Hand, Fläche für Fläche und mit sauberem Wasser.
 ## Beschreibung | Vier Stellen, die *Handarbeit brauchen*
@@ -120,8 +121,8 @@ h1 Smart Repair: *Kleine Schäden* an Ort und Stelle beheben
 motiv 18437082 | Nasse graue Karosserie mit scharfer Radlaufkante | 45% 50%
 objekt 18437082 | Graues Auto mit Radlauf und Türgriff | 35 40, 58 73, 5 33, 84 26
 nah 6873177 | Weiße Fläche unter Lichtstreifen | 60% 40%
-bilder 24960483 18437082 364305 41253512 35149473
-flaechen 18437082 24960483 31735831 32692329
+bilder 9784148:50%:72% 29913291 364305:0% 41253512 35149473
+flaechen 38068069:50%:80% 13350014:50%:62% 31735831:50%:70% 32692329
 aufbau start_links mosaik quadrate spalten kosten_fotos warum_gebiet fragen_spalte
 ## Einleitung
 Eine Schramme an der Ecke, ein Steinschlag auf der Haube: Dafür muss kein ganzes Teil lackiert werden. Beim Smart Repair bearbeiten wir nur die Stelle und ihre nächste Umgebung. Der Rest Ihres Autos behält seinen Werkslack.
@@ -177,7 +178,8 @@ motiv 6873177 | Lichtstreifen spiegeln sich auf einer weißen Karosserie | 60% 4
 objekt 6873177 | Weiße Karosserie unter Lichtstreifen | 80 23, 12 72, 85 87, 35 45
 nah 32692329 | Lichtkante auf grünem Metalliclack | 45% 20%
 bilder 6873177 18437082 32692329 10905352 6873177
-aufbau start_breit linien weg zettel versetzt warum zeile fragen_zwei
+aufbau start_breit linien seitenbild zettel versetzt warum zeile fragen_zwei
+schritt 10905352 | Spiegelungen auf einer dunkelblauen Motorhaube | 50% 60%
 bild 18437082 | Graue Karosserie mit scharfer Radlaufkante | 45% 50%
 ## Einleitung
 Eine fremde Autotür, ein Ball, ein Hagelkorn: Das Blech ist eingedrückt, der Lack aber heil. Dann lässt sich die Delle mit langen Hebeln von innen herausmassieren. Kein Spachtel, kein Lackieren, der Originalzustand Ihres Autos bleibt erhalten.
@@ -287,9 +289,9 @@ text Kratzer, Flecken, Bordsteinschäden: Was bei der Leasingrückgabe zählt, w
 worte Leasingrückgabe, Rückgabe, Gebrauchsspuren, Minderwert, Leasinggesellschaft
 h1 Leasingrückgabe-Aufbereitung: *Sauber abgeben*, weniger diskutieren
 motiv 9702325 | Autos nebeneinander in einer Halle | 50% 55%
-objekt 24960483 | Dunkles Auto mit Gebrauchsspuren am Kotflügel | 50 52, 75 60, 20 38, 60 26
+objekt 9120440 | Vordere Ecke eines silbernen Kleinwagens | 75 40, 85 70, 38 44, 45 62
 nah 11790383 | Sitz und Gurt im Innenraum | 50% 70%
-bilder 9702325 24960483 6873177 17791133 28995189
+bilder 9702325 9120440 6873177 17791133 28995189
 aufbau start_rahmen pfeiler zettel treppe fenster doppel fragen_linien
 bild 6873177 | Weiße Karosserie unter Lichtstreifen | 60% 45%
 ## Einleitung

@@ -134,17 +134,24 @@ def baue(s, nr, ziel, bereich, knopf):
 
 {fragen}'''
 
-# Zwei Beispielfotos neben dem Preis: erst das Ganze, dann die Stelle
-PAAR = {"Ganzes Auto": ("bilder/auto-rot-1600.webp", "Das ganze Auto von der Seite", 7343052, "Innen, was Sie stört"), "Wäsche": ("bilder/auto-rot-1600.webp", "Das ganze Auto von der Seite", 37112139, "Räder und Schweller"), "Lack": ("bilder/auto-rot-1600.webp", "Das ganze Auto von der Seite", 24960483, "Die Stelle aus der Nähe"), "Versiegelung": ("bilder/auto-rot-1600.webp", "Das ganze Auto von der Seite", 10905352, "Der Lack schräg im Licht"), "Dellen und Kratzer": ("bilder/auto-rot-1600.webp", "Das ganze Auto von der Seite", 18437082, "Der Schaden schräg im Licht"), "Scheiben": ("bilder/auto-rot-1600.webp", "Das Auto von der Seite", 19129759, "Die hintere Scheibe"), "Innenraum": (17791133, "Der Innenraum im Ganzen", 17079839, "Die Stelle aus der Nähe"), "Leder": (10316820, "Der ganze Sitz", 7343052, "Naht und Wange aus der Nähe"), "Teile": (26616676, "Das ganze Teil am Fahrzeug", 5684803, "Rost und alter Lack aus der Nähe")}
+# Zwei Beispielfotos neben dem Preis: erst das Ganze, dann die Stelle. Beide zeigen dasselbe Fahrzeug, (Foto, x, y, Zoom) ist ein Ausschnitt um den Punkt x, y
+AUTO, NAH = (9120441, 100, 100), (9120440, 55, 58, 1.5)
+POLO = (AUTO, "Das Auto von der Seite", NAH, "Die Stelle aus der Nähe")
+PAAR = {"Ganzes Auto": (AUTO, "Das Auto von der Seite", (7343052,), "Innen, was Sie stört"), "Wäsche": (AUTO, "Das Auto von der Seite", (9120441, 32, 78, 2.4), "Räder und Schweller"), "Lack": POLO, "Dellen und Kratzer": POLO, "Versiegelung": (AUTO, "Das Auto von der Seite", (18437082,), "Der Lack schräg im Licht"), "Scheiben": ((35252961,), "Das Auto von der Seite", (35252961, 80, 45, 2.6), "Die hintere Scheibe"), "Innenraum": ((17791133,), "Der Innenraum im Ganzen", (17791133, 77, 45, 2.2), "Die Stelle aus der Nähe"), "Leder": ((10316820,), "Der ganze Sitz", (10316820, 30, 55, 2.4), "Naht und Wange aus der Nähe"), "Teile": ((26616676,), "Das ganze Teil am Fahrzeug", (26616676, 45, 40, 2.4), "Rost und alter Lack aus der Nähe")}
+def stelle(n, alt, x=50, y=50, zoom=1):
+    """Quadratischer Ausschnitt eines Fotos: x und y in Prozent, zoom vergrößert"""
+    assert zoom == 1 or all(50 / zoom <= p <= 100 - 50 / zoom for p in (x, y)), (n, "Ausschnitt ragt über das Foto hinaus")
+    if zoom > 1: return aufbauten.lupe(foto(n, 1600), alt, x, y, zoom).replace('width="955" height="955"', f'width="700" height="700" style="object-position:{x}% {y}%"')
+    return f'<img loading="lazy" src="{foto(n, 900)}" width="700" height="700" alt="{alt}" style="object-position:{x}% {y}%">'
 def zweifotos(bereich, knopf):
     if bereich in ("Felgen", "Veredelung"): return "{{ZWEIFOTOS}}"
-    a, ta, b, tb = PAAR[bereich]; quelle = lambda x: x if isinstance(x, str) else foto(x, 700)
+    a, ta, b, tb = PAAR[bereich]; zeig = lambda x, alt: stelle(x[0], f"Beispiel: {alt}", *x[1:])
     return f'''<div class="zwei"><p><b>Diese zwei Fotos reichen</b></p>
-    <figure><img loading="lazy" src="{quelle(a)}" width="700" height="700" alt="Beispiel: {ta}"><figcaption>{ta}</figcaption></figure>
-    <figure><img loading="lazy" src="{quelle(b)}" width="700" height="700" alt="Beispiel: {tb}"><figcaption>{tb}</figcaption></figure>
+    <figure>{zeig(a, ta)}<figcaption>{ta}</figcaption></figure>
+    <figure>{zeig(b, tb)}<figcaption>{tb}</figcaption></figure>
     <a class="knopf gross linie" href="{WHATSAPP}" target="_blank" rel="noopener">{knopf}Fotos per WhatsApp schicken</a></div>'''
 
-LUPE = '<ul class="lupe"><li><i style="--x:45%;--y:97%"></i>Bordstein&shy;schaden</li><li><i style="--x:13%;--y:42%"></i>Kratzer</li><li><i style="--x:67%;--y:17%"></i>Alter Lack</li></ul>'
+LUPE = '<ul class="lupe"><li><i style="--x:71%;--y:28%"></i>Rauer Rand</li><li><i style="--x:76%;--y:81%"></i>Kleine Abplatzer</li><li><i style="--x:100%;--y:100%"></i>Alter Lack</li></ul>'
 def ortsseite(s, nr, ort, text, h2, absaetze, punkte, bild, betrieb, fragen, knopf, bereich):
     felge = bereich in ("Felgen", "Veredelung"); n, alt = ORTSFOTO.get(ort, (0, ""))
     schritte = "\n    ".join(f"<li><b>{w}</b><h3>{x}</h3><p>{y}</p></li>" for w, x, y in punkte("Ablauf")); assert schritte.count("<li>") == 5, s["name"]
