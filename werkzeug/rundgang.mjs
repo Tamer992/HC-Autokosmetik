@@ -1,4 +1,4 @@
-// Prüft Menü und Rundgang ums Auto. Aufruf: node werkzeug/rundgang.mjs <Zielordner>, Vorschau muss auf Port 8880 laufen
+// Prüft Menü, Rundgang ums Auto und am Handy den Farbwähler. Aufruf: node werkzeug/rundgang.mjs <Zielordner>, Vorschau muss auf Port 8880 laufen
 import { createRequire } from 'node:module';
 import assert from 'node:assert';
 const { chromium } = createRequire('C:/Users/TK/Desktop/Kunden/MM-Cleaner/node_modules/')('playwright-core');
@@ -43,6 +43,18 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
   await p.locator('.punkte label[for=b6]').click(); assert.equal(await p.inputValue('.reiter :checked'), 'Innenraum');
   await p.click('.buehne .knopf'); await p.waitForTimeout(900);
   assert(await p.isChecked('form [value=Innenraum]'));
+  if (w < 861) { // Farbwähler: Felge und Text zusammen im Bild, Höhe springt beim Wechsel nicht
+    await p.locator('.rad').evaluate(e => scrollTo({ top: e.getBoundingClientRect().top + scrollY - 64, behavior: 'instant' })); await p.waitForTimeout(900);
+    assert.equal(await p.locator('.hoch.an').count(), 0, 'Pfeil liegt auf dem Farbwähler');
+    const hoehen = new Set();
+    for (const i of [1, 2, 3, 0]) {
+      await p.locator('.wahl label').nth(i).click(); await p.waitForTimeout(700);
+      const m = await p.evaluate(() => ({ rad: document.querySelector('.rad').getBoundingClientRect().top, text: document.querySelector('.wahl .text').getBoundingClientRect().bottom, hoch: document.querySelector('.waehler').offsetHeight }));
+      assert(m.rad >= 50 && m.text <= h, `Felge und Text nicht zusammen im Bild: ${JSON.stringify(m)}`); hoehen.add(m.hoch);
+      await p.screenshot({ path: `${ziel}/f-${w}-${i}.png` });
+    }
+    assert.equal(hoehen.size, 1, 'Farbwähler springt: ' + [...hoehen]);
+  }
   assert.deepEqual(fehler, []); console.log(w, 'Rundgang ok'); await p.close();
 }));
 await b.close();

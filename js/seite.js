@@ -41,8 +41,9 @@ const kopf = $('.kopf'), burger = $('.burger'), mobil = $('.mobil');
 const hoch = $('.hoch');
 const gescrollt = () => {
   kopf.classList.toggle('fest', scrollY > 42);
-  const f = innerWidth <= 860 && $('form').getBoundingClientRect(); // am Handy läge der Pfeil auf den Eingabefeldern
-  hoch.classList.toggle('an', scrollY > innerHeight && !(f && f.top < innerHeight && f.bottom > 0));
+  // am Handy läge der Pfeil auf den Eingabefeldern und auf den Farben der Felge
+  const imWeg = innerWidth <= 860 && ['form', '.waehler'].some(s => { const r = $(s).getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; });
+  hoch.classList.toggle('an', scrollY > innerHeight && !imWeg);
   hoch.style.setProperty('--weit', scrollY / (document.documentElement.scrollHeight - innerHeight));
 };
 addEventListener('scroll', gescrollt, { passive: true }); gescrollt();
