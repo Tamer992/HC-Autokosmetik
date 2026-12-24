@@ -11,7 +11,7 @@
 <!-- shortcut: Schriften, Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Sofia+Sans:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="css/stil.css?v=9">
+<link rel="stylesheet" href="css/stil.css?v=10">
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
@@ -88,7 +88,7 @@
   </div>
 </div></section>
 
-<section class="betrieb" id="betrieb">
+<section class="betrieb" id="betrieb"><div class="firma">
   <figure class="halle"><img loading="lazy" src="https://images.pexels.com/photos/3849554/pexels-photo-3849554.jpeg?auto=compress&cs=tinysrgb&w=2000" alt="Dunkles Coupé unter Lichtleisten in einer Werkstatt"></figure>
   <div class="rand">
     <div class="vorstellung"><h2>HC-Autokosmetik in Oppau</h2>
@@ -99,8 +99,11 @@
       <p class="anzahl"><i role="img" aria-label="Fünf von fünf Sternen"></i>{{ANZAHL}} Google-Rezensionen,<br>alle mit fünf Sternen</p>
       <figure><blockquote>„Der Chef ist super nett, sehr kompetent und immer freundlich gewesen.“</blockquote><figcaption>Aus einer Google-Rezension</figcaption></figure>
       <a class="knopf gross linie" href="https://www.google.com/maps?cid=16977670567434882055" target="_blank" rel="noopener">Alle auf Google lesen</a>
-      <small>Stand: {{STAND}}. Google überprüft Rezensionen nicht.</small>
     </div>
+  </div></div>
+  <div class="rand stimmen">
+    <ul><li><i role="img" aria-label="Fünf von fünf Sternen"></i><h3>Leasingwagen komplett aufbereitet</h3><p>Die Gebrauchsspuren im Innenraum und die Kratzer im Lack sind verschwunden.</p></li><li><i role="img" aria-label="Fünf von fünf Sternen"></i><h3>Stark verschmutzt und verkratzt</h3><p>Das Auto sieht wieder gut aus. Gelobt wird auch der freundliche Kontakt von Anfang an.</p></li><li><i role="img" aria-label="Fünf von fünf Sternen"></i><h3>Schnell und fair im Preis</h3><p>Der Wagen kam nach Kratzerentfernung und Aufbereitung wie neu zurück.</p></li><li><i role="img" aria-label="Fünf von fünf Sternen"></i><h3>Früher fertig als gedacht</h3><p>Das Auto war schneller fertig als erwartet, das Ergebnis kam sehr gut an.</p></li></ul>
+    <small>Vier Google-Rezensionen, in unseren Worten zusammengefasst. Stand: {{STAND}}. Google überprüft Rezensionen nicht.</small>
   </div>
 </section>
 
@@ -131,7 +134,12 @@
   <form novalidate>
     <div class="form-kopf" hidden><button class="zurueck" type="button">Zurück</button><span class="stand" aria-live="polite"></span></div>
     <div class="balken" hidden><i></i></div>
-    <fieldset class="stufe"><legend tabindex="-1">Was sollen wir machen?</legend><div class="kacheln"><label><input type="radio" name="bereich" value="Fahrzeug" required><span>Ganzes Auto</span></label><label><input type="radio" name="bereich" value="Lack" required><span>Lack und Dellen</span></label><label><input type="radio" name="bereich" value="Innenraum" required><span>Innenraum und Leder</span></label><label><input type="radio" name="bereich" value="Felgen" required><span>Felgen aufbereiten</span></label><label><input type="radio" name="bereich" value="Veredelung" required><span>Felgen veredeln</span></label><label><input type="radio" name="bereich" value="Anderes" required><span>Etwas anderes</span></label></div></fieldset>
+    <fieldset class="stufe"><legend tabindex="-1">Was sollen wir machen?</legend>
+      <p class="hilfe">Wählen Sie alles aus, was Sie brauchen.</p>
+      <h3>Am Auto</h3><div class="kacheln"><label><input type="checkbox" name="leistung" value="Wäsche" aria-describedby="e-leistung"><span><b>Außen waschen</b><small>Handwäsche, Trockeneis</small></span></label><label><input type="checkbox" name="leistung" value="Innenraum" aria-describedby="e-leistung"><span><b>Innenraum reinigen</b><small>Polster, Tierhaare, Gerüche</small></span></label><label><input type="checkbox" name="leistung" value="Lack" aria-describedby="e-leistung"><span><b>Lack polieren</b><small>Stumpfer Lack, feine Kratzer</small></span></label><label><input type="checkbox" name="leistung" value="Versiegelung" aria-describedby="e-leistung"><span><b>Lack versiegeln</b><small>Lackversiegelung oder Keramik</small></span></label><label><input type="checkbox" name="leistung" value="Dellen und Kratzer" aria-describedby="e-leistung"><span><b>Dellen und Schäden beheben</b><small>Smart Repair, kleine Dellen</small></span></label><label><input type="checkbox" name="leistung" value="Leder" aria-describedby="e-leistung"><span><b>Leder pflegen</b><small>Reinigung und Pflege für Sitze</small></span></label><label><input type="checkbox" name="leistung" value="Scheiben" aria-describedby="e-leistung"><span><b>Scheiben tönen</b><small>Folie für die hinteren Scheiben</small></span></label><label><input type="checkbox" name="leistung" value="Ganzes Auto" aria-describedby="e-leistung"><span><b>Alles innen und außen</b><small>Vor Verkauf oder Leasingrückgabe</small></span></label></div>
+      <h3>An Felgen und Teilen</h3><div class="kacheln"><label><input type="checkbox" name="leistung" value="Felgen" aria-describedby="e-leistung"><span><b>Felgen reparieren</b><small>Bordsteinschäden, Kratzer</small></span></label><label><input type="checkbox" name="leistung" value="Veredelung" aria-describedby="e-leistung"><span><b>Felgen neu beschichten</b><small>Glanzdrehen, Pulver, Farbe</small></span></label><label><input type="checkbox" name="leistung" value="Teile" aria-describedby="e-leistung"><span><b>Einzelteile beschichten</b><small>Motorrad- und Kleinteile</small></span></label><label><input type="checkbox" name="leistung" value="Beratung" aria-describedby="e-leistung"><span><b>Weiß ich noch nicht</b><small>Fotos schicken, wir beraten Sie</small></span></label></div>
+      <small class="fehler" id="e-leistung" role="alert"></small>
+      <button class="knopf gross weiter" type="button" hidden>Weiter</button></fieldset>
     <fieldset class="stufe"><legend tabindex="-1">Zeigen Sie uns, worum es geht</legend>
       <label class="datei"><input type="file" name="fotos" accept="image/*" multiple aria-describedby="e-fotos"><b>Fotos hinzufügen</b><span>Bis zu sechs Bilder, freiwillig</span></label>
       <ul class="fotos"></ul><small class="fehler" id="e-fotos" role="alert"></small>
@@ -158,6 +166,6 @@
 <nav class="handleiste" aria-label="Schnellkontakt"><a href="tel:+4917664605068">Anrufen</a><a href="#kontakt">Termin anfragen</a></nav>
 <button class="hoch" aria-label="Nach oben"></button>
 <div class="hinweis" role="status"></div>
-<script src="js/seite.js?v=9" defer></script>
+<script src="js/seite.js?v=10" defer></script>
 </body>
 </html>

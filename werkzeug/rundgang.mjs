@@ -32,7 +32,7 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
   await p.locator('.reiter label').first().click(); await p.waitForTimeout(1200);
   await p.locator('.punkte label[for=b6]').click(); assert.equal(await p.inputValue('.reiter :checked'), 'Innenraum');
   await p.click('.buehne .knopf'); await p.waitForTimeout(900);
-  assert.equal(await p.inputValue('textarea'), 'Es geht um: Innenraum'); assert(await p.isChecked('form [value=Innenraum]'));
+  assert(await p.isChecked('form [value=Innenraum]'));
   assert.deepEqual(fehler, []); console.log(w, 'Rundgang ok'); await p.close();
 }));
 await b.close();

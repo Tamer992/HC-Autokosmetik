@@ -75,18 +75,17 @@ $$('.wahl input').forEach(r => {
   });
 });
 beschreibung.textContent = $('.wahl :checked').dataset.text;
-const uebernehmen = (bereich, text) => {
-  if (!form.elements.bereich) return; // schon abgeschickt
-  if (bereich) $(`form [value=${bereich}]`).checked = true;
-  zeige(bereich ? 1 : 0, false); // die erste Frage ist damit beantwortet
-  if (nachricht.value && nachricht.value !== vorschlag) return; // eigenen Text nie überschreiben
+const uebernehmen = (leistung, text) => {
+  if (!form.elements.leistung) return; // schon abgeschickt
+  if (leistung) $(`form [value="${leistung}"]`).checked = true;
+  zeige(leistung ? 1 : 0, false); // die erste Frage ist damit beantwortet
+  if (!text || (nachricht.value && nachricht.value !== vorschlag)) return; // eigenen Text nie überschreiben
   nachricht.value = vorschlag = text;
 };
 anfrage.addEventListener('click', () => uebernehmen('Veredelung', `Gewünschte Oberfläche: ${name($('.wahl :checked'))}`));
 
 // Rundgang ums Auto
 const buehne = $('.buehne'), wechsel = $('.wechsel'), rundKnopf = $('.buehne .knopf');
-const IM_FORMULAR = { Lack: 'Lack', Versiegelung: 'Lack', 'Dellen und Kratzer': 'Lack', Innenraum: 'Innenraum', Leder: 'Innenraum' };
 const zeigeBereich = b => {
   const liste = b.dataset.leistungen.split('|'), ganz = b.id === 'b0';
   buehne.classList.toggle('nah', !ganz);
@@ -100,9 +99,9 @@ const zeigeBereich = b => {
 };
 $$('.reiter input').forEach(b => b.addEventListener('change', () => zeigeBereich(b)));
 zeigeBereich($('.reiter :checked'));
-rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); b.id === 'b0' ? uebernehmen('', '') : uebernehmen(IM_FORMULAR[b.value] || 'Fahrzeug', `Es geht um: ${b.value}`); });
+rundKnopf.addEventListener('click', () => { const b = $('.reiter :checked'); uebernehmen(b.id === 'b0' ? '' : b.value); });
 
-// Formular in vier Schritten: Kachel antippen heißt antworten und weiter. Versendet in der Demo nichts
+// Formular in vier Schritten: erst ankreuzen, was gemacht werden soll. Beim Zeitpunkt heißt antippen antworten und weiter. Versendet in der Demo nichts
 const form = $('form'), stufen = $$('.stufe', form), zurueck = $('.zurueck'), auswahl = $('.datei input');
 let schritt = 0, pfeile = false;
 const zeige = (n, fokus = true) => {
@@ -118,7 +117,13 @@ const zeige = (n, fokus = true) => {
 $$('.form-kopf, .balken, .weiter', form).forEach(e => { e.hidden = false; });
 zeige(0, false);
 zurueck.addEventListener('click', () => zeige(schritt - 1));
-$('.weiter').addEventListener('click', () => zeige(schritt + 1));
+const leer = s => $('[type=radio], [type=checkbox]', s) && !$(':checked', s);
+const FEHLT = 'Bitte kreuzen Sie mindestens eine Leistung an, oder „Weiß ich noch nicht“.';
+$$('.weiter').forEach(k => k.addEventListener('click', () => {
+  if (leer(stufen[schritt])) { $('#e-leistung').textContent = FEHLT; return; }
+  zeige(schritt + 1);
+}));
+$$('[name=leistung]').forEach(k => k.addEventListener('change', () => { $('#e-leistung').textContent = ''; }));
 // Pfeiltasten wählen nur aus, weiter geht es mit Enter, Leertaste oder Antippen
 form.addEventListener('keydown', e => {
   if (e.target.type !== 'radio') return;
@@ -169,7 +174,7 @@ felder.forEach(f => {
 });
 form.addEventListener('submit', e => {
   e.preventDefault();
-  const offen = stufen.findIndex(s => $('[type=radio]', s) && !$(':checked', s));
+  const offen = stufen.findIndex(leer);
   if (offen >= 0) { zeige(offen); return; }
   const fehler = felder.filter(falsch);
   if (fehler.length) { fehler[0].focus(); return; }
@@ -190,7 +195,7 @@ zeigen.forEach(z => { z.classList.add('zeig'); io.observe(z); });
 
 // Firma: Licht in der Halle, sobald ein gutes Stück davon zu sehen ist
 const halle = $('.halle');
-new IntersectionObserver(([e], o) => { if (e.isIntersecting) { halle.parentElement.classList.add('an'); o.disconnect(); } }, { threshold: .4 }).observe(halle);
+new IntersectionObserver(([e], o) => { if (e.isIntersecting) { $('.betrieb').classList.add('an'); o.disconnect(); } }, { threshold: .4 }).observe(halle);
 
 // Effekte mit der Maus: Licht, Neigung, sanftes Scrollen
 if (!ruhig && matchMedia('(hover: hover) and (pointer: fine)').matches) {
