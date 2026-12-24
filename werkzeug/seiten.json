@@ -6,10 +6,10 @@
   "raster": false,
   "worte": [
    "Felgenaufbereitung",
-   "Ludwigshafen",
-   "Felgen",
    "Bordsteinschaden",
-   "Kratzer"
+   "Felgeninstandsetzung",
+   "Felgenkratzer",
+   "Abholservice"
   ]
  },
  "felgenaufbereitung/cnc-glanzdrehen/": {
@@ -20,7 +20,7 @@
   "worte": [
    "Glanzdrehen",
    "CNC",
-   "Felgen",
+   "Klarlack",
    "Ludwigshafen",
    "Aluminiumfelgen"
   ]
@@ -33,9 +33,9 @@
   "worte": [
    "Felgenaufbereitung",
    "Mannheim",
-   "Felgen",
    "Abholung",
-   "Bordsteinschaden"
+   "Bordsteinschaden",
+   "Klarlack"
   ]
  },
  "felgenveredelung/": {
@@ -45,10 +45,10 @@
   "raster": false,
   "worte": [
    "Felgenveredelung",
-   "Felgenfarbe",
    "Chromoptik",
+   "Candy",
    "Bronze",
-   "Oberfläche"
+   "Spiegelglanz"
   ]
  },
  "fahrzeugaufbereitung/": {
@@ -59,22 +59,22 @@
   "worte": [
    "Fahrzeugaufbereitung",
    "Autoaufbereitung",
-   "Lack",
    "Innenraum",
-   "Scheiben"
+   "Politur",
+   "Leasingrückgabe"
   ]
  },
- "ueber-uns/": {
+ "ueber-uns-werkstatt/": {
   "anliegen": "HC-Autokosmetik",
   "leistung": "",
   "weg": 2,
   "raster": false,
   "worte": [
-   "Autokosmetik",
    "Werkstatt",
+   "Autokosmetik",
    "Oppau",
-   "Lack",
-   "Felgen"
+   "Handwerk",
+   "Nordring"
   ]
  },
  "kontakt/": {
@@ -85,9 +85,9 @@
   "worte": [
    "Kontakt",
    "Anfahrt",
-   "Oppau",
-   "Termin",
-   "WhatsApp"
+   "Werkstatt",
+   "Formular",
+   "Einschätzung"
   ]
  },
  "impressum/": {
@@ -133,11 +133,11 @@
    "Felgeninstandsetzung",
    "Felgenreparatur",
    "Felgenschaden",
-   "Leichtmetallfelge",
-   "Instandsetzung"
+   "Instandsetzung",
+   "Felgen"
   ]
  },
- "felgenaufbereitung/bordsteinschaeden/": {
+ "felgenaufbereitung/bordsteinschaden/": {
   "anliegen": "Felgenaufbereitung bei Bordsteinschäden",
   "leistung": "Felgen",
   "weg": 3,
@@ -159,8 +159,8 @@
    "Felgenkratzer",
    "Kratzer",
    "Felgenlack",
-   "Klarlack",
-   "Felgenpolitur"
+   "Felgenpolitur",
+   "Lackstift"
   ]
  },
  "felgenaufbereitung/felgen-entlacken/": {
@@ -196,8 +196,8 @@
   "raster": true,
   "worte": [
    "Pulverbeschichtung",
+   "Pulver",
    "Felgenbeschichtung",
-   "Pulverlack",
    "Einbrennen",
    "Felgenfarbe"
   ]
@@ -235,7 +235,7 @@
   "raster": true,
   "worte": [
    "Hochglanzverdichtung",
-   "Hochglanzverdichten",
+   "Verdichten",
    "Felgenpolitur",
    "Aluminium",
    "Spiegelglanz"
@@ -247,8 +247,8 @@
   "weg": 3,
   "raster": true,
   "worte": [
-   "Felgenversiegelung",
    "Keramikversiegelung",
+   "Felgenversiegelung",
    "Bremsstaub",
    "Felgenschutz",
    "Keramik"
@@ -280,7 +280,7 @@
    "Einzelstücke"
   ]
  },
- "felgenveredelung/entlackung-motorrad-kleinteile/": {
+ "felgenveredelung/entlackung/": {
   "anliegen": "Entlackung von Motorrad- und Kleinteilen bis 1 m²",
   "leistung": "Teile",
   "weg": 3,
@@ -293,7 +293,7 @@
    "Rostentfernung"
   ]
  },
- "fahrzeugaufbereitung/professionelle-fahrzeugaufbereitung/": {
+ "fahrzeugaufbereitung/professionell/": {
   "anliegen": "Professionelle Fahrzeugaufbereitung",
   "leistung": "Ganzes Auto",
   "weg": 3,
@@ -301,7 +301,7 @@
   "worte": [
    "Fahrzeugaufbereitung",
    "Autoaufbereitung",
-   "Innenreinigung",
+   "Innenraum",
    "Politur",
    "Fahrzeugpflege"
   ]
@@ -339,10 +339,10 @@
   "raster": true,
   "worte": [
    "Lackkratzer",
-   "Kratzerentfernung",
-   "Autokratzer",
+   "Kratzer",
    "Parkschaden",
-   "Lackreparatur"
+   "Lackreparatur",
+   "Auspolieren"
   ]
  },
  "fahrzeugaufbereitung/lackversiegelung/": {
@@ -366,9 +366,9 @@
   "worte": [
    "Keramikversiegelung",
    "Keramikbeschichtung",
+   "Keramik",
    "Lackschutz",
-   "Nanoversiegelung",
-   "Ceramic"
+   "Nanoversiegelung"
   ]
  },
  "fahrzeugaufbereitung/neuwagenversiegelung/": {
@@ -381,7 +381,7 @@
    "Neuwagenversiegelung",
    "Neuwagenaufbereitung",
    "Lackschutz",
-   "Erstversiegelung"
+   "Versiegelung"
   ]
  },
  "fahrzeugaufbereitung/innenraumreinigung/": {
@@ -392,12 +392,12 @@
   "worte": [
    "Innenraumreinigung",
    "Innenreinigung",
-   "Autoinnenraum",
+   "Innenraum",
    "Armaturen",
    "Teppichreinigung"
   ]
  },
- "fahrzeugaufbereitung/lederreinigung-lederpflege/": {
+ "fahrzeugaufbereitung/lederreinigung/": {
   "anliegen": "Lederreinigung und Lederpflege",
   "leistung": "Leder",
   "weg": 3,
@@ -418,8 +418,8 @@
   "worte": [
    "Polsterreinigung",
    "Sitzreinigung",
-   "Autositze",
-   "Fleckentfernung",
+   "Polster",
+   "Fleck",
    "Stoffsitze"
   ]
  },
@@ -430,13 +430,13 @@
   "raster": true,
   "worte": [
    "Tierhaarentfernung",
-   "Hundehaare",
    "Tierhaare",
-   "Kofferraumreinigung",
-   "Hundegeruch"
+   "Hundehaare",
+   "Kofferraum",
+   "Geruch"
   ]
  },
- "fahrzeugaufbereitung/geruchsbeseitigung-ozonbehandlung/": {
+ "fahrzeugaufbereitung/geruchsbeseitigung/": {
   "anliegen": "Geruchsbeseitigung und Ozonbehandlung",
   "leistung": "Innenraum",
   "weg": 3,
@@ -444,9 +444,9 @@
   "worte": [
    "Geruchsbeseitigung",
    "Ozonbehandlung",
+   "Geruch",
    "Rauchgeruch",
-   "Autogeruch",
-   "Geruchsentfernung"
+   "Autogeruch"
   ]
  },
  "fahrzeugaufbereitung/dampfreinigung/": {
@@ -458,8 +458,8 @@
    "Dampfreinigung",
    "Heißdampf",
    "Autoreinigung",
-   "Trockendampf",
-   "Hygiene"
+   "Innenraum",
+   "Hitze"
   ]
  },
  "fahrzeugaufbereitung/klimaanlagenreinigung/": {
@@ -484,8 +484,8 @@
    "Handwäsche",
    "Autowäsche",
    "Außenreinigung",
-   "Zwei-Eimer-Wäsche",
-   "Felgenreinigung"
+   "Felgenreinigung",
+   "Waschen"
   ]
  },
  "fahrzeugaufbereitung/trockeneisreinigung/": {
@@ -507,10 +507,10 @@
   "weg": 3,
   "raster": true,
   "worte": [
-   "Smart-Repair",
-   "Kratzerreparatur",
+   "Smart Repair",
    "Stoßfänger",
    "Steinschlag",
+   "Kratzer",
    "Lackreparatur"
   ]
  },
@@ -527,7 +527,7 @@
    "Ausbeulen"
   ]
  },
- "fahrzeugaufbereitung/scheibenfolierung-scheibentoenung/": {
+ "fahrzeugaufbereitung/scheibenfolierung/": {
   "anliegen": "Scheibenfolierung und Scheibentönung",
   "leistung": "Scheiben",
   "weg": 3,
@@ -536,7 +536,7 @@
    "Scheibenfolierung",
    "Scheibentönung",
    "Tönungsfolie",
-   "Autofolie",
+   "Tönung",
    "Sonnenschutz"
   ]
  },
@@ -547,13 +547,13 @@
   "raster": true,
   "worte": [
    "Leasingrückgabe",
-   "Leasing",
-   "Fahrzeugrückgabe",
+   "Rückgabe",
+   "Gebrauchsspuren",
    "Minderwert",
-   "Gebrauchsspuren"
+   "Leasinggesellschaft"
   ]
  },
- "fahrzeugaufbereitung/autohaeuser-gewerbekunden/": {
+ "fahrzeugaufbereitung/autohaus-gewerbe/": {
   "anliegen": "Fahrzeugaufbereitung für Autohäuser und Gewerbekunden",
   "leistung": "Ganzes Auto",
   "weg": 3,
@@ -562,8 +562,8 @@
    "Autohaus",
    "Gewerbekunden",
    "Fuhrpark",
-   "Gebrauchtwagenaufbereitung",
-   "Flottenpflege"
+   "Fahrzeuge",
+   "Gebrauchtwagenaufbereitung"
   ]
  },
  "felgenaufbereitung/ludwigshafen/": {
@@ -574,9 +574,9 @@
   "worte": [
    "Felgenaufbereitung",
    "Ludwigshafen",
-   "Oppau",
    "Bordsteinschaden",
-   "Felgenreparatur"
+   "Felgenreparatur",
+   "Felgenlackierung"
   ]
  },
  "felgenaufbereitung/frankenthal/": {
@@ -589,7 +589,7 @@
    "Frankenthal",
    "Radwechsel",
    "Winterräder",
-   "Sommerräder"
+   "Felgenlack"
   ]
  },
  "felgenaufbereitung/mutterstadt/": {
@@ -651,9 +651,9 @@
   "raster": true,
   "worte": [
    "Felgenaufbereitung",
+   "Dürkheim",
    "Weinstraße",
    "Cabrio",
-   "Saisonfahrzeug",
    "Felgenlack"
   ]
  },
@@ -696,7 +696,7 @@
    "Felgenreparatur"
   ]
  },
- "felgenaufbereitung/cnc-glanzdrehen/ludwigshafen/": {
+ "cnc-glanzdrehen-ludwigshafen/": {
   "anliegen": "CNC-Glanzdrehen für Ludwigshafen",
   "leistung": "Felgen",
   "weg": 4,
@@ -705,11 +705,11 @@
    "Glanzdrehen",
    "Ludwigshafen",
    "Diamantschliff",
-   "Klarlack",
-   "Korrosion"
+   "Korrosion",
+   "Glanzfläche"
   ]
  },
- "felgenaufbereitung/cnc-glanzdrehen/mannheim/": {
+ "cnc-glanzdrehen-mannheim/": {
   "anliegen": "CNC-Glanzdrehen für Mannheim",
   "leistung": "Felgen",
   "weg": 4,
@@ -722,7 +722,7 @@
    "Felgenlackierung"
   ]
  },
- "felgenaufbereitung/cnc-glanzdrehen/frankenthal/": {
+ "cnc-glanzdrehen-frankenthal/": {
   "anliegen": "CNC-Glanzdrehen für Frankenthal",
   "leistung": "Felgen",
   "weg": 4,
@@ -735,7 +735,7 @@
    "Felgenpflege"
   ]
  },
- "felgenveredelung/pulverbeschichtung/ludwigshafen/": {
+ "pulverbeschichtung-ludwigshafen/": {
   "anliegen": "Felgen-Pulverbeschichtung für Ludwigshafen",
   "leistung": "Veredelung",
   "weg": 4,
@@ -745,10 +745,10 @@
    "Ludwigshafen",
    "Felgenfarbe",
    "Farbmuster",
-   "Pulverlack"
+   "Glanzgrad"
   ]
  },
- "felgenveredelung/pulverbeschichtung/mannheim/": {
+ "pulverbeschichtung-mannheim/": {
   "anliegen": "Felgen-Pulverbeschichtung für Mannheim",
   "leistung": "Veredelung",
   "weg": 4,
@@ -757,11 +757,11 @@
    "Pulverbeschichtung",
    "Mannheim",
    "Felgenfarbe",
-   "Bronze",
-   "Mattschwarz"
+   "Mattschwarz",
+   "Autolack"
   ]
  },
- "felgenveredelung/pulverbeschichtung/frankenthal/": {
+ "pulverbeschichtung-frankenthal/": {
   "anliegen": "Felgen-Pulverbeschichtung für Frankenthal",
   "leistung": "Veredelung",
   "weg": 4,
@@ -774,7 +774,7 @@
    "Korrosionsschutz"
   ]
  },
- "felgenveredelung/pulverbeschichtung/speyer/": {
+ "pulverbeschichtung-speyer/": {
   "anliegen": "Felgen-Pulverbeschichtung für Speyer",
   "leistung": "Veredelung",
   "weg": 4,
@@ -782,12 +782,12 @@
   "worte": [
    "Pulverbeschichtung",
    "Speyer",
-   "Klassiker",
    "Felgenfarbe",
-   "Seidenglanz"
+   "Seidenglanz",
+   "Originalton"
   ]
  },
- "felgenveredelung/pulverbeschichtung/worms/": {
+ "pulverbeschichtung-worms/": {
   "anliegen": "Felgen-Pulverbeschichtung für Worms",
   "leistung": "Veredelung",
   "weg": 4,
@@ -800,7 +800,7 @@
    "Winterprojekt"
   ]
  },
- "felgenveredelung/pulverbeschichtung/heidelberg/": {
+ "pulverbeschichtung-heidelberg/": {
   "anliegen": "Felgen-Pulverbeschichtung für Heidelberg",
   "leistung": "Veredelung",
   "weg": 4,
@@ -808,12 +808,12 @@
   "worte": [
    "Pulverbeschichtung",
    "Heidelberg",
-   "Metallic",
-   "Candy",
-   "Felgenveredelung"
+   "Felgenveredelung",
+   "Effektfarbe",
+   "Farbtiefe"
   ]
  },
- "fahrzeugaufbereitung/keramikversiegelung/ludwigshafen/": {
+ "keramikversiegelung-ludwigshafen/": {
   "anliegen": "Keramikversiegelung für Ludwigshafen",
   "leistung": "Versiegelung",
   "weg": 4,
@@ -826,7 +826,7 @@
    "Flugrost"
   ]
  },
- "fahrzeugaufbereitung/keramikversiegelung/mannheim/": {
+ "keramikversiegelung-mannheim/": {
   "anliegen": "Keramikversiegelung für Mannheim",
   "leistung": "Versiegelung",
   "weg": 4,
@@ -836,10 +836,10 @@
    "Mannheim",
    "Neuwagen",
    "Lackschutz",
-   "Tiefgarage"
+   "Kalkflecken"
   ]
  },
- "fahrzeugaufbereitung/keramikversiegelung/frankenthal/": {
+ "keramikversiegelung-frankenthal/": {
   "anliegen": "Keramikversiegelung für Frankenthal",
   "leistung": "Versiegelung",
   "weg": 4,
@@ -852,7 +852,7 @@
    "Lackpflege"
   ]
  },
- "fahrzeugaufbereitung/keramikversiegelung/speyer/": {
+ "keramikversiegelung-speyer/": {
   "anliegen": "Keramikversiegelung für Speyer",
   "leistung": "Versiegelung",
   "weg": 4,
@@ -865,7 +865,7 @@
    "Lackglanz"
   ]
  },
- "fahrzeugaufbereitung/keramikversiegelung/worms/": {
+ "keramikversiegelung-worms/": {
   "anliegen": "Keramikversiegelung für Worms",
   "leistung": "Versiegelung",
   "weg": 4,
@@ -874,11 +874,11 @@
    "Keramikversiegelung",
    "Worms",
    "Vielfahrer",
-   "Insekten",
-   "Streusalz"
+   "Streusalz",
+   "Pendler"
   ]
  },
- "fahrzeugaufbereitung/keramikversiegelung/heidelberg/": {
+ "keramikversiegelung-heidelberg/": {
   "anliegen": "Keramikversiegelung für Heidelberg",
   "leistung": "Versiegelung",
   "weg": 4,
@@ -886,9 +886,9 @@
   "worte": [
    "Keramikversiegelung",
    "Heidelberg",
-   "Schwarz",
    "Hologramme",
-   "Baumharz"
+   "Baumharz",
+   "Testfeld"
   ]
  },
  "fahrzeugaufbereitung/ludwigshafen/": {
@@ -925,9 +925,9 @@
   "worte": [
    "Fahrzeugaufbereitung",
    "Frankenthal",
-   "Familienauto",
    "Kindersitz",
-   "Polsterreinigung"
+   "Polsterreinigung",
+   "Sonnencreme"
   ]
  },
  "fahrzeugaufbereitung/mutterstadt/": {
@@ -939,8 +939,8 @@
    "Fahrzeugaufbereitung",
    "Mutterstadt",
    "Transporter",
-   "Laderaum",
-   "Gewerbefahrzeug"
+   "Gewerbefahrzeug",
+   "Fahrerplatz"
   ]
  },
  "fahrzeugaufbereitung/speyer/": {
@@ -989,10 +989,10 @@
   "raster": true,
   "worte": [
    "Fahrzeugaufbereitung",
+   "Dürkheim",
    "Cabrio",
    "Verdeckpflege",
-   "Lederpflege",
-   "Weinstraße"
+   "Lederpflege"
   ]
  },
  "fahrzeugaufbereitung/heidelberg/": {
@@ -1017,8 +1017,8 @@
    "Fahrzeugaufbereitung",
    "Grünstadt",
    "Hundehaare",
-   "Kofferraum",
-   "Geländewagen"
+   "Geländewagen",
+   "Polster"
   ]
  },
  "fahrzeugaufbereitung/maxdorf/": {
@@ -1036,11 +1036,11 @@
  },
  "": {
   "worte": [
-   "Autokosmetik",
-   "Felgenaufbereitung",
    "Fahrzeugaufbereitung",
+   "Felgenaufbereitung",
    "Ludwigshafen",
-   "Felgenveredelung"
+   "Dellenentfernung",
+   "Lackaufbereitung"
   ]
  }
 }

@@ -1,6 +1,6 @@
 === fahrzeugaufbereitung/speyer/ | Professionelle Fahrzeugaufbereitung Speyer
 ort Speyer
-titel Fahrzeugaufbereitung Speyer: Autos lange fahren | HC
+titel Fahrzeugaufbereitung Speyer: Echter Werterhalt, 5 Schritte
 text Ihr Auto soll noch viele Jahre halten? Fahrzeugaufbereitung für Speyer, die Lack, Leder und Dichtungen schützt. Besichtigung und Arbeit in Oppau.
 worte Fahrzeugaufbereitung, Speyer, Werterhalt, Lederpflege, Lackschutz
 h1 Fahrzeugaufbereitung für *Speyer*: Für Autos, die bleiben sollen
@@ -43,12 +43,15 @@ Feine Risse lassen sich füllen und nachfärben. Ist die Haut durchgebrochen, hi
 Der beste Zeitpunkt liegt davor. Salz trifft dann auf geschützten Lack. Wenn das Auto den Winter schon hinter sich hat, reinigen wir zuerst gründlich.
 ? Ist Ihre Werkstatt auch für ältere Kunden gut zu erreichen?
 Ja, Sie fahren mit dem Auto direkt vor. Planen Sie für die Heimfahrt eine Begleitung ein, wenn der Wagen länger bei uns steht.
+? Welche Arbeiten bringen am meisten für den Werterhalt?
+Drei Dinge: Lackschutz vor dem Winter, regelmäßige Lederpflege und freie Wasserabläufe. Sie verhindern Schäden, die später teuer werden. Kosmetik an kleinen Kratzern hat Zeit. Die Reihenfolge legen wir nach dem Zustand Ihres Autos fest.
+
 ## Kontakt | Langjährigen Begleiter *vorstellen*
 Nennen Sie uns Modell, Baujahr und wie lange Sie das Auto noch fahren möchten. Wir schlagen einen Termin vor und sehen uns an, was ihm guttut.
 
 === fahrzeugaufbereitung/worms/ | Professionelle Fahrzeugaufbereitung Worms
 ort Worms
-titel Fahrzeugaufbereitung Worms nach dem Winter | HC
+titel Fahrzeugaufbereitung Worms: 5 klare Schritte nach dem Winter
 text Salz raus, Glanz rein: Fahrzeugaufbereitung für Worms nach der kalten Jahreszeit. Teppiche, Radkästen, Lack und Scheiben in einem Termin in Oppau.
 worte Fahrzeugaufbereitung, Worms, Frühjahrsputz, Salzränder, Unterboden
 h1 Fahrzeugaufbereitung für *Worms*: Frühjahrsputz fürs ganze Auto
@@ -97,7 +100,7 @@ Schreiben Sie uns Modell, Wunschwoche und ob innen, außen oder beides gemacht w
 
 === fahrzeugaufbereitung/viernheim/ | Professionelle Fahrzeugaufbereitung Viernheim
 ort Viernheim
-titel Fahrzeugaufbereitung Viernheim: Gebraucht gekauft | HC
+titel Fahrzeugaufbereitung Viernheim: 5 Schritte zum neuen Gefühl
 text Gerade einen Gebrauchten gekauft? Fahrzeugaufbereitung für Viernheim entfernt Spuren des Vorbesitzers aus Sitzen, Lüftung und Lack. In Oppau.
 worte Fahrzeugaufbereitung, Viernheim, Gebrauchtwagen, Innenraumreinigung, Vorbesitzer
 h1 Fahrzeugaufbereitung für *Viernheim*: Ihr Gebrauchter fängt neu an
@@ -141,14 +144,17 @@ Mit Pinsel, Mikrofaser und wenig Feuchtigkeit. Gespeicherte Telefone und Adresse
 Nach der Politur ist der beste Moment dafür. Ob einfache Versiegelung oder Keramik, hängt davon ab, wie lange Sie ihn fahren. Vergleich: [[Lackversiegelung]].
 ? Wechseln Sie den Innenraumfilter?
 Das erledigt Ihre Werkstatt schnell und günstig. Nach einem Gebrauchtkauf empfehlen wir es immer. Vor der Reinigung ist der richtige Zeitpunkt.
+? Was sehe ich mir beim Gebrauchtwagen gleich nach dem Kauf an?
+Heben Sie die Matten an und fühlen Sie, ob der Teppich trocken ist. Riechen Sie an der Lüftung und sehen Sie unter den Sitzen nach. Im Sonnenlicht erkennen Sie nachlackierte Flächen am Farbton. Schicken Sie uns Bilder, dann planen wir den Umfang.
+
 ## Kontakt | Neuzugang *vorstellen*
 Schicken Sie uns das Inserat oder ein paar Fotos und schreiben Sie, was Sie stört. Wir sagen Ihnen, womit Sie am besten anfangen und was das kostet.
 
 === fahrzeugaufbereitung/bad-duerkheim/ | Professionelle Fahrzeugaufbereitung Bad Dürkheim
 ort Bad Dürkheim
-titel Fahrzeugaufbereitung Bad Dürkheim: Cabrio-Pflege | HC
+titel Fahrzeugaufbereitung Bad Dürkheim: Cabrio, 5 klare Schritte
 text Verdeck, Leder, Lack: Fahrzeugaufbereitung für Cabrios und Sonntagsautos aus Bad Dürkheim. Vor der Saison oder vor der Winterpause, in Oppau.
-worte Fahrzeugaufbereitung, Cabrio, Verdeckpflege, Lederpflege, Weinstraße
+worte Fahrzeugaufbereitung, Dürkheim, Cabrio, Verdeckpflege, Lederpflege
 h1 Fahrzeugaufbereitung für *Bad Dürkheim*: Pflege für offene Autos
 ## Einleitung
 Offen durch Kallstadt und Wachenheim, die Sonne im Gesicht: Dafür kauft man ein Cabrio. Staub, Pollen und Sonnencreme fahren mit. Wir pflegen Verdeck, Leder und Lack von Autos aus Bad Dürkheim, damit der nächste schöne Tag sofort beginnen kann.
@@ -189,12 +195,15 @@ Oft reicht es, die Dichtungen zu reinigen und mit Gummipflege einzureiben. Bleib
 Sauber, trocken und mit geschlossenem Dach. Eine atmungsaktive Hülle hält Staub fern. Unter Plastikfolie bildet sich Feuchtigkeit, die Lack und Stoff schadet.
 ? Bereiten Sie auch Oldtimer auf?
 Ja, nach vorheriger Besichtigung. Alter Lack verträgt oft nur sanfte Mittel, und manche Patina möchte ihr Besitzer behalten. Beides klären wir vor dem Auftrag.
+? Gehören Verdeckpflege und Lederpflege in einen Termin?
+Ja, das spart einen Weg. Erst reinigen wir das Verdeck und lassen es trocknen, in der Zwischenzeit kommt das Leder an die Reihe. Bei offenen Autos zählt das doppelt, weil Sonne und Fahrtwind die Sitze schneller austrocknen.
+
 ## Kontakt | Cabrio *anmelden*
 Nennen Sie uns Modell, Baujahr, Art des Dachs und Ihren Wunschmonat. Mit Fotos von Verdeck und Leder planen wir den Termin und melden uns mit Preisen.
 
 === fahrzeugaufbereitung/heidelberg/ | Professionelle Fahrzeugaufbereitung Heidelberg
 ort Heidelberg
-titel Fahrzeugaufbereitung Heidelberg für Dienstwagen | HC
+titel Fahrzeugaufbereitung Heidelberg: 1 Termin, klare Rechnung
 text Dienstwagen, Praxisauto, Kundentermine: Fahrzeugaufbereitung für Heidelberg mit planbarem Ablauf. Innenraum und Lack aus einer Hand in Oppau.
 worte Fahrzeugaufbereitung, Heidelberg, Dienstwagen, Innenreinigung, Firmenfahrzeug
 h1 Fahrzeugaufbereitung für *Heidelberg*: Der Dienstwagen macht guten Eindruck
@@ -238,14 +247,17 @@ Mit einem trockenen, sauberen Mikrofasertuch ohne Druck. Bei Fettfilm leicht anf
 Es wird mit einem milden Mittel gereinigt und danach aufgebürstet, bis die Fasern wieder stehen. Fettige Pflegemittel ruinieren das Material.
 ? Lohnt sich das kurz vor der Rückgabe noch?
 Ja, wenn mindestens einige Wochen Zeit sind. Dann können auch Kratzer und Felgen bearbeitet werden, falls sich das nach Rechnung lohnt.
+? Was ist beim Firmenfahrzeug vor dem Termin zu beachten?
+Nehmen Sie Unterlagen, Tankkarte und Datenträger heraus. Löschen Sie gekoppelte Telefone, wenn das Auto den Fahrer wechselt. Nennen Sie uns die Rechnungsadresse und wer in Ihrem Betrieb Zusatzarbeiten freigibt.
+
 ## Kontakt | Dienstwagen *einplanen*
 Schicken Sie uns Modell, mögliche Tage und den gewünschten Umfang. Bei mehreren Fahrzeugen reicht eine kurze Liste. Wir antworten mit Angebot und Uhrzeiten.
 
 === fahrzeugaufbereitung/gruenstadt/ | Professionelle Fahrzeugaufbereitung Grünstadt
 ort Grünstadt
-titel Fahrzeugaufbereitung Grünstadt: Hund, Wald & Feld | HC
+titel Fahrzeugaufbereitung Grünstadt: 4 Pfoten, klarer Ablauf | HC
 text Pfoten, Haare, Matsch: Fahrzeugaufbereitung für Grünstadt und das Leiningerland. Wir reinigen Kofferraum, Polster und Lack nach vielen Ausflügen.
-worte Fahrzeugaufbereitung, Grünstadt, Hundehaare, Kofferraum, Geländewagen
+worte Fahrzeugaufbereitung, Grünstadt, Hundehaare, Geländewagen, Polster
 h1 Fahrzeugaufbereitung für *Grünstadt*: Nach Wald, Feld und Hund
 objekt 28844461 | Hund schaut aus dem Autofenster
 ## Einleitung
@@ -287,12 +299,15 @@ Sagen Sie uns das bitte vor dem Termin. Bei Befall braucht es zuerst eine Behand
 Schicken Sie uns Maße und Fotos. Wir sagen Ihnen, ob Platz und Aufwand passen. Mist und Einstreu müssen vorher vollständig entfernt sein.
 ? Lohnt sich eine Kofferraumwanne?
 Ja, wenn sie einen hohen Rand hat und genau passt. Darunter sammelt sich trotzdem Feuchtigkeit. Nehmen Sie sie alle paar Wochen heraus.
+? Wann passt der Termin beim Geländewagen am besten?
+Nach der Matschzeit und noch einmal vor dem Winter. Sitzt Erde in Falzen und Radläufen, hält sie dort Feuchtigkeit und fördert Rost. Zwischen den Terminen hilft gründliches Abspülen von unten. Nehmen Sie dafür Wasser ohne hohen Druck.
+
 ## Kontakt | Kofferraum *zeigen*
 Schreiben Sie uns Modell, Hunderasse und wie lange die letzte gründliche Reinigung her ist. Zwei Fotos dazu, und wir melden uns mit einer Preisspanne.
 
 === fahrzeugaufbereitung/maxdorf/ | Professionelle Fahrzeugaufbereitung Maxdorf
 ort Maxdorf
-titel Fahrzeugaufbereitung für Maxdorf: Feuchte & Geruch | HC
+titel Fahrzeugaufbereitung Maxdorf: Trocken und klar, 5 Schritte
 text Beschlagene Scheiben, muffige Luft? Fahrzeugaufbereitung für Maxdorf: Wir suchen die feuchte Stelle, reinigen den Innenraum und pflegen den Lack.
 worte Fahrzeugaufbereitung, Maxdorf, Feuchtigkeit, Schimmel, Geruchsentfernung
 h1 Fahrzeugaufbereitung für *Maxdorf*: Wenn das Auto muffig riecht
@@ -336,5 +351,8 @@ Nur bei stehendem Wasser in der Dämmung. Das zeigt die Messung. In leichten Fä
 Kurzfristig ja. Lassen Sie es nicht wochenlang so, denn Stecker unter dem Boden korrodieren. Bei Warnleuchten im Cockpit fahren Sie zuerst in die Werkstatt.
 ? Machen Sie in der Zeit auch den Lack?
 Ja, das bietet sich an. Während innen Luft durchzieht, können wir außen waschen, polieren und versiegeln. Umfang und Preis vereinbaren wir vorher.
+? Wann ist eine Geruchsentfernung sinnvoll?
+Erst wenn der Teppich trocken und die undichte Stelle geschlossen ist. Vorher kommt der Geruch mit dem nächsten Regen zurück. Nach dem Trocknen reinigen wir Stoffe und Lüftung, danach bleibt nur noch ein kleiner Rest zu behandeln.
+
 ## Kontakt | Geruch *beschreiben*
 Schreiben Sie uns, wann es riecht, wo es feucht ist und welches Auto Sie fahren. Wir schlagen einen Termin für die Suche nach der Ursache vor.

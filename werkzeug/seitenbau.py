@@ -54,6 +54,7 @@ def baue(s, nr, ziel, bereich, knopf):
     ort = s.get("ort")
     def bild(feld, breite, klasse=""):
         n, alt, *mehr = [x.strip() for x in s[feld].split("|")]; lage = f' style="object-position:{mehr[0]}"' if mehr and "," not in mehr[0] else ""
+        if feld == "objekt": alt = f"{s['worte'].split(', ')[0]}, Beispielbild: {alt}"
         return f'<img{klasse} loading="lazy" src="{foto(n, breite)}" width="{breite}" height="{breite * 5 // 4}" alt="{alt}"{lage}>'
     text = f'''<div class="auftakt-text">{{{{WEG}}}}
     <h1><strong class="auf">{i(s["h1"])}</strong></h1>

@@ -1,5 +1,5 @@
 === felgenaufbereitung/felgen-aufbereiten/ | Felgenaufbereitung
-titel Felgenaufbereitung: Rad reinigen, ausbessern, lackieren | HC
+titel Felgenaufbereitung: In 5 Schritten zum neuen Glanz | HC
 text Vom stumpfen Rad zur sauberen Fläche: Was zur Felgenaufbereitung gehört, wie sie abläuft, was den Preis bestimmt und wo die Grenzen liegen.
 worte Felgenaufbereitung, Felgenlackierung, Felgenreparatur, Alufelgen, Felgen
 h1 Felgenaufbereitung: Ihre Räder *sauber, glatt* und neu lackiert
@@ -33,7 +33,7 @@ Bei uns im Nordring 48 kommen Felge und Fahrzeug zusammen. Während die Räder i
 Sie sprechen von Anfang bis Ende mit derselben Person. Passt eine Aufbereitung für Ihr Rad nicht, erfahren Sie das vor dem Auftrag und bekommen einen Vorschlag, was stattdessen sinnvoll ist.
 ## Einzugsgebiet | Räder aus der *ganzen Region*
 Zu uns kommen Räder aus [[Felgenaufbereitung Ludwigshafen|Ludwigshafen]], [[Felgenaufbereitung Mannheim|Mannheim]], [[Felgenaufbereitung Frankenthal|Frankenthal]], [[Felgenaufbereitung Speyer|Speyer]], [[Felgenaufbereitung Worms|Worms]] und [[Felgenaufbereitung Heidelberg|Heidelberg]]. Auch für [[Felgenaufbereitung Mutterstadt|Mutterstadt]], [[Felgenaufbereitung Maxdorf|Maxdorf]], [[Felgenaufbereitung Bad Dürkheim|Bad Dürkheim]], [[Felgenaufbereitung Grünstadt|Grünstadt]] und [[Felgenaufbereitung Viernheim|Viernheim]] gibt es eine eigene Seite mit allen Angaben zu Anfahrt und Ablauf. Ist der Weg zu weit, übernimmt der [[Felgen-Abholservice|Abholservice]] die Räder bei Ihnen.
-## Fragen | Fragen zur *Aufbereitung*
+## Fragen | Fragen zur *Felgenaufbereitung*
 ? Muss der Reifen für die Aufbereitung herunter?
 Für einen sauberen Rand ist das der bessere Weg, denn der Reifen verdeckt einen Teil des Felgenhorns. Ob es bei Ihrem Schaden nötig ist, sagen wir Ihnen nach dem ersten Blick auf das Rad.
 ? Welche Räder nehmen Sie an?
@@ -46,13 +46,16 @@ Geben Sie ihm nach der Abholung Zeit zum vollständigen Durchhärten und waschen
 Ja, Silber, Anthrazit oder Schwarz sind ebenso möglich wie matt oder glänzend. Auffällige Töne finden Sie bei der [[Übersicht Felgenveredelung|Felgenveredelung]].
 ? Lohnt sich das für alte Winterräder?
 Winterfelgen leiden am stärksten unter Salz. Sitzt der Lack noch fest, hält eine Aufbereitung den Satz länger in gutem Zustand. Blüht das Metall großflächig, sagen wir Ihnen, ob sich der Aufwand im Vergleich zu einem gebrauchten Satz rechnet.
+? Was unterscheidet Felgenaufbereitung, Felgenreparatur und Felgenlackierung?
+Die Felgenreparatur behebt eine beschädigte Stelle. Bei der Felgenlackierung bekommt das Rad neue Farbe und Klarlack. Die Felgenaufbereitung umfasst beides und beginnt mit der gründlichen Reinigung. Bei Alufelgen prüfen wir vorher Tiefe und Lage jedes Schadens.
+
 ## Kontakt | Räder *aufbereiten lassen*
 Schreiben Sie uns, wie viele Räder es sind und welche Größe sie haben. Zwei Fotos dazu, und Sie bekommen eine Einschätzung mit Terminvorschlag.
 
 === felgenaufbereitung/felgeninstandsetzung/ | Felgeninstandsetzung
-titel Felgeninstandsetzung bei mehreren Schäden | HC-Autokosmetik
-text Kerben, Kratzer und abgeplatzter Lack an einem Rad: So prüfen wir die Felge, was sich instand setzen lässt und wann ein neues Rad die Antwort ist.
-worte Felgeninstandsetzung, Felgenreparatur, Felgenschaden, Leichtmetallfelge, Instandsetzung
+titel Felgeninstandsetzung: Klare Diagnose in 5 Schritten | HC
+text Felgeninstandsetzung bei Kerben, Kratzern und Lackschäden: So prüfen wir Ihr Rad, was sich instand setzen lässt und wann ein neues die Antwort ist.
+worte Felgeninstandsetzung, Felgenreparatur, Felgenschaden, Instandsetzung, Felgen
 h1 Felgeninstandsetzung, wenn ein Rad *mehrere Schäden* hat
 motiv schieber schaden glanzgedreht
 objekt 8712281 | Silberne Felge mit breiten, kantigen Speichen | 49 94, 30 34, 51 51, 73 62
@@ -84,7 +87,7 @@ Nicht jede Felge lässt sich instand setzen. Diese Auskunft bekommen Sie bei uns
 In Oppau schauen wir auf Räder und Karosserie zugleich. Hat der Rempler am Bordstein auch Schweller oder Stoßfänger erwischt, klären wir das in einem Gespräch. Sie brauchen dafür keinen zweiten Termin.
 ## Einzugsgebiet | Zwischen Pfalz und *Neckar*
 Die Werkstatt in Oppau erreichen Sie aus [[Felgenaufbereitung Ludwigshafen|Ludwigshafen]], [[Felgenaufbereitung Frankenthal|Frankenthal]] und [[Felgenaufbereitung Mannheim|Mannheim]] auf kurzem Weg. Aus [[Felgenaufbereitung Worms|Worms]], [[Felgenaufbereitung Heidelberg|Heidelberg]] und [[Felgenaufbereitung Grünstadt|Grünstadt]] kommen ebenfalls Räder zu uns. Steht Ihr Auto nach einem Rempler besser still, schicken Sie zuerst Fotos und fragen nach der [[Felgen-Abholservice|Abholung der Räder]]. Sie liegt im Norden der Stadt.
-## Fragen | Fragen zur *Instandsetzung*
+## Fragen | Fragen zur *Felgeninstandsetzung*
 ? Meine Felge hat einen Schlag. Lässt sie sich richten?
 Verbogene Pkw-Räder richten wir nicht. Die Richtlinie des Bundesverkehrsministeriums schließt Richten, Schweißen und Arbeiten mit Wärme aus, weil sich das Gefüge des Metalls verändert. So ein Rad wird ersetzt.
 ? Wie erkenne ich, ob das Rad verzogen ist?
@@ -97,12 +100,15 @@ Die Richtlinie sieht nur eine Aufbereitung je Rad vor. Sagen Sie uns, was Sie ü
 [ERGÄNZEN: So dokumentiert HC-Autokosmetik die Instandsetzung für den Kunden]
 ? Kann nur ein Rad gemacht werden?
 Ja. Damit der Farbton zu den drei anderen passt, bringen Sie bitte ein zweites Rad als Muster mit.
+? Wann reicht eine Felgenreparatur, wann braucht es die Felgeninstandsetzung?
+Ein einzelner Felgenschaden am Rand ist ein Fall für die Felgenreparatur. Treffen Kerben, Kratzer und loser Lack auf einem Rad zusammen, ist die Felgeninstandsetzung der richtige Weg. Dabei bearbeiten wir alle Schäden in einem Durchgang und lackieren das Rad danach neu.
+
 ## Kontakt | Schäden *prüfen lassen*
 Fotografieren Sie jede beschädigte Stelle einmal aus der Nähe und das ganze Rad von vorn. Wir schauen uns die Bilder an und melden uns mit einer Einschätzung.
 
-=== felgenaufbereitung/bordsteinschaeden/ | Felgenaufbereitung bei Bordsteinschäden
-titel Bordsteinschaden an der Felge reparieren | HC-Autokosmetik
-text Beim Einparken am Bordstein entlanggeschrammt? Was am Felgenrand passiert ist, was wir reparieren dürfen und wie die Kante wieder glatt wird.
+=== felgenaufbereitung/bordsteinschaden/ | Felgenaufbereitung bei Bordsteinschäden
+titel Bordsteinschaden: Sichere Reparatur in 5 Schritten | HC
+text Bordsteinschaden nach dem Einparken? Was am Felgenrand passiert ist, was wir reparieren dürfen und wie die Kante wieder glatt wird.
 worte Bordsteinschaden, Felgenrand, Felgenhorn, Felgenreparatur, Bordsteinkratzer
 h1 Bordsteinschaden an der Felge: *Die Kante* wird wieder glatt
 motiv schieber schaden glanzgedreht 40 104 3
@@ -148,13 +154,16 @@ Eine Vollkasko kann selbst verursachte Schäden abdecken. Vergleichen Sie vorher
 Dann bekommen Sie von uns ein klares Nein. Mehr als einen Millimeter tiefe Schäden im Metall dürfen bei Pkw-Rädern nicht aufbereitet werden.
 ? Kann der Schaden beim Reifenwechsel gleich mitgemacht werden?
 Das ist ein guter Zeitpunkt, weil die Räder ohnehin vom Auto sind. Vereinbaren Sie den Termin bei uns vor dem Wechsel. Dann liegt der Satz bereit, sobald die anderen Räder montiert sind, und Sie sparen einen Weg.
+? Ist ein Bordsteinkratzer schon ein Bordsteinschaden?
+Ein Bordsteinkratzer sitzt im Lack, ein Bordsteinschaden reicht bis ins Metall am Felgenhorn. Beides gehört früh behandelt, weil Wasser und Salz am Felgenrand unter den Lack kriechen. Die Felgenreparatur beginnt deshalb immer mit einer Messung: Erst die Tiefe zeigt, was möglich ist.
+
 ## Kontakt | Bordsteinschaden *zeigen*
 Ein Foto vom ganzen Rad, eines von der Kante mit einer Münze daneben. Mehr brauchen wir für den Anfang nicht, die Einschätzung kommt per Nachricht.
 
 === felgenaufbereitung/felgenkratzer-entfernen/ | Felgenkratzer entfernen
-titel Felgenkratzer entfernen: Lack oder Metall? | HC
-text Kratzer auf der Speiche lassen sich gut behandeln, solange sie flach sind. So testen Sie die Tiefe selbst und so entfernen wir die Spur.
-worte Felgenkratzer, Kratzer, Felgenlack, Klarlack, Felgenpolitur
+titel Felgenkratzer entfernen: Der sichere Weg in 5 Schritten
+text Felgenkratzer auf der Speiche lassen sich gut behandeln, solange sie flach sind. So testen Sie die Tiefe selbst und so entfernen wir die Spur.
+worte Felgenkratzer, Kratzer, Felgenlack, Felgenpolitur, Lackstift
 h1 Felgenkratzer entfernen, bevor *Wasser und Salz* hineinkriechen
 motiv schieber schaden chrom 9 41 2.5
 objekt 17207531 | Schwarz glänzende Felge mit schlanken Speichen | 66 27, 80 47, 38 68, 50 49
@@ -199,12 +208,15 @@ Außerhalb der äußeren fünf Zentimeter lässt die Richtlinie für Pkw-Räder 
 Mit einer [[Felgen-Keramikversiegelung]]. Bremsstaub haftet darauf schlechter, und beim Waschen müssen Sie weniger reiben. Weniger Reiben heißt weniger neue Kratzer.
 ? Kann ich den Kratzer mit einem Lackstift ausbessern?
 Als schneller Schutz vor Wasser ist das in Ordnung. Unsichtbar wird die Stelle damit selten, weil der Stift dicker aufträgt als die Umgebung. Schreiben Sie uns später dazu, dass schon ein Stift benutzt wurde, dann nehmen wir die alte Farbe zuerst ab.
+? Genügt eine Felgenpolitur oder muss neuer Felgenlack darauf?
+Sitzt die Spur nur in der obersten Schicht, nimmt die Felgenpolitur sie weg. Ist der Felgenlack durchtrennt, wird die Stelle geschliffen, grundiert und neu lackiert. Der Test dafür dauert einen Moment: Bleibt der Fingernagel hängen, hilft Polieren allein nicht mehr.
+
 ## Kontakt | Kratzer *einschätzen lassen*
 Schreiben Sie dazu, ob der Fingernagel hängen bleibt, und schicken Sie ein Foto im schrägen Licht. Wir antworten mit einer Einschätzung und einem Termin.
 
 === felgenaufbereitung/felgen-entlacken/ | Felgen entlacken
-titel Felgen entlacken: alte Schichten herunter | HC-Autokosmetik
-text Blasen, Abplatzer und mehrere Farbschichten übereinander: Wann Felgen entlackt werden, wie es danach weitergeht und was für Pkw-Räder gilt.
+titel Felgen entlacken: In 5 Schritten sicher zum Metall | HC
+text Felgen entlacken bei Blasen, Abplatzern und mehreren Farbschichten: Wann es nötig ist, wie es danach weitergeht und was für Pkw-Räder gilt.
 worte Entlacken, Felgenentlackung, Lackschichten, Abbeizen, Neulackierung
 h1 Felgen entlacken: *Alte Schichten* runter, neue Farbe drauf
 motiv schieber schwarz glanzgedreht
@@ -252,12 +264,15 @@ Ja, die eingegossenen Angaben zu Größe, Einpresstiefe und Hersteller bleiben e
 Das ist bei Pkw-Rädern heikel, weil nach dem Entlacken ein vollständiger, geprüfter Lackaufbau dazugehört. Sprechen Sie uns vorher an. Bei Motorrad- und Kleinteilen, die nichts tragen, geben wir die Teile auf Absprache roh an Sie zurück.
 ? Wie viele Schichten verträgt eine Felge?
 Eine feste Zahl gibt es dafür nicht. Entscheidend ist, ob Kanten, Bohrungen und Anlageflächen noch sauber sind. Trägt der Lack dort zu dick auf, ist Entlacken der richtige Schritt.
+? Wie hängen Felgenentlackung und Neulackierung zusammen?
+Nach der Felgenentlackung liegt das Metall offen. Kratzer, Korrosion und alte Reparaturen sind jetzt sichtbar und lassen sich ausbessern. Für die Neulackierung folgen Grundierung, Farbe und Klarlack. Bei vielen alten Lackschichten braucht das Abbeizen mehrere Durchgänge.
+
 ## Kontakt | Alten Lack *loswerden*
 Zeigen Sie uns die Stellen, an denen sich der Lack löst. Schreiben Sie dazu, welche Farbe danach auf die Felgen soll, dann rechnen wir beides zusammen.
 
 === felgenaufbereitung/abholservice/ | Felgen-Abholservice
-titel Felgen-Abholservice für die Region Ludwigshafen | HC
-text Sie nennen Ort und Adresse, wir holen Ihre abmontierten Felgen ab. So bereiten Sie die Übergabe vor und so kommen die Räder zurück.
+titel Felgen-Abholservice: Bequem in 5 Schritten nach Oppau | HC
+text Unser Abholservice für Felgen: Sie nennen Ort und Adresse, wir holen die abmontierten Räder ab. So läuft die Übergabe und so kommen sie zurück.
 worte Abholservice, Felgenabholung, Radsatz, Felgentransport, Abholung
 h1 Felgen-Abholservice: *Wir holen Ihre Räder* bei Ihnen ab
 motiv karte
@@ -290,7 +305,7 @@ Wer Ihre Räder abholt, weiß auch, was mit ihnen passieren soll. Sie müssen de
 Alle Arbeiten laufen in unserer Werkstatt im Nordring 48. Wenn Sie möchten, kommen Sie zwischendurch vorbei und sehen sich an, wie weit Ihre Felgen sind. Der fertige Satz liegt dort zusammen, beschriftet wie bei der Übergabe.
 ## Einzugsgebiet | Hier holen wir *Felgen* ab
 Wir holen Räder in [[Felgenaufbereitung Ludwigshafen|Ludwigshafen]], [[Felgenaufbereitung Mannheim|Mannheim]], [[Felgenaufbereitung Frankenthal|Frankenthal]], [[Felgenaufbereitung Mutterstadt|Mutterstadt]], [[Felgenaufbereitung Speyer|Speyer]], [[Felgenaufbereitung Worms|Worms]], [[Felgenaufbereitung Viernheim|Viernheim]], [[Felgenaufbereitung Bad Dürkheim|Bad Dürkheim]], [[Felgenaufbereitung Heidelberg|Heidelberg]], [[Felgenaufbereitung Grünstadt|Grünstadt]] und [[Felgenaufbereitung Maxdorf|Maxdorf]]. Ihr Ort steht nicht dabei? Schreiben Sie uns die Postleitzahl, dann schauen wir, ob er auf dem Weg liegt. Alle Räder kommen zu uns in die Werkstatt nach Oppau.
-## Fragen | Fragen zur *Abholung*
+## Fragen | Fragen zum *Abholservice*
 ? Montieren Sie die Räder vor Ort ab?
 [ERGÄNZEN: Montage beim Kunden ja oder nein]. Am schnellsten geht es, wenn die Felgen bei der Abholung schon bereitliegen.
 ? Können die Reifen auf den Felgen bleiben?
@@ -305,5 +320,8 @@ Der Abholservice gilt für Felgen. Für Politur, Innenreinigung oder Versiegelun
 Ja, Nachbarn, Familie oder der Hausmeister reichen aus. Schreiben Sie uns Namen und Telefonnummer der Person dazu.
 ? Wie schütze ich lackierte Felgen für den Weg?
 Legen Sie zwischen die Räder eine Decke oder Pappe. Mehr müssen Sie nicht tun, das Einladen und Sichern übernehmen wir.
+? Was gehört in die Anfrage für den Felgentransport?
+Nennen Sie uns für die Felgenabholung Ort, Adresse und Radgröße. Schreiben Sie dazu, ob ein einzelnes Rad oder ein kompletter Radsatz bereitliegt. Mit zwei Fotos verbinden wir die Abholung gleich mit einer ersten Einschätzung. Den Termin für den Abholservice stimmen wir per WhatsApp oder Telefon ab.
+
 ## Kontakt | Abholung *vereinbaren*
 Schreiben Sie uns Ihre Adresse, die Zahl der Räder und zwei Tage, an denen jemand da ist. Wir bestätigen den Termin und nennen die Kosten vorab.

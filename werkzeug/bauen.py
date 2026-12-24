@@ -4,6 +4,8 @@ import json, pathlib, html, re, sys
 from html.parser import HTMLParser
 sys.path.insert(0, str(pathlib.Path(__file__).parent)); import seitenbau as SB
 W = pathlib.Path(__file__).parent
+# Vor dem Umzug auf die eigene Domain LIVE = True setzen: Seiten werden für Suchmaschinen freigegeben, die Fehlerseite bekommt ihre festen Pfade
+LIVE, DOMAIN = False, "https://www.hc-autokosmetik.de/"
 L = {
  "Felgenaufbereitung": ["Felgenaufbereitung","Felgeninstandsetzung","Bordsteinschäden","CNC-Glanzdrehen","Felgenkratzer entfernen","Felgen entlacken","Felgen-Abholservice"],
  "Felgenveredelung": ["Pulverbeschichtung","Chromoptik","Candy-Farben","Hochglanzverdichtung","Keramikversiegelung für Felgen","Pulverbeschichtung von Motorradteilen","Pulverbeschichtung von Kleinteilen","Entlackung von Teilen bis 1 m²"],
@@ -37,7 +39,7 @@ assert len(NAMEN) == 36 + 37 + 3
 NAMEN |= {"Über uns", "Kontakt", "Impressum", "Datenschutz", "404"}
 ZIEL = {"Übersicht Felgenaufbereitung": "felgenaufbereitung/", "CNC-Glanzdrehen": "felgenaufbereitung/cnc-glanzdrehen/", "Felgenaufbereitung Mannheim": "felgenaufbereitung/mannheim/"}
 TEXTE = SB.lies(); ZIEL |= {s["name"]: p for p, s in TEXTE.items()}
-FEST = {"Übersicht Felgenveredelung": "felgenveredelung/", "Übersicht Fahrzeugaufbereitung": "fahrzeugaufbereitung/", "Über uns": "ueber-uns/", "Kontakt": "kontakt/", "Impressum": "impressum/", "Datenschutz": "datenschutz/", "404": "404.html"}
+FEST = {"Übersicht Felgenveredelung": "felgenveredelung/", "Übersicht Fahrzeugaufbereitung": "fahrzeugaufbereitung/", "Über uns": "ueber-uns-werkstatt/", "Kontakt": "kontakt/", "Impressum": "impressum/", "Datenschutz": "datenschutz/", "404": "404.html"}
 ZIEL |= FEST
 assert ZIEL.keys() == NAMEN, ZIEL.keys() ^ NAMEN
 ziel = lambda name: f'href="{ZIEL[name]}"'
@@ -65,25 +67,24 @@ t = (W / "vorlage.html").read_text(encoding="utf8")
 for k, v in {"{{NAV}}": nav, "{{MOBIL}}": mobil, "{{INDEX}}": index, "{{WAND}}": wand, "{{ORTE}}": orte, "{{INSTA}}": INSTAGRAM, "{{SZENEN}}": szenen, "{{PUNKTE}}": punkte, "{{BEREICHE}}": wahl, "{{NETZ}}": netz, "{{WA}}": WA, "{{TEL}}": TELEFON, "{{ANZAHL}}": str(BEWERTUNGEN), "{{STAND}}": STAND}.items():
     assert k in t; t = t.replace(k, v)
 t = re.sub(r'data-l="(.+?)"', lambda m: ziel(m[1]), t)
-(W.parent / "index.html").write_text(t, encoding="utf8", newline="\n")
 
 # Unterseiten: Datei in seiten/, Titel, Beschreibung, Brotkrumen, Überschrift und Satz am Formular
 SEITEN = {
- "felgenaufbereitung/": ("felgenaufbereitung", "Felgenaufbereitung: Schaden finden, Lösung sehen | HC", "Bordsteinschaden, Kratzer, alter Lack oder milchige Glanzfläche: So finden Sie die passende Felgenaufbereitung, auch mit Abholservice.",
+ "felgenaufbereitung/": ("felgenaufbereitung", "Felgenaufbereitung: 4 Schäden, klare Lösung | HC", "Bordsteinschaden, Kratzer, alter Lack oder milchige Glanzfläche: So finden Sie die passende Felgenaufbereitung, auch mit Abholservice.",
   ["Felgenaufbereitung"], "Felgenaufbereitung", "Felge <em>zeigen</em>", "Schicken Sie uns zwei Fotos Ihrer Felge per WhatsApp oder über das Formular. Wir sagen Ihnen, welche Leistung passt, und schlagen einen Termin vor."),
- "felgenaufbereitung/cnc-glanzdrehen/": ("cnc-glanzdrehen", "CNC-Glanzdrehen für Felgen: Ablauf und Kosten | HC", "Glanzgedrehte Felgen mit Kratzern oder milchigen Stellen: So läuft CNC-Glanzdrehen ab, wovon der Preis abhängt und was im Straßenverkehr gilt.",
+ "felgenaufbereitung/cnc-glanzdrehen/": ("cnc-glanzdrehen", "CNC-Glanzdrehen für Felgen: Ablauf und Preis in 5 Schritten", "CNC-Glanzdrehen bei Kratzern oder milchigen Stellen: So läuft das Verfahren ab, davon hängt der Preis ab und das gilt im Straßenverkehr.",
   ["Felgenaufbereitung", "CNC-Glanzdrehen"], "CNC-Glanzdrehen", "Glanzdrehen <em>anfragen</em>", "Schicken Sie uns zwei Fotos Ihrer Felge per WhatsApp oder über das Formular. Sie bekommen eine Einschätzung und einen Terminvorschlag für die Werkstatt in Oppau."),
- "felgenaufbereitung/mannheim/": ("mannheim", "Felgenaufbereitung für Mannheim mit Abholung | HC", "Bordsteinschaden, Kratzer oder stumpfer Lack? Felgenaufbereitung für Mannheim in der Werkstatt Oppau, mit Abholservice und Einschätzung per Foto.",
+ "felgenaufbereitung/mannheim/": ("mannheim", "Felgenaufbereitung Mannheim: 5 Schritte, bequem abgeholt", "Bordsteinschaden, Kratzer oder stumpfer Lack? Felgenaufbereitung für Mannheim in der Werkstatt Oppau, mit Abholservice und Einschätzung per Foto.",
   ["Felgenaufbereitung", "Mannheim"], "Felgenaufbereitung für Mannheim", "Felgen aus Mannheim <em>anfragen</em>", "Schreiben Sie uns Stadtteil und Radgröße und schicken Sie zwei Fotos mit. Wir melden uns mit einer Einschätzung und klären, ob Sie bringen oder wir abholen."),
 }
 ALLGEMEIN = {
- "Übersicht Felgenveredelung": ("Felgenveredelung: Farben und Oberflächen im Vergleich | HC", "Schwarz, Chromoptik, Candy-Rot, Candy-Blau oder Bronze: Vergleichen Sie Oberflächen an derselben Felge und finden Sie die passende Leistung.",
+ "Übersicht Felgenveredelung": ("Felgenveredelung: 5 Oberflächen im Vergleich | HC", "Felgenveredelung in Schwarz, Chromoptik, Candy-Rot, Candy-Blau oder Bronze: Vergleichen Sie fünf Oberflächen an derselben Felge.",
   ["Felgenveredelung"], "Felgenveredelung", "Oberfläche <em>anfragen</em>", "Schreiben Sie uns Zollgröße und Wunschfarbe und schicken Sie ein Foto der Räder mit. Wir sagen Ihnen, welche Verfahren möglich sind, und schlagen einen Termin vor."),
- "Übersicht Fahrzeugaufbereitung": ("Fahrzeugaufbereitung: 21 Leistungen im Überblick | HC", "Lack, Innenraum, Scheiben, Dellen: Gehen Sie einmal um das Auto und finden Sie unter 21 Leistungen die passende Fahrzeugaufbereitung.",
+ "Übersicht Fahrzeugaufbereitung": ("Fahrzeugaufbereitung: 21 Leistungen, klarer Überblick | HC", "Lack, Innenraum, Scheiben, Dellen: Gehen Sie einmal um das Auto und finden Sie unter 21 Leistungen die passende Fahrzeugaufbereitung.",
   ["Fahrzeugaufbereitung"], "Fahrzeugaufbereitung", "Ihr Auto <em>anmelden</em>", "Schreiben Sie uns Modell und Baujahr und was gemacht werden soll. Mit zwei oder drei Fotos bekommen Sie eine Einschätzung und einen Terminvorschlag."),
- "Über uns": ("Über uns: Werkstatt für Auto und Felge in Oppau | HC", "HC-Autokosmetik im Nordring 48 in Ludwigshafen-Oppau: Lack, Innenraum und Felgen in einer Werkstatt. So arbeiten wir, das sagen Kunden auf Google.",
+ "Über uns": ("Über uns: Die Werkstatt in Oppau, direkt im Nordring 48 | HC", "HC-Autokosmetik in Ludwigshafen-Oppau: Lack, Innenraum und Felgen in einer Werkstatt. So arbeiten wir, das sagen Kunden auf Google.",
   ["Über uns"], "HC-Autokosmetik", "Lernen Sie uns <em>kennen</em>", "Schreiben Sie uns, worum es geht, oder rufen Sie an. Wir vereinbaren einen Termin in Oppau und sehen uns Auto oder Felgen gemeinsam mit Ihnen an."),
- "Kontakt": ("Kontakt und Anfahrt in Ludwigshafen-Oppau | HC", "Telefon, WhatsApp, Formular und Anfahrt: So erreichen Sie HC-Autokosmetik im Nordring 48 in Ludwigshafen-Oppau und bekommen eine Einschätzung.",
+ "Kontakt": ("Kontakt: Direkt zur Werkstatt, Nordring 48 in Oppau | HC", "Kontakt zu HC-Autokosmetik: Telefon, WhatsApp, Formular und Anfahrt zum Nordring 48 in Ludwigshafen-Oppau. Einschätzung mit Foto.",
   ["Kontakt"], "", "Kontakt", "Am schnellsten geht es mit einem Foto per WhatsApp. Sie können uns auch anrufen oder das Formular nutzen. Wir melden uns mit einer Einschätzung und einem Vorschlag für den Termin."),
  "Impressum": ("Impressum | HC-Autokosmetik Ludwigshafen", "Impressum von HC-Autokosmetik, Nordring 48 in Ludwigshafen-Oppau: Anbieter, Kontakt und Bildnachweis.", ["Impressum"], "", "", ""),
  "Datenschutz": ("Datenschutzerklärung | HC-Autokosmetik", "Welche Daten HC-Autokosmetik bei Webseite, Formular, Telefon und WhatsApp verarbeitet und welche Rechte Sie haben.", ["Datenschutz"], "", "", ""),
@@ -92,8 +93,8 @@ ALLGEMEIN = {
 # Ohne Anfrageformular, „Termin anfragen“ führt dort zur Kontaktseite
 OHNE_FORMULAR = {"impressum/", "datenschutz/", "404.html"}
 # Die Fehlerseite erscheint unter jeder falschen Adresse und braucht feste Pfade. Auf der eigenen Domain: "/"
-WURZEL = "/HC-Autokosmetik/"
-for k, v in ALLGEMEIN.items(): SEITEN[ZIEL[k]] = (ZIEL[k].strip("/").removesuffix(".html"), *v)
+WURZEL = "/" if LIVE else "/HC-Autokosmetik/"
+for k, v in ALLGEMEIN.items(): SEITEN[ZIEL[k]] = ("ueber-uns" if k == "Über uns" else ZIEL[k].strip("/").removesuffix(".html"), *v)
 # Wert im Anfrageformular: beim Fahrzeug der Bereich aus AUTO, sonst Felgen, Veredelung oder Teile
 def formularwert(name):
     x = next((k for k in ORTSSEITEN if any(name == f"{k} {o}" for o in ORTSSEITEN[k])), name)
@@ -101,23 +102,25 @@ def formularwert(name):
         if x in (LANG.get(y, y) for y in a[4]): return k
     if x in (LANG.get(y, y) for y in L["Felgenveredelung"]): return "Teile" if "Motorrad" in x or "Kleinteile" in x else "Veredelung"
     return "Felgen"
-bereich = lambda p: next(k for k in L if p.startswith(ZIEL["Übersicht " + k]))
+# Ortsseiten zu CNC, Pulver und Keramik liegen kurz im Hauptordner, damit die ganze Adresse unter 75 Zeichen bleibt (Rank Math)
+KURZ = {"cnc-glanzdrehen-": "Felgenaufbereitung", "pulverbeschichtung-": "Felgenveredelung", "keramikversiegelung-": "Fahrzeugaufbereitung"}
+bereich = lambda p: next((k for a, k in KURZ.items() if p.startswith(a)), None) or next(k for k in L if p.startswith(ZIEL["Übersicht " + k]))
 # Fokus-Keyword für Rank Math zuerst, danach vier einzelne Wörter. Die übrigen Seiten haben sie in texte/ (Feld worte)
-KEYWORDS = {"": "Autokosmetik, Felgenaufbereitung, Fahrzeugaufbereitung, Ludwigshafen, Felgenveredelung",
- "felgenaufbereitung/": "Felgenaufbereitung, Ludwigshafen, Felgen, Bordsteinschaden, Kratzer",
- "felgenaufbereitung/cnc-glanzdrehen/": "Glanzdrehen, CNC, Felgen, Ludwigshafen, Aluminiumfelgen",
- "felgenaufbereitung/mannheim/": "Felgenaufbereitung, Mannheim, Felgen, Abholung, Bordsteinschaden",
- "felgenveredelung/": "Felgenveredelung, Felgenfarbe, Chromoptik, Bronze, Oberfläche",
- "fahrzeugaufbereitung/": "Fahrzeugaufbereitung, Autoaufbereitung, Lack, Innenraum, Scheiben",
- "ueber-uns/": "Autokosmetik, Werkstatt, Oppau, Lack, Felgen", "kontakt/": "Kontakt, Anfahrt, Oppau, Termin, WhatsApp"}
+KEYWORDS = {"": "Fahrzeugaufbereitung, Felgenaufbereitung, Ludwigshafen, Dellenentfernung, Lackaufbereitung",
+ "felgenaufbereitung/": "Felgenaufbereitung, Bordsteinschaden, Felgeninstandsetzung, Felgenkratzer, Abholservice",
+ "felgenaufbereitung/cnc-glanzdrehen/": "Glanzdrehen, CNC, Klarlack, Ludwigshafen, Aluminiumfelgen",
+ "felgenaufbereitung/mannheim/": "Felgenaufbereitung, Mannheim, Abholung, Bordsteinschaden, Klarlack",
+ "felgenveredelung/": "Felgenveredelung, Chromoptik, Candy, Bronze, Spiegelglanz",
+ "fahrzeugaufbereitung/": "Fahrzeugaufbereitung, Autoaufbereitung, Innenraum, Politur, Leasingrückgabe",
+ "ueber-uns-werkstatt/": "Werkstatt, Autokosmetik, Oppau, Handwerk, Nordring", "kontakt/": "Kontakt, Anfahrt, Werkstatt, Formular, Einschätzung"}
 KEYWORDS = {k: v.split(", ") for k, v in KEYWORDS.items()} | {p: s["worte"].split(", ") for p, s in TEXTE.items()}
-INHALT, FORMULAR = {}, {"ueber-uns/": "", "kontakt/": "", "felgenveredelung/": "Veredelung", "fahrzeugaufbereitung/": "Ganzes Auto"}
+INHALT, FORMULAR = {}, {"ueber-uns-werkstatt/": "", "kontakt/": "", "felgenveredelung/": "Veredelung", "fahrzeugaufbereitung/": "Ganzes Auto"}
 for nr, (p, s) in enumerate(TEXTE.items()):
     FORMULAR[p] = formularwert(s["name"]); INHALT[p] = SB.baue(s, nr, ziel, FORMULAR[p], WA)
-    weg = [bereich(p)] + ([LANG.get("Pulverbeschichtung") if "Pulver" in s["name"] else s["name"].removesuffix(" " + s["ort"])] if "ort" in s and p.count("/") == 3 else []) + [s.get("ort", s["name"])]
+    weg = [bereich(p)] + ([LANG.get("Pulverbeschichtung") if "Pulver" in s["name"] else s["name"].removesuffix(" " + s["ort"])] if "ort" in s and p.startswith(tuple(KURZ)) else []) + [s.get("ort", s["name"])]
     anliegen = s["name"].removesuffix(s["ort"]) + "für " + s["ort"] if "ort" in s else s["name"]
     SEITEN[p] = ("", s["titel"], s["text"], weg, anliegen, SB.inline(s["teile"]["Kontakt"][0][0], ziel), SB.inline(" ".join(s["teile"]["Kontakt"][1]), ziel))
-    assert len(s["worte"].split(", ")) == 5 and " " not in "".join(s["worte"].split(", ")), p
+    assert len(s["worte"].split(", ")) == 5 and " " not in "".join(s["worte"].split(", ")).replace("Smart Repair", ""), p
     assert 5 <= len(re.findall(r"[\w\-]+", s["h1"])) <= 10, (p, s["h1"])
 assert set(SEITEN) == set(ZIEL.values()), set(SEITEN) ^ set(ZIEL.values())
 for i in (1, 2): x = [s[i] for s in SEITEN.values()]; assert len(x) == len(set(x)), "Titel oder Beschreibung doppelt"
@@ -143,12 +146,54 @@ zweifotos = f"""<div class="zwei"><p><b>Diese zwei Fotos reichen</b></p>
     <figure><img loading="lazy" src="bilder/felge-schaden.webp" width="955" height="955" alt="Beispiel: ganze Felge gerade von vorn fotografiert"><figcaption>Das ganze Rad von vorn</figcaption></figure>
     <figure><i role="img" aria-label="Beispiel: Schaden am Felgenrand aus der Nähe"></i><figcaption>Der Schaden aus der Nähe</figcaption></figure>
     <a class="knopf gross linie" href="https://wa.me/4917664605068" target="_blank" rel="noopener">{WA}Fotos per WhatsApp schicken</a></div>"""
-def ortsindex(o):
+SPALTENBILD = {"Felgenaufbereitung": (5661690, "Dunkle Felgen im Regal"), "Felgenveredelung": (36202185, "Felgen in verschiedenen Farben an einer Wand"), "Fahrzeugaufbereitung": (32692329, "Grüner Metalliclack im Streiflicht")}
+def ortsindex(o, pfad):
+    wort = KEYWORDS[pfad][0]; hier = "" if pfad in FEST.values() else bereich(pfad)
     zeile = lambda x: f'<li><a {ziel(x + " " + o)}>{x} {o}</a></li>' if o in ORTSSEITEN.get(x, []) else f"<li><a {ziel(x)}>{html.escape(x)}</a></li>"
-    return "".join(f'<details open><summary><h3>{k}</h3></summary><ul>{"".join(zeile(LANG.get(x, x)) for x in v)}</ul></details>' for k, v in L.items())
+    return "".join(f'<details open><summary><h3>{k}</h3></summary><img loading="lazy" src="{foto(SPALTENBILD[k][0], 900)}" width="900" height="600" alt="{wort if k == hier else k}, Beispielbild: {SPALTENBILD[k][1]}"><ul>{"".join(zeile(LANG.get(x, x)) for x in v)}</ul></details>' for k, v in L.items())
 rundgang = stueck('<section class="rundgang"', '<div class="trenner">')
 rundgang = einmal(r'<p class="dach">.*?</h2>', '{{WEG}}<h1>Fahrzeugaufbereitung: <em>Was braucht Ihr Auto?</em></h1><p class="ein" data-teil="Einleitung">Tippen Sie auf eine Stelle am Auto oder wählen Sie einen Bereich. Sie sehen, was wir dort machen, und kommen mit einem Klick zur passenden Leistung. Alle 21 Leistungen stehen darunter in einer Liste. Gearbeitet wird in unserer Werkstatt in Oppau.</p>', rundgang)
 fehler = []
+# Inhaltsverzeichnis „Auf dieser Seite“. Die Klasse wp-block-rank-math-toc-block erkennt Rank Math als Inhaltsverzeichnis
+PUNKT = {"Beschreibung": ("leistung", "Leistung"), "Ablauf": ("ablauf", "Ablauf"), "Vorteile": ("vorteile", "Vorteile"), "Kosten": ("kosten", "Kosten"), "Warum": ("werkstatt", "Werkstatt"), "Einzugsgebiet": ("einzugsgebiet", "Einzugsgebiet"), "Fragen": ("fragen", "Fragen")}
+def verzeichnis(inhalt):
+    vorn, *teile = re.split(r"(?=<section )", inhalt); punkte = []
+    for i, x in enumerate(teile):
+        eigen = re.search(r' data-punkt="(.+?)"', x); arten = [a for a in re.findall(r'data-teil="(.+?)"', x) if a in PUNKT]
+        if eigen: kennung, name = re.sub(r"[^a-z0-9]+", "-", eigen[1].lower()), eigen[1]; x = x.replace(eigen[0], "", 1)
+        elif arten: kennung, name = PUNKT["Kosten" if "Kosten" in arten else arten[0]]; name = "Vorteile und Kosten" if {"Kosten", "Vorteile"} <= set(arten) else name
+        elif x.startswith('<section class="fragen'): kennung, name = PUNKT["Fragen"]
+        else: continue
+        assert " id=" not in x[:x.index(">")]; teile[i] = x.replace("<section ", f'<section id="{kennung}" ', 1); punkte.append((kennung, name))
+    assert len({k for k, _ in punkte}) == len(punkte) >= 2, punkte
+    if 'id="kontakt"' not in inhalt: punkte.append(("kontakt", "Anfragen"))
+    liste = "".join(f'<li><a href="#{k}">{n}</a></li>' for k, n in punkte)
+    return vorn + teile[0] + f'<nav class="wp-block-rank-math-toc-block ueberblick" aria-label="Auf dieser Seite"><div class="rand"><b>Auf dieser Seite</b><ul>{liste}</ul></div></nav>\n\n' + "".join(teile[1:])
+# Strukturierte Daten für Google und KI-Suchen. Nur belegte Angaben, keine Bewertungssterne, Öffnungszeiten erst nach Bestätigung
+ohne = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x)).replace("\u00ad", "").strip()
+FIRMA = {"@type": "AutomotiveBusiness", "@id": DOMAIN + "#betrieb", "name": "HC-Autokosmetik", "url": DOMAIN, "telephone": "+49 176 64605068", "email": "info@hc-autokosmetik.de", "image": DOMAIN + "bilder/vorschau.jpg", "logo": DOMAIN + "wp-content/uploads/2026/12/weiss-rot-scaled.png",
+ "description": "Fahrzeugaufbereitung, Felgenaufbereitung und Felgenveredelung in Ludwigshafen-Oppau.", "address": {"@type": "PostalAddress", "streetAddress": "Nordring 48", "postalCode": "67069", "addressLocality": "Ludwigshafen-Oppau", "addressRegion": "Rheinland-Pfalz", "addressCountry": "DE"},
+ "hasMap": "https://www.google.com/maps?cid=16977670567434882055", "areaServed": [{"@type": "City", "name": o} for o in ORTE], "sameAs": ["https://www.instagram.com/hcautokosmetik/", "https://www.tiktok.com/@hc.autokosmetik"], "knowsAbout": [LANG.get(x, x) for v in L.values() for x in v]}
+def daten(pfad, titel, text, inhalt, weg, leistung, ort):
+    u = DOMAIN + pfad; fragen = [(ohne(f), ohne(a)) for f, a in re.findall(r"<details><summary>(.+?)</summary><p>(.+?)</p></details>", inhalt, re.S) if "[ERGÄNZEN" not in a]
+    g = [FIRMA, {"@type": "WebSite", "@id": DOMAIN + "#webseite", "url": DOMAIN, "name": "HC-Autokosmetik", "inLanguage": "de-DE", "publisher": {"@id": DOMAIN + "#betrieb"}},
+         {"@type": {"ueber-uns-werkstatt/": "AboutPage", "kontakt/": "ContactPage"}.get(pfad, "WebPage"), "@id": u + "#seite", "url": u, "name": titel, "description": text, "inLanguage": "de-DE", "isPartOf": {"@id": DOMAIN + "#webseite"}, "about": {"@id": u + "#leistung" if leistung else DOMAIN + "#betrieb"}}]
+    if weg: g.append({"@type": "BreadcrumbList", "@id": u + "#pfad", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": DOMAIN + a} for i, (n, a) in enumerate([("Startseite", ""), *weg], 1)]}); g[2]["breadcrumb"] = {"@id": u + "#pfad"}
+    if leistung: g.append({"@type": "Service", "@id": u + "#leistung", "name": leistung, "serviceType": leistung.removesuffix(f" für {ort}"), "description": text, "url": u, "provider": {"@id": DOMAIN + "#betrieb"}, "areaServed": [{"@type": "City", "name": o} for o in ([ort] if ort else ORTE)]})
+    if fragen: g.append({"@type": "FAQPage", "@id": u + "#fragen", "mainEntity": [{"@type": "Question", "name": f, "acceptedAnswer": {"@type": "Answer", "text": a}} for f, a in fragen]})
+    j = json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False, separators=(",", ":")); assert "[ERGÄNZEN" not in j + titel + text and "</" not in j, pfad
+    zeilen = {"og:type": "website", "og:locale": "de_DE", "og:site_name": "HC-Autokosmetik", "og:title": titel, "og:description": text, "og:url": u, "og:image": DOMAIN + "bilder/vorschau.jpg", "og:image:width": "1200", "og:image:height": "630"}
+    return f'<link rel="canonical" href="{u}">\n' + "\n".join(f'<meta property="{k}" content="{html.escape(v)}">' for k, v in zeilen.items()) + f'\n<meta name="twitter:card" content="summary_large_image">\n<script type="application/ld+json">{j}</script>'
+SICHTBAR = "index, follow, max-image-preview:large, max-snippet:-1"
+OHNE_SUCHE = {"impressum/", "datenschutz/", "404.html"}
+robots = lambda p: ("noindex, follow" if p in OHNE_SUCHE else SICHTBAR) if LIVE else "noindex, nofollow"
+def pruefe(pfad, titel, text, s):
+    """Regeln aus dem Rank-Math-Test, die ohne WordPress prüfbar sind. Punkte misst rankmath.mjs"""
+    if not KEYWORDS.get(pfad): return
+    m = s[s.index("<main"):s.index("</main>")]; wort = KEYWORDS[pfad][0].lower(); alles = ohne(re.sub(r"<form.*?</form>", "", m, flags=re.S)).lower()
+    for was, ok in {"Titel": wort in titel.lower()[:30 + len(wort)], "Beschreibung": wort in text.lower(), "Zwischenüberschrift": any(wort in ohne(h).lower() for h in re.findall(r"<h[2-6].*?</h[2-6]>", m, re.S)), "Bildtext": any(wort in a.lower() for a in re.findall(r'alt="(.*?)"', m)), "Adresse bis 75 Zeichen": len(DOMAIN + pfad) <= 75, "Zahl im Titel": not pfad or bool(re.search(r"\d", titel))}.items():
+        if not ok: fehler.append(f"/{pfad} {wort}: fehlt in {was}")
+    fehler.extend(f"/{pfad} Keyword {w} fehlt im Text" for w in KEYWORDS[pfad] if w.lower() not in alles)
 for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     assert len(titel) <= 60 and len(text) <= 160, (pfad, len(titel), len(text))
     kopf, kontakt, fuss = t[:t.index("<main")], stueck('<section class="kontakt"', "</main>"), t[t.index("</main>"):]
@@ -159,21 +204,52 @@ for pfad, (datei, titel, text, weg, anliegen, frage, satz) in SEITEN.items():
     inhalt = INHALT.get(pfad) or (W / "seiten" / f"{datei}.html").read_text(encoding="utf8")
     krumen = "".join(f'<li><a {ziel(w if i else "Übersicht " + w)}>{w}</a></li>' if i < len(weg) - 1 else f'<li aria-current="page">{w}</li>' for i, w in enumerate(weg))
     for k, v in {"{{RUNDGANG}}": rundgang, "{{WEG}}": f'<nav class="krumen" aria-label="Pfad"><ol><li><a href="./">Startseite</a></li>{krumen}</ol></nav>', "{{HALLE}}": halle, "{{GOOGLE}}": google, "{{ZWEIFOTOS}}": zweifotos, "{{WA}}": WA, "{{KARTE}}": SB.karte(ORTE, True)}.items(): inhalt = inhalt.replace(k, v)
-    inhalt = re.sub(r"\{\{INDEX:(.+?)\}\}", lambda m: ortsindex(m[1]), inhalt)
+    inhalt = re.sub(r"\{\{INDEX:(.*?)\}\}", lambda m: ortsindex(m[1], pfad), inhalt)
     inhalt = re.sub(r"\{\{ORTSLINKS:(.+?)\}\}", lambda m: "".join(f'<a {ziel(m[1] + " " + o)} aria-label="{m[1]} {o}">{o}</a>' for o in ORTSSEITEN[m[1]]), inhalt)
     inhalt = re.sub(r'data-l="(.+?)"', lambda m: ziel(m[1]), inhalt); assert "{{" not in inhalt, pfad
     if pfad == "kontakt/": # hier steht das Formular oben und trägt die Hauptüberschrift
         inhalt, kontakt = einmal(r'<p class="dach">.*?</h2>', f'<nav class="krumen" aria-label="Pfad"><ol><li><a href="./">Startseite</a></li>{krumen}</ol></nav><h1><strong>Kontakt zu <em>HC-Autokosmetik</em> in Ludwigshafen-Oppau</strong></h1>', kontakt.replace("<h3>Kurz anfragen</h3>", "<h2>Kurz anfragen</h2>")), inhalt
+    if pfad == "kontakt/": inhalt, kontakt = verzeichnis(f"{inhalt}\n{kontakt}"), ""
+    elif pfad not in OHNE_FORMULAR: inhalt = verzeichnis(inhalt)
+    adressen = [(w, ZIEL[w if i else "Übersicht " + w]) if i < len(weg) - 1 else (w, pfad) for i, w in enumerate(weg)]
+    kopf = kopf.replace("{{SEO}}", "" if pfad == "404.html" else daten(pfad, titel, text, inhalt, adressen, anliegen if pfad in TEXTE or datei in ("cnc-glanzdrehen", "mannheim") else "", TEXTE.get(pfad, {}).get("ort", "Mannheim" if datei == "mannheim" else ""))).replace("{{ROBOTS}}", robots(pfad))
     s = f'{kopf}<main id="inhalt" data-leistung="{FORMULAR.get(pfad, "Felgen")}" data-anliegen="{anliegen}">\n{inhalt}\n{kontakt}{fuss}'
     if pfad in OHNE_FORMULAR: s = s.replace('href="#kontakt"', 'href="kontakt/#kontakt"')
     z = Zaehler(); z.feed(s)
     fehler += [f"{pfad} {k}: {w} Wörter, soll {WORTE[k]}" for k, w in z.zahl.items() if not WORTE[k][0] <= w <= WORTE[k][1]]
     if pfad not in EINFACH and not (z.zahl.keys() == WORTE.keys() and 770 <= sum(z.zahl.values()) <= 1230): fehler.append(f"{pfad} zusammen {sum(z.zahl.values())}, fehlt {WORTE.keys() - z.zahl.keys()}")
+    pruefe(pfad, titel, text, s)
     # Links zur Startseite und alle eigenen Dateien relativ, damit die Seite auch in einem Unterordner läuft
     hoch = WURZEL if pfad == "404.html" else "../" * pfad.count("/")
     s = s.replace('href="#start"', 'href="./"').replace(f'href="{pfad}"', f'href="{pfad}" aria-current="page"')
-    s = re.sub(r'(href|src)="(?=(?:bilder|css|js|schrift|felgenaufbereitung|felgenveredelung|fahrzeugaufbereitung|ueber-uns|kontakt|impressum|datenschutz)/)', rf'\1="{hoch}', s); s = re.sub(r'(srcset="|webp \d+w, )bilder/', rf'\1{hoch}bilder/', s); s = re.sub(r'href="\./(?=[#"])', f'href="{hoch}', s)
+    s = re.sub(r'(href|src)="(?=(?:bilder|css|js|schrift|felgenaufbereitung|felgenveredelung|fahrzeugaufbereitung|cnc-glanzdrehen-[a-z]+|pulverbeschichtung-[a-z]+|keramikversiegelung-[a-z]+|ueber-uns-werkstatt|kontakt|impressum|datenschutz)/)', rf'\1="{hoch}', s); s = re.sub(r'(srcset="|webp \d+w, )bilder/', rf'\1{hoch}bilder/', s); s = re.sub(r'href="\./(?=[#"])', f'href="{hoch}', s)
     datei = W.parent / (pfad if pfad == "404.html" else pfad + "index.html"); datei.parent.mkdir(parents=True, exist_ok=True); datei.write_text(s, encoding="utf8", newline="\n")
+# Startseite
+titel, text = html.unescape(re.search(r"<title>(.*?)</title>", t)[1]), re.search(r'<meta name="description" content="([^"]*)">', t)[1]; assert len(titel) <= 60 and len(text) <= 160
+start = t.replace("{{SEO}}", daten("", titel, text, t[t.index("<main"):], [], "", "")).replace("{{ROBOTS}}", robots("")); pruefe("", titel, text, start); assert "{{" not in start
+(W.parent / "index.html").write_text(start, encoding="utf8", newline="\n")
+# Sitemap, robots.txt und llms.txt gelten für die eigene Domain und wirken erst dort
+offen = [""] + [p for p in SEITEN if p not in OHNE_SUCHE]
+schreib = lambda n, x: (W.parent / n).write_text(x, encoding="utf8", newline="\n")
+schreib("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{p}</loc></url>\n" for p in offen) + "</urlset>\n")
+KI = "GPTBot OAI-SearchBot ChatGPT-User ClaudeBot Claude-User Claude-SearchBot PerplexityBot Perplexity-User Google-Extended Applebot-Extended CCBot meta-externalagent Bingbot Googlebot".split()
+schreib("robots.txt", "# Suchmaschinen und KI-Suchen dürfen alles lesen\n" + "".join(f"User-agent: {b}\n" for b in ["*", *KI]) + f"Allow: /\nDisallow: /werkzeug/\n\nSitemap: {DOMAIN}sitemap.xml\n")
+def abschnitt(name, pfade): return f"\n## {name}\n\n" + "".join(f"- [{'Übersicht ' * (p in [ZIEL['Übersicht ' + k] for k in L]) + (SEITEN[p][4] or SEITEN[p][3][-1])}]({DOMAIN}{p}): {SEITEN[p][2]}\n" for p in pfade)
+ortsseiten = [p for p in SEITEN if "ort" in TEXTE.get(p, {})] + [ZIEL["Felgenaufbereitung Mannheim"]]
+schreib("llms.txt", f"""# HC-Autokosmetik
+
+> Werkstatt für Fahrzeugaufbereitung, Felgenaufbereitung und Felgenveredelung im Nordring 48, 67069 Ludwigshafen-Oppau.
+
+- Telefon und WhatsApp: 0176 64605068
+- E-Mail: info@hc-autokosmetik.de
+- Einzugsgebiet: {", ".join(ORTE)}
+- Abmontierte Felgen werden abgeholt, Fahrzeuge bringen Kunden in die Werkstatt.
+- Preise: Einschätzung nach Foto, festes Angebot nach Besichtigung.
+""" + "".join(abschnitt(k, [p for p in SEITEN if p not in FEST.values() and p not in ortsseiten and bereich(p) == k and p != ZIEL["Übersicht " + k]] + [ZIEL["Übersicht " + k]]) for k in L) + abschnitt("Seiten für einzelne Orte", ortsseiten) + abschnitt("Betrieb", [ZIEL["Über uns"], ZIEL["Kontakt"]]))
+assert "[ERGÄNZEN" not in (W.parent / "llms.txt").read_text(encoding="utf8")
+# Ordner von Seiten, die es unter dieser Adresse nicht mehr gibt
+for d in [x for k in ("felgenaufbereitung", "felgenveredelung", "fahrzeugaufbereitung", "ueber-uns", "cnc-*", "pulver*", "keramik*") for w in W.parent.glob(k) for x in w.rglob("index.html")]:
+    if d.parent.relative_to(W.parent).as_posix() + "/" not in SEITEN: d.unlink(); [x.rmdir() for x in (d.parent, d.parent.parent) if x != W.parent and not any(x.iterdir())]
 assert not fehler, "\n" + "\n".join(fehler)
 (W / "seiten.json").write_text(json.dumps({p: {"anliegen": s[4], "leistung": FORMULAR.get(p, "Felgen"), "weg": len(s[3]) + 1, "raster": p not in EINFACH, "worte": KEYWORDS.get(p, [])} for p, s in SEITEN.items()} | {"": {"worte": KEYWORDS[""]}}, ensure_ascii=False, indent=1), encoding="utf8", newline="\n")
 print("Startseite und", len(SEITEN), "Unterseiten gebaut", f"| größte Ähnlichkeit {SB.aehnlich(TEXTE):.1%}")

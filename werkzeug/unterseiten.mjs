@@ -42,13 +42,13 @@ const pruefe = async ([s, w, h, bewegt]) => {
     const e = document.documentElement, c = x => getComputedStyle(x), t = [...document.querySelectorAll('body *')].filter(x => [...x.childNodes].some(y => y.nodeType === 3 && y.data.trim()) && !x.matches('script, style') && x.checkVisibility()), k = document.querySelector('.auftakt .knopf');
     return { ueber: e.scrollWidth - e.clientWidth, klein: t.filter(x => parseFloat(c(x).fontSize) < 15 || !c(x).fontFamily.startsWith('Lato')).map(x => x.className + x.tagName + c(x).fontSize),
       knopf: [...new Set([...document.querySelectorAll('.knopf')].map(x => c(x).font.split(' ').slice(0, 2).join(' ')))].join(), h1: document.querySelectorAll('h1').length, gross: c(document.querySelector('h1 strong') || document.querySelector('h1')).fontSize, h2: c(document.querySelector('h2')).fontSize,
-      knopfUnten: k ? Math.round(k.getBoundingClientRect().bottom) : 0, raus: t.filter(x => { const r = x.getBoundingClientRect(); return !x.closest('.strecke, .weg, .sprung, .buehne') && r.width && (r.right > innerWidth + 1 || r.left < -1); }).map(x => x.tagName + ' ' + x.textContent.trim().slice(0, 30)),
+      knopfUnten: k ? Math.round(k.getBoundingClientRect().bottom) : 0, raus: t.filter(x => { const r = x.getBoundingClientRect(); return !x.closest('.strecke, .ueberblick, .weg, .sprung, .buehne') && r.width && (r.right > innerWidth + 1 || r.left < -1); }).map(x => x.tagName + ' ' + x.textContent.trim().slice(0, 30)),
       eng: innerWidth < 800 ? [...document.querySelectorAll('main a, main button, main label, main summary')].filter(x => x.checkVisibility() && !x.closest('.gebiet, small, form, .kontakt, p, dd, .punkte')).filter(x => x.getBoundingClientRect().height < 40).map(x => x.textContent.trim().slice(0, 30) + ' ' + Math.round(x.getBoundingClientRect().height)) : [],
       hochkant: [...document.querySelectorAll('.strecke')].some(x => x.scrollHeight > x.clientHeight), krumen: document.querySelectorAll('.krumen li').length, orte: document.querySelectorAll('.orte li a').length,
       noindex: document.querySelector('[name=robots]')?.content, titel: document.title.length, text: document.querySelector('[name=description]').content.length, leistung: [...document.querySelectorAll('[name=leistung]:checked')].map(x => x.value).join(), nachricht: document.querySelector('textarea')?.value };
   });
   await p.evaluate(async () => { document.documentElement.style.scrollBehavior = 'auto'; for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise(r => setTimeout(r, 50)); } document.querySelector('.strecke')?.scrollTo(9999, 0); }); if (bewegt) await p.waitForTimeout(1500);
-  await p.waitForFunction(() => [...document.images].every(i => i.complete || i.closest('.strecke, .bilder')), null, { timeout: 9000 }).catch(() => f.push('Bild lädt nicht'));
+  await p.waitForFunction(() => [...document.images].every(i => i.complete || i.closest('.strecke, .bilder, details:not([open])')), null, { timeout: 9000 }).catch(() => f.push('Bild lädt nicht'));
   const leer = await p.evaluate(() => [...document.images].filter(i => i.complete && !i.naturalWidth && !i.closest('.bilder')).map(i => i.src)); if (leer.length) f.push('Bild fehlt: ' + leer);
   await p.evaluate(() => scrollTo(0, 0)); await p.addScriptTag({ content: axe });
   const v = await p.evaluate(async () => (await axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa', 'best-practice'] })).violations.map(v => `${v.id} x${v.nodes.length}: ${v.nodes.slice(0, 2).map(n => n.target + ' ' + (n.any[0]?.message || '').slice(0, 130)).join(' | ')}`));
@@ -63,7 +63,7 @@ const pruefe = async ([s, w, h, bewegt]) => {
 };
 // Eine Seite je Bauart in allen Breiten und mit Bewegung, alle anderen am Handy und am PC
 const breiten = [[360, 640], [390, 724], [844, 390], [768, 1024], [1024, 768], [1240, 800], [1440, 900], [2560, 1440]];
-const VERTRETER = ['felgenaufbereitung/', 'felgenveredelung/', 'fahrzeugaufbereitung/', 'felgenveredelung/pulverbeschichtung/', 'felgenaufbereitung/speyer/', 'fahrzeugaufbereitung/dellenentfernung/', 'ueber-uns/', 'kontakt/', 'impressum/', '404.html'];
+const VERTRETER = ['felgenaufbereitung/', 'felgenveredelung/', 'fahrzeugaufbereitung/', 'felgenveredelung/pulverbeschichtung/', 'felgenaufbereitung/speyer/', 'fahrzeugaufbereitung/dellenentfernung/', 'ueber-uns-werkstatt/', 'kontakt/', 'impressum/', '404.html'];
 VERTRETER.forEach(s => assert(SEITEN[s], s));
 const offen = Object.keys(SEITEN).flatMap(s => breiten.filter(([w]) => VERTRETER.includes(s) || w === 390 || w === 1440).map(([w, h]) => [s, w, h, VERTRETER.includes(s)])).filter((_, i) => i % von === teil - 1);
 const bedienung = async () => {
@@ -80,7 +80,7 @@ const bedienung = async () => {
   const r404 = await p.goto(basis + 'gibt/es/nicht/'); assert.equal(r404.status(), 404); assert.equal(await p.evaluate(() => getComputedStyle(document.body).fontFamily.startsWith('Lato')), true); await p.click('main .knopf'); await p.waitForURL(basis);
   await p.goto(basis + 'impressum/'); await p.click('.kopf .knopf'); await p.waitForURL(basis + 'kontakt/#kontakt');
   const h = await b.newPage({ viewport: { width: 390, height: 724 }, isMobile: true, hasTouch: true }); await h.goto(basis + 'felgenaufbereitung/mannheim/'); await h.click('.burger'); await h.click('.mobil details:first-of-type summary'); await h.waitForTimeout(500); await h.screenshot({ path: ziel + '/menue-handy.png' });
-  await h.click('.mobil a:has-text("Alle Leistungen im Überblick")'); await h.waitForURL(basis + 'felgenaufbereitung/'); await h.click('.burger'); await h.click('.mobil a:text-is("Über uns")'); await h.waitForURL(basis + 'ueber-uns/');
+  await h.click('.mobil a:has-text("Alle Leistungen im Überblick")'); await h.waitForURL(basis + 'felgenaufbereitung/'); await h.click('.burger'); await h.click('.mobil a:text-is("Über uns")'); await h.waitForURL(basis + 'ueber-uns-werkstatt/');
   await h.goto(basis + 'felgenaufbereitung/cnc-glanzdrehen/'); await h.click('.auftakt .knopf'); await h.waitForTimeout(1200); assert(await h.locator('form').evaluate(e => e.getBoundingClientRect().top < innerHeight * 1.6), 'Termin anfragen führt nicht zum Formular');
   const r = await b.newPage({ reducedMotion: 'reduce' }); await r.goto(basis + 'felgenaufbereitung/cnc-glanzdrehen/'); assert.deepEqual(await r.evaluate(() => document.getAnimations().map(a => a.animationName).filter(Boolean)), [], 'Bewegung trotz Einstellung');
   const o = await (await b.newContext({ javaScriptEnabled: false })).newPage(); await o.goto(basis + 'felgenaufbereitung/'); await o.click('.patient [for=s2]'); assert((await o.locator('.rat > div:visible').innerText()).includes('Felgenkratzer'), 'ohne Skript');

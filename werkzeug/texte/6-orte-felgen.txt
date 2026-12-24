@@ -1,8 +1,8 @@
 === felgenaufbereitung/ludwigshafen/ | Felgenaufbereitung Ludwigshafen
 ort Ludwigshafen
-titel Felgenaufbereitung in Ludwigshafen am Rhein | HC
+titel Felgenaufbereitung in Ludwigshafen: 5 klare Schritte | HC
 text Werkstatt im Stadtteil Oppau: Felgenaufbereitung für Ludwigshafen, vom Bordsteinschaden bis zum neuen Farbton. Bringen, zeigen, Angebot bekommen.
-worte Felgenaufbereitung, Ludwigshafen, Oppau, Bordsteinschaden, Felgenreparatur
+worte Felgenaufbereitung, Ludwigshafen, Bordsteinschaden, Felgenreparatur, Felgenlackierung
 h1 Felgenaufbereitung in *Ludwigshafen*: Ihre Werkstatt im Norden der Stadt
 ## Einleitung
 Unsere Werkstatt steht im Nordring 48 in Oppau. Wer in Ludwigshafen wohnt oder arbeitet, zeigt uns die beschädigte Felge direkt am Auto. Sie bekommen eine Einschätzung am Rad, einen Vorschlag für den Ablauf und einen Termin für ein Rad oder den ganzen Satz.
@@ -41,14 +41,17 @@ Der Lack hält Wetter und Wäsche aus, einen Bordstein nicht. Ein Reifen mit Fel
 Das Rad verliert langsam Luft, das Lenkrad zittert oder Sie sehen eine feine dunkle Linie. Fahren Sie damit nicht weiter und lassen Sie das Rad sofort prüfen.
 ? Gibt es Räder, die nicht aufbereitet werden sollten?
 Ja. Für Pkw-Räder nennt eine Richtlinie des Verkehrsministeriums Grenzen für Tiefe und Lage der Schäden. Was darüber hinausgeht, ist ein Fall für ein neues Rad.
+? Was geht schneller, Felgenreparatur oder Felgenlackierung?
+Die Reparatur an einer kleinen Stelle ist schneller fertig. Sitzt der Bordsteinschaden an mehreren Stellen oder löst sich der Klarlack, ist es besser, das ganze Rad zu lackieren. Wir zeigen Ihnen direkt am Rad, warum wir welchen Weg vorschlagen.
+
 ## Kontakt | Kurz *vorbeikommen*
 Rufen Sie an oder schreiben Sie uns, wann Sie in Oppau vorbeikommen können. Nennen Sie Modell und Radgröße, dann haben wir passende Muster schon bereitliegen.
 
 === felgenaufbereitung/frankenthal/ | Felgenaufbereitung Frankenthal
 ort Frankenthal
-titel Felgenaufbereitung für Frankenthal zum Radwechsel | HC
+titel Felgenaufbereitung Frankenthal: 4 Räder, neuer Lack | HC
 text Sommerräder im Winter, Winterräder im Sommer: Felgenaufbereitung für Frankenthal, passend zum Radwechsel. Werkstatt in Oppau, Abholung möglich.
-worte Felgenaufbereitung, Frankenthal, Radwechsel, Winterräder, Sommerräder
+worte Felgenaufbereitung, Frankenthal, Radwechsel, Winterräder, Felgenlack
 h1 Felgenaufbereitung für *Frankenthal*, passend zum nächsten Radwechsel
 ## Einleitung
 Nach dem Radwechsel liegen vier Felgen im Keller, und zum ersten Mal sieht man sie bei Licht: Kratzer, Rostpunkte, stumpfer Lack. Das ist der beste Moment für eine Aufbereitung. Ihr Auto fährt auf dem anderen Satz weiter, während wir in Oppau arbeiten.
@@ -87,13 +90,16 @@ Schicken Sie ein Foto. Rost lässt sich entfernen und neu überlackieren, bei ti
 Ja. Winterräder in Schwarz oder Anthrazit sind beliebt, weil man Schmutz weniger sieht. Matte Töne verlangen mehr Vorsicht beim Putzen als glänzende.
 ? Wie pflege ich die Räder in der Salzzeit?
 Alle zwei Wochen abspülen, auch von innen. Ein säurefreier Reiniger genügt. Vor dem Einlagern werden sie gewaschen und getrocknet. Wer sie zusätzlich versiegeln lässt, bekommt Bremsstaub und Salz leichter herunter.
+? Wie bewahre ich die Räder bis zum Wechsel auf?
+Waschen Sie die Räder, trocknen Sie sie ab und lagern Sie sie kühl und dunkel. Ein trockener Keller schützt Reifen und Felgenlack. Markieren Sie mit Kreide, wo jedes Rad saß. Beim Einlagern ist der richtige Moment, die Speichen zu fotografieren und uns das Bild zu schicken.
+
 ## Kontakt | Radsatz *anmelden*
 Schicken Sie uns Bilder aller vier Räder mit Zollgröße und dem Monat des nächsten Wechsels. Wir schlagen vor, wann die Räder zu uns kommen.
 
 === felgenaufbereitung/mutterstadt/ | Felgenaufbereitung Mutterstadt
 ort Mutterstadt
-titel Felgenaufbereitung für Mutterstadt: Steinschlag | HC
-text Viele Autobahnkilometer hinterlassen Steinschläge auf den Felgen. Wir bereiten Räder aus Mutterstadt in Oppau auf, einzeln oder als kompletter Satz.
+titel Felgenaufbereitung Mutterstadt: 4 Räder, starker Lack | HC
+text Felgenaufbereitung für Mutterstadt: Viele Autobahnkilometer hinterlassen Steinschläge. Wir bereiten Räder in Oppau auf, einzeln oder als Satz.
 worte Felgenaufbereitung, Mutterstadt, Steinschlag, Felgenlack, Alufelgen
 h1 Felgenaufbereitung für *Mutterstadt*: Wenn Autobahn Spuren hinterlässt
 objekt 17192357 | Graue Felge auf nassem Asphalt
@@ -134,12 +140,15 @@ Nein. Zwei Räder einer Achse sind ein guter Mittelweg, weil man nie beide Achse
 Ja, nach Absprache. Wir brauchen eine Adresse, einen Zeitraum und die Räder möglichst abmontiert. Kosten für die Abholung nennen wir Ihnen vorher.
 ? Bekomme ich den Originalton zurück?
 Wir mischen nach Herstellerangabe und gleichen am Rad ab. Durch Sonne und Hitze hat sich der alte Ton verändert, deshalb zählt der Vergleich mehr als der Code.
+? Warum leiden Alufelgen auf der Autobahn besonders?
+Bei hohem Tempo treffen kleine Steine härter auf. Jeder Steinschlag schlägt ein Loch in den Felgenlack, und auf Alufelgen breitet sich unter der offenen Stelle Korrosion aus. Streusalz beschleunigt das. Waschen Sie die Räder nach langen Fahrten und sehen Sie sich die Speichen im Licht an.
+
 ## Kontakt | Räder *beurteilen lassen*
 Drei Bilder im Streiflicht, die Radgröße und Ihre Strecke im Jahr: Damit können wir einschätzen, ob Austupfen reicht oder neuer Lack sinnvoll ist.
 
 === felgenaufbereitung/speyer/ | Felgenaufbereitung Speyer
 ort Speyer
-titel Felgenaufbereitung für Speyer: Klassische Räder | HC
+titel Felgenaufbereitung Speyer: Alte Räder, 5 klare Schritte | HC
 text Kopfsteinpflaster und enge Gassen: Felgenaufbereitung für Speyer, auch für ältere Räder und Klassiker. Werkstatt in Ludwigshafen-Oppau.
 worte Felgenaufbereitung, Speyer, Oldtimerfelgen, Youngtimer, Alufelgen
 h1 Felgenaufbereitung für *Speyer*: Neuer Glanz für ältere Räder
@@ -180,13 +189,16 @@ In vielen Fällen, wenn irgendwo noch ein Rest erhalten ist. Ohne Vorlage suchen
 Das Rad wird aussortiert. Risse werden nicht geschweißt, auch bei seltenen Stücken. Ihre Sicherheit geht vor, und das gilt auch für langsame Sonntagsfahrten.
 ? Gelten für alte Räder andere Regeln?
 Die Richtlinie des Verkehrsministeriums unterscheidet nicht nach Liebhaberwert. Tiefe Schäden und mehrfach bearbeitete Räder sind auch beim Klassiker ein Ausschlussgrund.
+? Was ist bei Oldtimerfelgen anders als bei neuen Alufelgen?
+Alte Räder bestehen je nach Baujahr aus Stahl, Magnesium oder frühen Aluminiumlegierungen. Vor dem Schleifen klären wir das Material, denn jedes reagiert anders auf Mittel und Wärme. Beim Youngtimer zählt außerdem, ob die originale Oberfläche erhalten bleiben soll.
+
 ## Kontakt | Klassische Räder *vorstellen*
 Nennen Sie uns Fahrzeug, Baujahr und Radhersteller. Mit Bildern von Vorder- und Rückseite können wir sagen, ob sich ein Besuch in Oppau für Sie lohnt.
 
 === felgenaufbereitung/worms/ | Felgenaufbereitung Worms
 ort Worms
-titel Felgenaufbereitung für Worms mit Abholservice | HC
-text Vier Räder, ein Termin: Wir holen Ihre Felgen in Worms ab, bereiten sie in Ludwigshafen-Oppau auf und bringen sie zurück. So planen Sie es.
+titel Felgenaufbereitung Worms: 4 Räder bequem abgeholt | HC
+text Felgenaufbereitung für Worms mit Abholung: Wir holen Ihre vier Räder ab, bereiten sie in Ludwigshafen-Oppau auf und bringen sie zurück.
 worte Felgenaufbereitung, Worms, Abholservice, Felgenreparatur, Radsatz
 h1 Felgenaufbereitung für *Worms*: Wir holen Ihre Räder ab
 objekt 5661690 | Felgen nebeneinander im Regal
@@ -227,5 +239,8 @@ Für den Transport ja. Ob sie für die Bearbeitung herunter müssen, entscheiden
 Das hängt vom Zustand und von der Auslastung ab. Den voraussichtlichen Rückgabetag bekommen Sie zusammen mit dem Angebot, damit Sie den Radwechsel planen können.
 ? Kann ich zwei Radsätze gleichzeitig mitgeben?
 Ja, sofern Ihr Auto dann noch auf Rädern steht. Bei zwei Fahrzeugen im Haushalt ist das eine gute Möglichkeit, nur einen Termin auszumachen.
+? Was lege ich dem Radsatz bei?
+Einen Zettel mit Name, Telefonnummer und Wunschfarbe. Kleben Sie an jede Stelle, die eine Felgenreparatur braucht, einen Streifen Malerband. Radschrauben und Nabendeckel bleiben besser bei Ihnen. So gibt es keine Rückfragen und wir fangen direkt an.
+
 ## Kontakt | Abholung *vereinbaren*
 Schreiben Sie uns Adresse in Worms, Anzahl der Räder und zwei mögliche Tage. Fotos vom ganzen Satz dazu, und wir melden uns mit Preisrahmen und Termin.

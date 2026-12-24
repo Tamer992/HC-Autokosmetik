@@ -1,7 +1,7 @@
-=== fahrzeugaufbereitung/professionelle-fahrzeugaufbereitung/ | Professionelle Fahrzeugaufbereitung
-titel Professionelle Fahrzeugaufbereitung innen und außen | HC
+=== fahrzeugaufbereitung/professionell/ | Professionelle Fahrzeugaufbereitung
+titel Professionelle Fahrzeugaufbereitung in 5 Schritten | HC
 text Lack, Innenraum, Scheiben und Räder in einem Termin: Was zur kompletten Fahrzeugaufbereitung gehört, wie sie abläuft und was den Preis bestimmt.
-worte Fahrzeugaufbereitung, Autoaufbereitung, Innenreinigung, Politur, Fahrzeugpflege
+worte Fahrzeugaufbereitung, Autoaufbereitung, Innenraum, Politur, Fahrzeugpflege
 h1 Professionelle Fahrzeugaufbereitung: *innen und außen* in einem Termin
 motiv bilder/auto-rot-2400.webp | Roter Sportwagen von der Seite in dunkler Halle | 38% 50%
 objekt 37826614 | Schwarzer Oldtimer mit Regentropfen auf dem Kotflügel | 55 22, 66 58, 14 72, 84 30
@@ -33,7 +33,7 @@ Wäsche hier, Leder dort, Felgen beim dritten Betrieb: Diese Fahrten sparen Sie 
 Sie entscheiden, wie weit die Aufbereitung gehen soll. Lohnt sich ein Schritt bei Ihrem Fahrzeug nicht, raten wir davon ab. Was andere Kunden über unsere Arbeit schreiben, lesen Sie gleich darunter im Original.
 ## Einzugsgebiet | Aufbereitung für *elf Orte*
 Eine eigene Seite gibt es für [[Professionelle Fahrzeugaufbereitung Ludwigshafen|Ludwigshafen]], [[Professionelle Fahrzeugaufbereitung Mannheim|Mannheim]], [[Professionelle Fahrzeugaufbereitung Frankenthal|Frankenthal]], [[Professionelle Fahrzeugaufbereitung Mutterstadt|Mutterstadt]], [[Professionelle Fahrzeugaufbereitung Speyer|Speyer]], [[Professionelle Fahrzeugaufbereitung Worms|Worms]], [[Professionelle Fahrzeugaufbereitung Viernheim|Viernheim]], [[Professionelle Fahrzeugaufbereitung Bad Dürkheim|Bad Dürkheim]], [[Professionelle Fahrzeugaufbereitung Heidelberg|Heidelberg]], [[Professionelle Fahrzeugaufbereitung Grünstadt|Grünstadt]] und [[Professionelle Fahrzeugaufbereitung Maxdorf|Maxdorf]]. Dort finden Sie die Route zu uns und Antworten, die zu Ihrer Strecke passen. Gearbeitet wird immer in der Werkstatt in Ludwigshafen-Oppau. Wer aus einem Nachbarort kommt, wählt die nächstgelegene Stadt aus der Liste.
-## Fragen | Fragen zur *Aufbereitung*
+## Fragen | Fragen zur *Fahrzeugaufbereitung*
 ? Wie lange bleibt mein Auto bei Ihnen?
 Das hängt vom Umfang ab. Politur und Versiegelung brauchen Zeit, nasse Polster müssen trocknen. Sie bekommen mit dem Angebot einen Abholtermin, auf den Sie planen können.
 ? Was sollte ich vorher ausräumen?
@@ -48,12 +48,15 @@ Für viele Autos reicht einmal im Jahr, zum Beispiel nach dem Winter. Wer Kinder
 Jede Politur trägt eine hauchdünne Schicht ab. Deshalb messen wir und arbeiten mit der schonendsten Stufe, die zum Ziel führt.
 ? Gehört der Motorraum dazu?
 Den reinigen wir nur nach Absprache. Moderne Autos haben dort viel Elektronik, deshalb arbeiten wir mit wenig Feuchtigkeit oder mit [[Trockeneisreinigung|Trockeneis]].
+? Was unterscheidet eine Autoaufbereitung von der Autowäsche?
+Eine Wäsche entfernt losen Schmutz von außen. Zur Autoaufbereitung gehören Politur, Versiegelung und die Reinigung im Innenraum. Zwischen zwei Terminen hält die regelmäßige Fahrzeugpflege das Ergebnis: schonend waschen, Krümel absaugen, Flecken sofort abtupfen.
+
 ## Kontakt | Aufbereitung *anfragen*
 Nennen Sie uns Modell, Baujahr und die Stellen, die Sie am meisten stören. Mit zwei oder drei Fotos melden wir uns mit einer Einschätzung und einem Termin.
 
 === fahrzeugaufbereitung/lackaufbereitung/ | Professionelle Lackaufbereitung
-titel Professionelle Lackaufbereitung in mehreren Stufen | HC
-text Hologramme, Schleier, verwitterter Lack: So wird die Oberfläche in Stufen korrigiert, was messbar ist und wann eine Politur allein nicht reicht.
+titel Lackaufbereitung: Klare Tiefe in 5 Schritten | HC
+text Professionelle Lackaufbereitung gegen Hologramme, Schleier und verwitterten Lack: So wird in Stufen korrigiert und wann eine Politur allein nicht reicht.
 worte Lackaufbereitung, Lackkorrektur, Hologramme, Autolack, Klarlack
 h1 Professionelle Lackaufbereitung für *tiefen, klaren* Glanz
 motiv 32692329 | Grüner Metalliclack mit scharfen Lichtkanten | 60% 50%
@@ -101,12 +104,15 @@ Ja, möglichst von Hand mit zwei Eimern und weichem Handschuh. Bürstenwaschanla
 Das geht. Bedenken Sie, dass die bearbeitete Fläche danach klarer wirkt als der Rest. Bei dunklen Autos fällt das auf.
 ? Welche Farben sind am schwierigsten?
 Schwarz und dunkles Blau, weil sie jeden Fehler zeigen. Weiß und Silber verzeihen mehr, brauchen aber genauso eine saubere Vorbereitung. Bei sehr hellen Farben prüfen wir mit einer anderen Lampe, damit uns keine Spur entgeht.
+? Wann ist eine Lackkorrektur nötig?
+Eine Lackkorrektur nimmt eine dünne Lage Klarlack ab und damit die Kratzer, die darin liegen. Nötig ist sie, wenn der Autolack im Licht ein Netz aus feinen Spuren zeigt. Vor der Lackaufbereitung messen wir die Dicke, damit genug Schutz stehen bleibt.
+
 ## Kontakt | Lack *beurteilen lassen*
 Schicken Sie ein Foto vom Lack in der Sonne und schreiben Sie Farbe und Baujahr dazu. Wir melden uns und vereinbaren eine Besichtigung unter der Lampe.
 
 === fahrzeugaufbereitung/fahrzeugpolitur/ | Fahrzeugpolitur
-titel Fahrzeugpolitur: Auto polieren lassen | HC-Autokosmetik
-text Maschinenpolitur gegen matte Stellen und Waschkratzer: Wann eine Stufe genügt, was die Politur leistet und warum danach ein Schutz auf den Lack gehört.
+titel Fahrzeugpolitur: Neuer Glanz in 5 Schritten | HC
+text Fahrzeugpolitur mit der Maschine gegen matte Stellen und Waschkratzer: Wann eine Stufe genügt und warum danach ein Schutz auf den Lack gehört.
 worte Fahrzeugpolitur, Autopolitur, Polieren, Maschinenpolitur, Glanz
 h1 Fahrzeugpolitur mit der Maschine: *Der Lack spiegelt* wieder
 motiv 10905352 | Dunkelblaue Motorhaube, in der sich Bäume spiegeln | 50% 45%
@@ -139,7 +145,7 @@ Eine große Lackkorrektur ist teurer und trägt mehr Material ab. Braucht Ihr Au
 Praktisch in Oppau: Während der Lack gemacht wird, lässt sich im selben Termin der Innenraum reinigen oder ein Satz Felgen ansehen.
 ## Einzugsgebiet | Polieren lassen in Ihrer *Nähe*
 Unsere Werkstatt liegt im Norden von Ludwigshafen, erreichbar aus Frankenthal, Mannheim, Mutterstadt und Maxdorf ohne lange Fahrt. Auch aus Worms, Speyer, Grünstadt, Bad Dürkheim, Viernheim und Heidelberg bringen Kunden ihr Auto zu uns. Planen Sie ein, dass es über Tag hierbleibt. Welche Arbeiten sich gut verbinden lassen, zeigt die [[Übersicht Fahrzeugaufbereitung|Übersicht zur Fahrzeugaufbereitung]].
-## Fragen | Fragen zur *Politur*
+## Fragen | Fragen zur *Fahrzeugpolitur*
 ? Wie lange hält der Glanz?
 Die geglättete Fläche bleibt, bis neue Kratzer dazukommen. Wer von Hand wäscht und den Lack schützt, hat deutlich länger etwas davon als jemand, der jede Woche durch die Bürsten fährt.
 ? Kann ich mein Auto selbst polieren?
@@ -154,13 +160,16 @@ Ein Schutz gehört auf frisch polierten Lack, ob Wachs, Lackversiegelung oder Ke
 Ja, mit besonderer Vorsicht. Alte Einschichtlacke färben beim Polieren ab und sind oft dünn. Hier messen und testen wir besonders gründlich.
 ? Was ist mit Folien und Aufklebern?
 Folierte Flächen polieren wir nicht mit, sie werden abgeklebt und nur gereinigt. Unter alten Aufklebern ist der Lack oft dunkler als ringsum, weil er dort keine Sonne abbekommen hat. Diesen Unterschied kann eine Politur mildern, ganz ausgleichen lässt er sich nicht immer.
+? Ist eine Maschinenpolitur besser als Handarbeit?
+Auf großen Flächen ja. Die Maschinenpolitur läuft mit gleichmäßigem Druck und gibt dem Lack einen ruhigen Glanz. An Griffmulden, Kanten und Emblemen polieren wir von Hand. Eine gute Autopolitur verbindet beides.
+
 ## Kontakt | Politur *anfragen*
 Schreiben Sie uns Modell und Farbe Ihres Autos und wann es zuletzt poliert wurde. Ein Foto im Sonnenlicht dazu, und wir melden uns mit einem Vorschlag.
 
 === fahrzeugaufbereitung/lackkratzer-entfernen/ | Lackkratzerentfernung
-titel Lackkratzer entfernen lassen: Was geht noch? | HC
-text Schlüsselkratzer, Parkschramme oder Spuren vom Gebüsch: So finden wir heraus, wie tief der Kratzer sitzt und welcher Weg ihn verschwinden lässt.
-worte Lackkratzer, Kratzerentfernung, Autokratzer, Parkschaden, Lackreparatur
+titel Lackkratzer entfernen: 4 Schichten, klare Antwort | HC
+text Lackkratzer vom Schlüssel, vom Parken oder vom Gebüsch: So finden wir heraus, wie tief die Spur sitzt und welcher Weg sie verschwinden lässt.
+worte Lackkratzer, Kratzer, Parkschaden, Lackreparatur, Auspolieren
 h1 Lackkratzer entfernen: *Auspolieren, ausbessern* oder lackieren?
 motiv 24960483 | Zerkratzter Kotflügel eines dunklen Autos | 60% 40%
 objekt 24960483 | Dunkles Auto mit Schrammen am Kotflügel | 30 20, 18 38, 74 47, 62 26
@@ -207,11 +216,14 @@ Beim Auspolieren nicht. Bei ausgebesserter Farbe erkennt ein geübtes Auge die S
 Freiliegendes Blech sauber halten und mit Lackstift oder Klebeband vor Nässe schützen. Politur und Wachs lassen Sie bitte weg.
 ? Kann ich mehrere Kratzer zusammen machen lassen?
 Ja, und das lohnt sich. Reinigung, Abkleben und Einrichten der Lampen fallen nur einmal an. Gehen Sie vorher einmal bei Sonne um Ihr Auto und kleben Sie neben jede Stelle ein Stück Malerband. So übersehen wir keine Spur, die Sie stört.
+? Wann wird aus dem Auspolieren eine Lackreparatur?
+Solange die Spur im Klarlack liegt, genügt das Auspolieren. Sieht man Grundierung oder Blech, braucht die Stelle neue Farbe. Bei einem Parkschaden mit Delle kommen zwei Schäden zusammen. Dann bringen wir erst die Form in Ordnung und kümmern uns danach um den Lack.
+
 ## Kontakt | Kratzer *zeigen*
 Ein Foto aus einem Meter, eines aus der Nähe. Schreiben Sie dazu, ob der Kratzer mit Wasser verschwindet, dann können wir die Tiefe besser einschätzen.
 
 === fahrzeugaufbereitung/lackversiegelung/ | Lackversiegelung
-titel Lackversiegelung: Schutz und Glanz für Ihr Auto | HC
+titel Lackversiegelung: 4 Vorteile für Ihren Autolack | HC
 text Ein glatter Film gegen Regen, Salz und Insekten: Was eine Lackversiegelung kann, wie sie aufgetragen wird und wie sie sich von Wachs unterscheidet.
 worte Lackversiegelung, Versiegelung, Lackschutz, Wachs, Abperleffekt
 h1 Lackversiegelung: *Regen perlt ab*, der Glanz bleibt
@@ -260,13 +272,16 @@ Wasser perlt träger ab und bleibt als Fläche stehen. Bevor Sie neu versiegeln,
 Glas braucht ein eigenes Mittel. Das lässt sich im selben Termin auftragen, sagen Sie es uns bei der Anfrage dazu.
 ? Wann ist die beste Jahreszeit dafür?
 Im Herbst, bevor Salz und Nässe kommen, oder im Frühjahr nach der gründlichen Wäsche. Gearbeitet wird in der Halle, deshalb spielt das Wetter am Termin selbst keine Rolle.
+? Welcher Lackschutz passt zu einem Auto ohne Garage?
+Steht das Auto draußen, treffen es Regen, Sonne und Vogelkot das ganze Jahr. Dafür ist ein Lackschutz sinnvoll, der länger hält als Wachs. Am Abperleffekt sehen Sie nach jedem Regen, ob er noch arbeitet. Parkt das Auto in der Garage, genügt eine Auffrischung in größeren Abständen.
+
 ## Kontakt | Lack *versiegeln lassen*
 Schreiben Sie uns, welches Auto Sie fahren, wo es steht und wie Sie es waschen. Wir empfehlen Ihnen den passenden Schutz und nennen einen Termin.
 
 === fahrzeugaufbereitung/keramikversiegelung/ | Keramikversiegelung
-titel Keramikversiegelung fürs Auto: Ablauf und Pflege | HC
-text Harte Schutzschicht für den Lack: Was Keramik wirklich leistet, warum die Vorbereitung entscheidet und wie Sie das Auto danach richtig waschen.
-worte Keramikversiegelung, Keramikbeschichtung, Lackschutz, Nanoversiegelung, Ceramic
+titel Keramikversiegelung: Starker Schutz in 5 Schritten | HC
+text Keramikversiegelung als harte Schutzschicht für den Lack: Was sie leistet, warum die Vorbereitung entscheidet und wie Sie danach richtig waschen.
+worte Keramikversiegelung, Keramikbeschichtung, Keramik, Lackschutz, Nanoversiegelung
 h1 Keramikversiegelung für Ihr Auto: *harter Schutz*, tiefer Glanz
 motiv 17210495 | Hohe Wassertropfen auf weißem und schwarzem Lack | 60% 50%
 objekt 17216298 | Runde Wassertropfen auf dunklem Lack | 46 62, 72 46, 26 38, 32 88
@@ -298,7 +313,7 @@ Keramik verzeiht keine Eile. Wird sie auf schlecht vorbereiteten Lack aufgetrage
 Wir versprechen Ihnen auch keine Wunderschicht. Sie erfahren, was Keramik abhält und was nicht, und bekommen einen Pflegeplan, der zu Ihrem Alltag passt. Fragen dazu klären wir bei der Übergabe direkt am Auto.
 ## Einzugsgebiet | Keramik für *sechs Städte*
 Zu Ablauf, Anfahrt und Besonderheiten vor Ort gibt es eigene Seiten für [[Keramikversiegelung Ludwigshafen|Ludwigshafen]], [[Keramikversiegelung Mannheim|Mannheim]], [[Keramikversiegelung Frankenthal|Frankenthal]], [[Keramikversiegelung Speyer|Speyer]], [[Keramikversiegelung Worms|Worms]] und [[Keramikversiegelung Heidelberg|Heidelberg]]. Aus den kleineren Orten dazwischen sind Sie ebenso willkommen. Das Fahrzeug bleibt für die Beschichtung bei uns in Oppau, damit es trocken und staubfrei aushärten kann. Planen Sie für diese Zeit einen Ersatz ein.
-## Fragen | Fragen zur *Keramik*
+## Fragen | Fragen zur *Keramikversiegelung*
 ? Wie lange hält eine Keramikversiegelung?
 Das hängt vom Produkt, von der Pflege und vom Standplatz ab. [ERGÄNZEN: verwendetes Produkt und Herstellerangabe zur Haltbarkeit]. Regelmäßige Handwäsche mit pH-neutralem Shampoo verlängert die Wirkung.
 ? Muss ich mein Auto dann nie wieder waschen?
@@ -313,13 +328,16 @@ Warten Sie die ersten Tage ab, bis die Schicht durchgehärtet ist. Den genauen Z
 Ja, mit einer Politur. Das ist wichtig, wenn später eine Stelle lackiert werden muss, denn auf Keramik haftet kein neuer Lack.
 ? Lohnt sich Keramik bei einem älteren Auto?
 Wenn Sie es noch lange fahren möchten und der Klarlack gesund ist, ja. Blättert er bereits oder ist er an Kanten durchpoliert, stecken Sie Ihr Geld besser in eine Neulackierung. Nach einer Messung können wir Ihnen das genau sagen.
+? Sind Keramikbeschichtung und Nanoversiegelung dasselbe?
+Nanoversiegelung ist ein Werbewort und sagt nichts über die Haltbarkeit. Gemeint ist damit ein dünner Schutzfilm. Eine Keramikbeschichtung härtet auf dem Klarlack aus und bildet eine feste Schicht. Fragen Sie beim Lackschutz nach Produkt und Vorbereitung, beides nennen wir Ihnen vor dem Auftrag.
+
 ## Kontakt | Keramik *anfragen*
 Modell, Farbe, Baujahr und ein Foto vom Lack in der Sonne: Damit können wir den Aufwand einschätzen und Ihnen einen Termin zur Besichtigung vorschlagen.
 
 === fahrzeugaufbereitung/neuwagenversiegelung/ | Neuwagenaufbereitung und Neuwagenversiegelung
-titel Neuwagenaufbereitung und Neuwagenversiegelung | HC
-text Auch neue Autos haben Transportschmutz und Waschkratzer. So prüfen, reinigen und versiegeln wir den Lack, bevor der Alltag Spuren hinterlässt.
-worte Neuwagen, Neuwagenversiegelung, Neuwagenaufbereitung, Lackschutz, Erstversiegelung
+titel Neuwagenversiegelung: Starker Schutz in 5 Schritten | HC
+text Auch ein Neuwagen hat Transportschmutz und Waschkratzer. So prüfen, reinigen und versiegeln wir den Lack, bevor der Alltag Spuren hinterlässt.
+worte Neuwagen, Neuwagenversiegelung, Neuwagenaufbereitung, Lackschutz, Versiegelung
 h1 Neuwagenaufbereitung und Neuwagenversiegelung *vor der ersten Schramme*
 motiv 31968459 | Dunkles Auto mit leuchtenden Scheinwerfern in der Dämmerung | 50% 55%
 objekt 29566906 | Reihe neuer Autos auf einem Platz | 84 50, 55 46, 48 78, 20 42
@@ -366,5 +384,8 @@ Ja. Stoff, Teppich und Leder lassen sich imprägnieren oder versiegeln. Bei hell
 Ja. Ein Jahreswagen hat oft schon Waschspuren. Nach einer leichten Politur ist er fast in derselben Lage wie ein Neuwagen.
 ? Wie viele Kilometer darf das Auto schon haben?
 Dafür gibt es keine Grenze. Entscheidend ist der Zustand des Lacks. Hat das Auto schon einen Winter hinter sich, planen wir mehr Zeit für die Reinigung ein und prüfen, ob eine leichte Politur vor dem Schutz sinnvoll ist.
+? Reicht bei einem Neuwagen die Versiegelung ohne Aufbereitung?
+Nein. Die Neuwagenaufbereitung holt Kleberreste, Flugrost und feine Waschspuren vom Lack. Erst auf dieser sauberen Fläche hält die Neuwagenversiegelung gut. Trägt man den Lackschutz auf Schmutz auf, schließt man ihn darunter ein.
+
 ## Kontakt | Termin zur *Auslieferung*
 Schreiben Sie uns Modell, Farbe und Liefertermin. Wir halten einen Platz frei und melden uns mit Vorschlägen, welcher Schutz zu Ihrem neuen Auto passt.

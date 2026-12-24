@@ -1,6 +1,6 @@
-=== felgenveredelung/pulverbeschichtung/frankenthal/ | Felgen-Pulverbeschichtung Frankenthal
+=== pulverbeschichtung-frankenthal/ | Felgen-Pulverbeschichtung Frankenthal
 ort Frankenthal
-titel Felgen-Pulverbeschichtung für Frankenthal | HC
+titel Pulverbeschichtung Frankenthal: Starke Farbe in 5 Schritten
 text Robuste Farbe für Winterräder, Anhänger und Motorrad: Pulverbeschichtung für Frankenthal, mit klaren Angaben, wo das Verfahren passt.
 worte Pulverbeschichtung, Frankenthal, Winterfelgen, Anhängerfelgen, Korrosionsschutz
 h1 Felgen-Pulverbeschichtung für *Frankenthal*: Zähe Farbe für harte Arbeit
@@ -29,7 +29,7 @@ Pulver wird manchmal als Lösung für alles verkauft. Wir sagen Ihnen, bei welch
 So wissen Sie vor dem Auftrag, was in den Ofen geht und was lackiert wird. Beides kann am Ende im selben Ton nebeneinanderstehen. Überraschungen bei der Abholung gibt es dann nicht.
 ## Einzugsgebiet | Aus Frankenthal *und den Vororten*
 Oppau ist von Frankenthal aus über die B9 schnell erreicht. Auch aus Flomersheim, Eppstein, Heßheim und Lambsheim kommen Kunden mit Anhängerrädern und Motorradteilen. Größere Mengen kündigen Sie bitte an, damit wir Platz schaffen. Für das Entfernen alter Farbe von Einzelteilen gibt es die Seite [[Entlackung von Motorrad- und Kleinteilen bis 1 m²]].
-## Fragen | Fragen aus *Frankenthal*
+## Fragen | Fragen zur *Pulverbeschichtung*
 ? Kann man Stahlfelgen pulvern?
 Stahl verträgt die Temperatur gut. Trotzdem prüfen wir Schweißnähte und Rosttiefe. Bei Pkw-Rädern klären wir zusätzlich, was der Hersteller vorgibt.
 ? Und meine Alufelgen vom Auto?
@@ -44,14 +44,17 @@ Kleine Kratzer tupfen Sie mit Lackstift ab, damit kein Rost entsteht. Unsichtbar
 Wenn das Metall gesund ist, ja. Kostet ein neues Rad kaum mehr, sagen wir Ihnen das und Sie sparen sich den Aufwand. Legen Sie ein Foto der Nabe dazu.
 ? Welche Farbe passt für Nutzfahrzeuge?
 Dunkles Grau und Schwarz verbergen Bremsstaub und Straßenschmutz am besten. Seidenglanz lässt sich leichter abwischen als eine raue, matte Fläche und sieht länger ordentlich aus.
+? Bietet Pulver einen guten Korrosionsschutz?
+Ja, solange die Schicht geschlossen bleibt und das Metall darunter sauber ist. Anhängerfelgen aus Stahl profitieren besonders, weil sie lange im Freien stehen. Bei Winterfelgen kommt es auf Kanten und Schraubenlöcher an. Dort beginnt Rost zuerst, deshalb sehen wir uns diese Stellen vorher an.
+
 ## Kontakt | Teileliste *schicken*
 Senden Sie uns Anzahl, Maße, Material und Wunschfarbe mit einem Gruppenfoto. Wir melden uns, sobald wir Aufwand und Verfahren für jedes Teil eingeschätzt haben.
 
-=== felgenveredelung/pulverbeschichtung/speyer/ | Felgen-Pulverbeschichtung Speyer
+=== pulverbeschichtung-speyer/ | Felgen-Pulverbeschichtung Speyer
 ort Speyer
-titel Felgen-Pulverbeschichtung für Speyer | HC
+titel Pulverbeschichtung Speyer: 5 Schritte zum echten Klassiker
 text Farbtöne wie früher oder ganz neu: Pulverbeschichtung für Speyer, mit Blick auf Klassiker, Glanzgrad und die Regeln für Autofelgen.
-worte Pulverbeschichtung, Speyer, Klassiker, Felgenfarbe, Seidenglanz
+worte Pulverbeschichtung, Speyer, Felgenfarbe, Seidenglanz, Originalton
 h1 Felgen-Pulverbeschichtung für *Speyer*: Farben mit Charakter
 objekt 35088426 | Goldfarbene Speichen und breiter Felgenrand
 ## Einleitung
@@ -78,7 +81,7 @@ Glänzend und neu lässt sich leicht verkaufen. Bei einem Klassiker fragen wir z
 Wir dokumentieren den Zustand vor der Arbeit mit Fotos. Die Bilder bekommen Sie für Ihre Unterlagen, das ist bei Gutachten und Verkauf nützlich. Auch der verwendete Farbton steht dabei.
 ## Einzugsgebiet | Aus Speyer *und dem Umland*
 Von Speyer fahren Sie über die B9 rheinabwärts bis Ludwigshafen und weiter nach Oppau. Aus Schifferstadt, Waldsee, Römerberg und Dudenhofen ist es ähnlich. Räder eines Fahrzeugs ohne Zulassung bringen Sie im Kofferraum mit. Für Schäden am Rand und alte Lackschichten gibt es die Seite [[Felgenaufbereitung Speyer]], für Motorräder [[Pulverbeschichtung von Motorradteilen]].
-## Fragen | Fragen aus *Speyer*
+## Fragen | Fragen zur *Pulverbeschichtung*
 ? Ist Pulver bei einem Oldtimer originalgetreu?
 Die Technik gab es im Autobau erst später. Optisch lässt sich mit passendem Glanz viel erreichen. Für streng originale Fahrzeuge empfehlen wir Lack.
 ? Gefährdet eine neue Farbe das H-Kennzeichen?
@@ -91,12 +94,15 @@ Bei Lack ja. Pulver wird fertig in Farbtönen geliefert, dort suchen wir den nä
 Gold hat viele Gesichter, von hell und gelblich bis fast braun. Bringen Sie ein Bild Ihres Vorbilds mit, dann grenzen wir es ein. Auch der Lack des Autos spielt bei der Auswahl mit.
 ? Wie lange im Voraus sollte ich planen?
 Bei einer Restauration melden Sie sich, bevor das Fahrwerk zusammengebaut wird. Dann bleibt genug Zeit für Farbsuche und Proben. Ein halbes Jahr Vorlauf ist angenehm.
+? Woran erkenne ich den Originalton meiner Räder?
+Sehen Sie an Stellen nach, die nie Licht abbekommen: hinter dem Nabendeckel, unter den Auswuchtgewichten und auf der Innenseite. Dort hat sich die Felgenfarbe am besten gehalten. Fotografieren Sie die Stelle bei Tageslicht oder bringen Sie das Rad mit, dann suchen wir das passende Muster heraus.
+
 ## Kontakt | Farbton *beschreiben*
 Nennen Sie uns Auto, Baujahr und den Ton, den Sie suchen. Ein altes Foto oder ein Farbcode hilft, wir melden uns mit Vorschlägen zu Glanz und Verfahren.
 
-=== felgenveredelung/pulverbeschichtung/worms/ | Felgen-Pulverbeschichtung Worms
+=== pulverbeschichtung-worms/ | Felgen-Pulverbeschichtung Worms
 ort Worms
-titel Felgen-Pulverbeschichtung für Worms: Motorrad | HC
+titel Pulverbeschichtung Worms: 2 Räder, neue Farbe | HC
 text Motorradräder und Autofelgen aus Worms in neuer Farbe: Wo Pulverbeschichtung ihre Stärken hat, wie Sie zerlegen und was wir vorher prüfen.
 worte Pulverbeschichtung, Worms, Motorradfelgen, Gussräder, Winterprojekt
 h1 Felgen-Pulverbeschichtung für *Worms*: Vom Motorrad bis zum Auto
@@ -125,7 +131,7 @@ Eine schöne Farbe nützt nichts, wenn das Lager nicht mehr hineinpasst. Deshalb
 Sie bekommen Ihre Teile gezählt zurück. Was wir wegen seines Zustands nicht beschichten möchten, legen wir mit einem Hinweis dazu. So wissen Sie genau, welches Teil noch eine andere Lösung braucht.
 ## Einzugsgebiet | Rheinhessen trifft *Pfalz*
 Aus Worms führt die B9 über Frankenthal zu uns, aus Osthofen, Westhofen und Monsheim erst über die Stadt und dann nach Süden. Wer ohnehin nach Ludwigshafen pendelt, nimmt die Kiste mit Teilen gleich mit. Alles über Halter, Deckel und Rahmenteile finden Sie unter [[Pulverbeschichtung von Motorradteilen]], über Autoräder unter [[Felgenaufbereitung Worms]].
-## Fragen | Fragen aus *Worms*
+## Fragen | Fragen zur *Pulverbeschichtung*
 ? Dürfen Motorradräder gepulvert werden?
 Das kommt auf Hersteller und Material an. Manche verbieten Hitze ausdrücklich. Wir klären das vorher und beschichten nur, wenn nichts dagegenspricht. Sonst bleibt der Weg über Lack.
 ? Müssen die Lager wirklich heraus?
@@ -138,14 +144,17 @@ Nur zerlegt, also Ring und Nabe einzeln. Das Einspeichen und Zentrieren übernim
 Nein, Gummi verträgt weder das Entlacken noch die Hitze. Lassen Sie ihn vor der Abgabe abziehen, am besten zusammen mit den Ventilen. Ein Reifenhändler erledigt das schnell.
 ? Wann sollte ich für die neue Saison anfragen?
 Im Spätherbst. Im Februar und März wollen viele gleichzeitig wieder fahren, und dann wird die Zeit für Sonderfarben knapp. Je genauer Ihre Teileliste ist, desto schneller steht der Termin.
+? Welche Motorradfelgen lassen sich gut beschichten?
+Gussräder aus Aluminium eignen sich gut, weil ihre Fläche geschlossen ist und sie sich vollständig zerlegen lassen. Räder mit Speichen müssen vorher auseinander. Sehen Sie in den Papieren nach, welche Vorgaben der Hersteller macht, und schicken Sie uns ein Foto der Nabe.
+
 ## Kontakt | Winterprojekt *vorstellen*
 Schreiben Sie uns Modell, Baujahr, Teile und Farbe. Ein Foto von allen Teilen auf einem Tuch hilft uns, Aufwand und Reihenfolge für Ihr Projekt einzuschätzen.
 
-=== felgenveredelung/pulverbeschichtung/heidelberg/ | Felgen-Pulverbeschichtung Heidelberg
+=== pulverbeschichtung-heidelberg/ | Felgen-Pulverbeschichtung Heidelberg
 ort Heidelberg
-titel Felgen-Pulverbeschichtung Heidelberg: Farbtiefe | HC
+titel Pulverbeschichtung Heidelberg: Tiefe Farbe in 5 Schritten
 text Matt, Metallic, Candy oder Bronze: Pulverbeschichtung für Felgen aus Heidelberg. Mit Tipps zu Pflege, Licht und den Regeln für Pkw-Räder.
-worte Pulverbeschichtung, Heidelberg, Metallic, Candy, Felgenveredelung
+worte Pulverbeschichtung, Heidelberg, Felgenveredelung, Effektfarbe, Farbtiefe
 h1 Felgen-Pulverbeschichtung für *Heidelberg*: Farben mit Tiefe
 objekt 36202185 | Felgen in verschiedenen Farben an einer Wand
 ## Einleitung
@@ -172,7 +181,7 @@ Effektfarben verkaufen sich über schöne Bilder, und viele sehen in echt anders
 Wir sagen Ihnen auch, welche Töne schwer auszubessern sind. Bei Candy bedeutet ein Bordsteinkratzer später oft eine neue Beschichtung für das ganze Rad.
 ## Einzugsgebiet | Vom Neckar *in die Werkstatt*
 Aus Heidelberg fahren Sie über die A656 Richtung Mannheim und weiter nach Ludwigshafen. Kunden aus Schwetzingen, Wiesloch, Neckargemünd und Dossenheim kommen auf ähnlichen Wegen. Räder ohne Auto können wir nach Absprache abholen. Mehr zu durchscheinenden Tönen lesen Sie unter [[Felgen-Pulverbeschichtung in Candy-Farben]], zu Spiegelglanz unter [[Felgen-Pulverbeschichtung in Chromoptik]].
-## Fragen | Fragen aus *Heidelberg*
+## Fragen | Fragen zur *Pulverbeschichtung*
 ? Bleicht eine Candy-Farbe aus?
 Rote und orange Töne reagieren stärker auf Sonne als Schwarz oder Silber. Eine klare Schicht mit UV-Schutz bremst das. Ein Platz im Schatten hilft zusätzlich.
 ? Wie reinige ich matte Räder?
@@ -185,5 +194,8 @@ Kleine Stellen lassen sich mildern. Ein unsichtbarer Übergang gelingt bei durch
 Technisch ja. Für ein ruhiges Bild empfehlen wir denselben Ton rundum und höchstens einen farbigen Akzent am Rand. Lassen Sie sich beides an einem Bild zeigen.
 ? Wie viele Muster kann ich mir ansehen?
 So viele, wie Sie möchten. Nach fünf oder sechs wird es unübersichtlich, deshalb sortieren wir vorher nach Lackfarbe und Geschmack. Zwei Favoriten nehmen Sie mit nach draußen.
+? Wovon hängt die Farbtiefe ab?
+Von der Zahl der Lagen und vom Klarlack darüber. Je glatter der Untergrund ist, desto klarer wirft er das Licht zurück. Ein Ton mit Effekt braucht deshalb mehr Vorarbeit als ein deckender. Auf dem Musterblech sehen Sie beide nebeneinander.
+
 ## Kontakt | Farbe *eingrenzen*
 Schicken Sie uns ein Bild Ihres Autos und zwei Beispiele, die Ihnen gefallen. Nennen Sie die Zollgröße, dann bereiten wir passende Muster für Ihren Besuch vor.

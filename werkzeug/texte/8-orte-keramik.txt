@@ -1,6 +1,6 @@
-=== fahrzeugaufbereitung/keramikversiegelung/ludwigshafen/ | Keramikversiegelung Ludwigshafen
+=== keramikversiegelung-ludwigshafen/ | Keramikversiegelung Ludwigshafen
 ort Ludwigshafen
-titel Keramikversiegelung in Ludwigshafen für Ihr Auto | HC
+titel Keramikversiegelung Ludwigshafen: Starker Lack, 5 Schritte
 text Straßenparker, Industriestaub, Rheinnebel: Keramikversiegelung in Ludwigshafen-Oppau schützt den Lack. Mit Besichtigung am Auto und klarem Ablauf.
 worte Keramikversiegelung, Ludwigshafen, Lackschutz, Industriestaub, Flugrost
 h1 Keramikversiegelung in *Ludwigshafen*: Lackschutz für Stadt und Industrie
@@ -29,7 +29,7 @@ Unsere Halle steht im Norden der Stadt, und auch hier landet Staub auf den Autos
 Ist Ihr Lack zu dünn für eine starke Politur, sagen wir das. Dann bleiben einzelne Kratzer sichtbar, und der Klarlack behält seine Reserve.
 ## Einzugsgebiet | Aus der Stadt *in den Nordring*
 Friesenheim, Hemshof und Edigheim liegen in der Nähe, Oggersheim und Ruchheim erreichen uns über die Schnellstraßen. Aus Mundenheim und Rheingönheim fahren Sie durch die Stadt nach Norden. Für den Rückweg ohne Auto gibt es Busse und Bahnen ab Oppau. Verfahren und Pflege im Detail erklärt die Seite [[Keramikversiegelung]], alle weiteren Arbeiten am Auto die [[Professionelle Fahrzeugaufbereitung Ludwigshafen|Fahrzeugaufbereitung in Ludwigshafen]].
-## Fragen | Fragen aus *Ludwigshafen*
+## Fragen | Fragen zur *Keramikversiegelung*
 ? Schützt Keramik vor Industriestaub?
 Der Staub landet weiterhin auf dem Auto. Er haftet aber schlechter und lässt sich leichter abspülen, bevor er rostet oder sich einätzt. Regelmäßige Wäschen bleiben wichtig.
 ? Ich habe keine Garage. Lohnt es sich trotzdem?
@@ -45,11 +45,11 @@ Das richtet sich nach Produkt, Pflege und Standplatz. Solange Wasser gleichmäß
 ## Kontakt | Lack *vor Ort* zeigen
 Schreiben Sie uns Modell, Farbe und wo Ihr Auto nachts steht. Wir vereinbaren eine Besichtigung in Oppau und nennen Ihnen danach den Preis.
 
-=== fahrzeugaufbereitung/keramikversiegelung/mannheim/ | Keramikversiegelung Mannheim
+=== keramikversiegelung-mannheim/ | Keramikversiegelung Mannheim
 ort Mannheim
-titel Keramikversiegelung für Mannheim: Neuwagen & mehr | HC
+titel Keramikversiegelung Mannheim: Neuwagen sicher in 5 Schritten
 text Neues Auto, alter Parkplatz: Keramikversiegelung für Mannheim, direkt nach der Übergabe oder nach einer Politur. Werkstatt in Ludwigshafen-Oppau.
-worte Keramikversiegelung, Mannheim, Neuwagen, Lackschutz, Tiefgarage
+worte Keramikversiegelung, Mannheim, Neuwagen, Lackschutz, Kalkflecken
 h1 Keramikversiegelung für *Mannheim*: Schutz ab dem ersten Kilometer
 objekt 31968459 | Dunkles Auto mit eingeschalteten Scheinwerfern
 ## Einleitung
@@ -76,7 +76,7 @@ Wie lange behalten Sie das Auto, und wie waschen Sie es? Daraus ergibt sich, ob 
 Diese Rechnung machen wir offen mit Ihnen. Sie sehen beide Varianten mit Preis und Pflegeaufwand und entscheiden ohne Zeitdruck, auch erst nach dem Besuch. Fragen dazu beantworten wir am Telefon.
 ## Einzugsgebiet | Aus Mannheim *über den Fluss*
 Zwischen Mannheim und Oppau liegt vor allem der Rhein. Aus dem Norden der Stadt nehmen Sie die A6, aus der Mitte eine der Brücken. Dort wird gebaut, planen Sie Zeit ein. Zurück kommen Sie mit Straßenbahn und Bus oder werden abgeholt. Wenn mehr als der Lack ansteht, passt die [[Professionelle Fahrzeugaufbereitung Mannheim|Fahrzeugaufbereitung für Mannheim]].
-## Fragen | Fragen aus *Mannheim*
+## Fragen | Fragen zur *Keramikversiegelung*
 ? Soll ich die Versiegelung vom Händler nehmen?
 Fragen Sie, welches Mittel verwendet wird, ob vorher poliert wird und wer es aufträgt. Mit diesen drei Antworten können Sie Angebote vergleichen.
 ? Wie bald nach dem Kauf ist es sinnvoll?
@@ -91,12 +91,15 @@ Dafür gibt es eigene Produkte, die den Matteffekt erhalten. Poliert werden darf
 Auf vielen Folien ja. Das Produkt muss dazu passen, und die Folie sollte noch fest und glatt sein. Alte, spröde Folien beschichten wir nicht.
 ? Was ist mit Folien, die der Hersteller zum Transport aufklebt?
 Sie müssen vollständig herunter, samt Kleberesten. Bitten Sie den Händler darum oder sagen Sie uns Bescheid, dann planen wir die Zeit dafür ein.
+? Welcher Lackschutz passt zu einem Leasingauto?
+Fragen Sie zuerst die Leasinggesellschaft, ob eine dauerhafte Beschichtung erlaubt ist. Spricht nichts dagegen, schützt die Schicht bis zur Rückgabe vor Waschspuren. Bei kurzer Laufzeit rechnet sich eine Versiegelung ohne Keramik.
+
 ## Kontakt | Übergabetermin *mitteilen*
 Nennen Sie uns Modell, Farbe und den Tag der Auslieferung oder das Alter Ihres Autos. Wir schlagen einen Termin vor und schicken Ihnen die Preise.
 
-=== fahrzeugaufbereitung/keramikversiegelung/frankenthal/ | Keramikversiegelung Frankenthal
+=== keramikversiegelung-frankenthal/ | Keramikversiegelung Frankenthal
 ort Frankenthal
-titel Keramikversiegelung für Frankenthal: Familienauto | HC
+titel Keramikversiegelung Frankenthal: 5 Schritte, starker Lack
 text Weniger putzen, mehr fahren: Was eine Keramikversiegelung für Familienautos aus Frankenthal bringt, wie der Termin läuft und was sie nicht kann.
 worte Keramikversiegelung, Frankenthal, Familienauto, Autopflege, Lackpflege
 h1 Keramikversiegelung für *Frankenthal*: Weniger Putzen am Familienauto
@@ -125,7 +128,7 @@ Keramik ist kein Zauberfilm. Kinder werden weiterhin mit dem Roller gegen die T�
 Reicht Ihnen ein einfacherer Schutz, bieten wir eine [[Lackversiegelung]] an. Sie ist schneller aufgetragen und passt zu kleinerem Budget. Beide Varianten zeigen wir Ihnen im selben Gespräch.
 ## Einzugsgebiet | Kurzer Weg *aus Frankenthal*
 Über die B9 sind Sie aus Frankenthal schnell am Nordring 48. Aus Studernheim und Mörsch ist es noch näher. Auch Familien aus Bobenheim-Roxheim, Heßheim und Lambsheim bringen ihr Auto zu uns. Planen Sie den Termin so, dass an diesem Tag ein Rad oder ein zweites Auto genügt. Der Innenraum lässt sich mit der [[Polster- und Sitzreinigung]] verbinden.
-## Fragen | Fragen aus *Frankenthal*
+## Fragen | Fragen zur *Keramikversiegelung*
 ? Wie viel Zeit spare ich beim Waschen wirklich?
 Das hängt davon ab, wie gründlich Sie bisher gewaschen haben. Am deutlichsten merken Sie es beim Trocknen und bei Insekten. Feste Zahlen nennen wir Ihnen dazu nicht.
 ? Wie lange muss das Auto bei Ihnen bleiben?
@@ -138,12 +141,15 @@ Sie haften auf Keramik schlechter. Setzen Sie Vereinswappen oder Babyschilder be
 Gegen Lenker und Pedale hilft nur Abstand oder eine Schutzfolie an der Ladekante. Keramik ist sehr dünn und fängt solche Schläge nicht ab.
 ? Muss ich jedes Jahr wiederkommen?
 Eine Pflicht gibt es nicht. Eine gründliche Wäsche mit kurzer Kontrolle ist einmal im Jahr sinnvoll, zum Beispiel nach dem Winter. Dabei sehen Sie auch, ob das Wasser überall gleich abläuft.
+? Was gehört nach der Versiegelung noch zur Autopflege?
+Waschen mit mildem Shampoo, trocknen mit einem weichen Tuch und Vogelkot sofort entfernen. Mehr Lackpflege braucht das Auto im Alltag nicht. Politur und Wachs lassen Sie weg, beides legt sich auf die Schicht und schwächt den Abperleffekt.
+
 ## Kontakt | Familienauto *anmelden*
 Nennen Sie uns Modell, Farbe und Baujahr und zeigen Sie uns die schlimmsten Kratzer auf einem Foto. Wir melden uns mit Preisrahmen und Terminvorschlag.
 
-=== fahrzeugaufbereitung/keramikversiegelung/speyer/ | Keramikversiegelung Speyer
+=== keramikversiegelung-speyer/ | Keramikversiegelung Speyer
 ort Speyer
-titel Keramikversiegelung für Speyer gegen Sonne & Staub | HC
+titel Keramikversiegelung Speyer: 5 Schritte zum neuen Lackglanz
 text Viel Sonne, viel Blütenstaub: Keramikversiegelung für Autos aus Speyer. So bleibt die Farbe klar, und das müssen Sie bei der Pflege wissen.
 worte Keramikversiegelung, Speyer, UV-Schutz, Blütenstaub, Lackglanz
 h1 Keramikversiegelung für *Speyer*: Klare Farbe trotz Sommer und Sonne
@@ -172,7 +178,7 @@ Verwitterter Klarlack lässt sich nicht versiegeln, als wäre nichts gewesen. In
 Ist der Lack gesund, zeigen wir Ihnen an einem Testfeld, wie viel Glanz noch in ihm steckt. Danach entscheiden Sie. Das Feld bleibt so lange abgeklebt.
 ## Einzugsgebiet | Speyer und *die Dörfer am Rhein*
 Über die B9 kommen Sie von Speyer nach Ludwigshafen und weiter in den Norden bis Oppau. Kunden aus Otterstadt, Waldsee, Dudenhofen und Harthausen fahren dieselbe Strecke. Verabreden Sie eine Mitfahrgelegenheit, denn das Auto bleibt für die Beschichtung hier. Für alles rund um Lack und Innenraum gibt es die Seite [[Professionelle Fahrzeugaufbereitung Speyer|Fahrzeugaufbereitung in Speyer]].
-## Fragen | Fragen aus *Speyer*
+## Fragen | Fragen zur *Keramikversiegelung*
 ? Verhindert Keramik das Ausbleichen?
 Sie bremst es, aufhalten kann sie es nicht. Ein Platz im Schatten bleibt der beste Schutz. Auch ein Carport verlängert das Leben des Lacks deutlich.
 ? Was tue ich bei Blütenstaub?
@@ -185,14 +191,17 @@ Ja, auch mit Keramik. Auf heißem Blech trocknet Shampoo sofort ein und hinterl�
 Harz haftet auch auf glattem Lack. Es lässt sich leichter lösen, wenn Sie es schnell mit einem geeigneten Mittel anweichen. Kratzen Sie es nicht mit dem Fingernagel ab.
 ? Kann ich das Cabrioverdeck mitbehandeln lassen?
 Stoffverdecke bekommen eine eigene Imprägnierung. Sie hat nichts mit Keramik zu tun, lässt sich aber beim selben Termin erledigen. Sprechen Sie uns darauf an.
+? Was hält den Lackglanz im Sommer länger frisch?
+Parken Sie im Schatten und spülen Sie Pollen mit viel Wasser ab, bevor Sie zum Tuch greifen. Die Schicht ergänzt den UV-Schutz, den der Klarlack schon mitbringt. Trocknen Sie das Auto nach der Wäsche, damit Wassertropfen in der Sonne keine Ränder bilden.
+
 ## Kontakt | Foto vom Dach *senden*
 Schicken Sie uns Bilder von Dach und Haube und nennen Sie Farbe, Baujahr und Parkplatz. Wir sagen Ihnen, ob Keramik für Ihr Auto sinnvoll ist.
 
-=== fahrzeugaufbereitung/keramikversiegelung/worms/ | Keramikversiegelung Worms
+=== keramikversiegelung-worms/ | Keramikversiegelung Worms
 ort Worms
-titel Keramikversiegelung für Worms: Schutz für Pendler | HC
+titel Keramikversiegelung Worms: 5 Schritte, starker Schutz | HC
 text Täglich über A61 und B9: Keramikversiegelung für Vielfahrer aus Worms. Was sie gegen Insekten, Salz und Schmutz leistet und wie Sie den Termin planen.
-worte Keramikversiegelung, Worms, Vielfahrer, Insekten, Streusalz
+worte Keramikversiegelung, Worms, Vielfahrer, Streusalz, Pendler
 h1 Keramikversiegelung für *Worms*: Schutz für Autos mit vielen Kilometern
 objekt 17210495 | Hohe Wassertropfen auf hellem und dunklem Lack
 ## Einleitung
@@ -219,7 +228,7 @@ Ob Sie täglich hundert Kilometer fahren oder nur zum Einkaufen, verändert unse
 Bekommt Ihr Dienstwagen in einem Jahr einen Nachfolger, raten wir zu einer günstigeren Lösung. Der Aufwand muss zur Haltedauer passen. Das rechnen wir gemeinsam mit Ihnen durch.
 ## Einzugsgebiet | Zwischen Worms *und dem Rhein-Neckar-Raum*
 Die B9 verbindet Worms über Frankenthal direkt mit dem Ludwigshafener Norden. Von der A61 wechseln Sie auf die A6. Auch Pendler aus Osthofen, Monsheim, Hofheim und Bürstadt kommen auf diesem Weg vorbei. Wenn es beim Termin auch um den Innenraum gehen soll, lesen Sie die Seite [[Professionelle Fahrzeugaufbereitung Worms|Fahrzeugaufbereitung in Worms]].
-## Fragen | Fragen aus *Worms*
+## Fragen | Fragen zur *Keramikversiegelung*
 ? Verträgt die Schicht Streusalz?
 Ja, Salz greift ausgehärtete Keramik kaum an. Spülen Sie es trotzdem regelmäßig ab, denn es sammelt sich in Falzen und an Schrauben, wo keine Beschichtung hinkommt.
 ? Was hilft gegen Insekten auf der Front?
@@ -234,14 +243,17 @@ Wenn Sie das Auto weiterfahren und der Klarlack gesund ist, ja. Die Zahl auf dem
 Ja, Schmutz löst sich leichter. Die Bürsten kratzen aber weiterhin. Waschen Sie von Hand, sooft es Ihre Zeit zulässt.
 ? Darf ich einen Dienstwagen beschichten lassen?
 Fragen Sie vorher den Fuhrpark oder die Leasinggesellschaft. Die Schicht verändert Farbe und Lack nicht, trotzdem möchten manche Firmen vorab Bescheid wissen. Heben Sie die Rechnung zusammen mit den Fahrzeugpapieren auf.
+? Wie oft sollten Vielfahrer waschen?
+Nach jeder Woche mit viel Autobahn. Insekten, Bremsstaub und Teer setzen sich auch auf einer glatten Schicht fest, wenn sie lange liegen bleiben. Ein gründliches Abspülen am Wochenende genügt, die große Handwäsche planen Sie einmal im Monat ein.
+
 ## Kontakt | Pendlerauto *vorstellen*
 Schreiben Sie uns Modell, Kilometerstand und Ihre tägliche Strecke. Mit einem Foto der Front können wir den Aufwand schätzen und einen passenden Tag vorschlagen.
 
-=== fahrzeugaufbereitung/keramikversiegelung/heidelberg/ | Keramikversiegelung Heidelberg
+=== keramikversiegelung-heidelberg/ | Keramikversiegelung Heidelberg
 ort Heidelberg
-titel Keramikversiegelung Heidelberg für dunklen Lack | HC
+titel Keramikversiegelung Heidelberg: Tiefer Glanz, 5 Schritte
 text Schwarz zeigt jeden Kratzer. Keramikversiegelung für dunkle Autos aus Heidelberg: Politur, Beschichtung und Pflege unter Bäumen und am Neckar.
-worte Keramikversiegelung, Heidelberg, Schwarz, Hologramme, Baumharz
+worte Keramikversiegelung, Heidelberg, Hologramme, Baumharz, Testfeld
 h1 Keramikversiegelung für *Heidelberg*: Wenn Schwarz wieder schwarz ist
 objekt 10905352 | Dunkle Motorhaube mit klaren Spiegelungen
 ## Einleitung
@@ -268,7 +280,7 @@ Bei Schwarz glaubt man erst, was man sieht. Deshalb bearbeiten wir zuerst ein kl
 Stimmt das Verhältnis von Aufwand und Ergebnis für Sie nicht, hören wir dort auf. So kaufen Sie keine Überraschung. Den Preis kennen Sie vorher.
 ## Einzugsgebiet | Vom Neckar *in die Lackierhalle*
 Aus der Weststadt, Handschuhsheim oder Kirchheim fahren Sie über A5 oder A656 in Richtung Mannheim und Ludwigshafen. Aus Neckargemünd, Leimen und Schriesheim kommen Kunden ebenfalls zu uns. Rechnen Sie an den Rheinbrücken mit Baustellen. Zurück geht es mit der S-Bahn ab Ludwigshafen. Den Weg zu klarem Lack ohne Keramik beschreibt die Seite [[Professionelle Lackaufbereitung]].
-## Fragen | Fragen aus *Heidelberg*
+## Fragen | Fragen zur *Keramikversiegelung*
 ? Sieht man auf schwarzem Lack mit Keramik weniger Staub?
 Nein, Staub sieht man auf Schwarz immer. Er lässt sich leichter abspülen. Wischen Sie ihn nie trocken weg, daraus entstehen die typischen Kreise.
 ? Wie entferne ich Baumharz?

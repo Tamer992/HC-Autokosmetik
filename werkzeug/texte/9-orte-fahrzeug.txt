@@ -1,6 +1,6 @@
 === fahrzeugaufbereitung/ludwigshafen/ | Professionelle Fahrzeugaufbereitung Ludwigshafen
 ort Ludwigshafen
-titel Fahrzeugaufbereitung in Ludwigshafen, innen & außen | HC
+titel Fahrzeugaufbereitung Ludwigshafen: 5 klare Schritte | HC
 text Fahrzeugaufbereitung in Ludwigshafen-Oppau: Lack, Innenraum, Polster und Felgen aus einer Werkstatt. Besichtigung vor Ort, danach klare Preise.
 worte Fahrzeugaufbereitung, Ludwigshafen, Innenreinigung, Lackpolitur, Autopflege
 h1 Fahrzeugaufbereitung in *Ludwigshafen*: Innen, außen und in Ihrer Nähe
@@ -44,12 +44,15 @@ Nein, bitte kommen Sie so, wie es ist. Eine schnelle Runde durch die Bürstenanl
 Wir reinigen zuerst alle Flächen, in denen er sitzt, vom Himmel bis zum Teppich. Danach folgt bei Bedarf eine Ozonbehandlung. Ein Rest kann bei starken Rauchern bleiben.
 ? Reinigen Sie auch Firmenwagen?
 Ja, einzeln oder mehrere nacheinander. Wie das für Betriebe abläuft, lesen Sie unter [[Fahrzeugaufbereitung für Autohäuser und Gewerbekunden]].
+? Was mache ich zwischen zwei Terminen selbst?
+Mit etwas Autopflege bleibt das Ergebnis länger: Waschen Sie den Lack von Hand, saugen Sie die Matten ab und wischen Sie Flecken sofort weg. Eine Lackpolitur ist dann erst wieder nötig, wenn der Glanz nachlässt. Die Innenreinigung lohnt sich vor dem Winter und im Frühjahr.
+
 ## Kontakt | Auto kurz *vorstellen*
 Schreiben Sie uns, was Sie am meisten stört, dazu Modell und Baujahr. Wir nennen Ihnen eine Zeit für den Rundgang in Oppau und bereiten danach das Angebot vor.
 
 === fahrzeugaufbereitung/mannheim/ | Professionelle Fahrzeugaufbereitung Mannheim
 ort Mannheim
-titel Fahrzeugaufbereitung Mannheim: Mehr Preis beim Verkauf
+titel Fahrzeugaufbereitung Mannheim: Neuer Glanz vor dem 1. Foto
 text Auto verkaufen in Mannheim? Eine Fahrzeugaufbereitung bringt Lack und Innenraum in Form für Fotos und Besichtigung. Werkstatt in Oppau.
 worte Fahrzeugaufbereitung, Mannheim, Autoverkauf, Verkaufsfotos, Gebrauchtwagen
 h1 Fahrzeugaufbereitung für *Mannheim*: Gut vorbereitet zum Verkauf
@@ -93,14 +96,17 @@ Feine Kratzer verschwinden oder werden schwächer. Spüren Sie den Kratzer mit d
 Vereinbaren Sie Übergaben bitte an einem Ort Ihrer Wahl. Probefahrt, Papiere und Bezahlung sind Ihre Sache, dabei möchten wir nicht zwischen Ihnen stehen.
 ? Nehmen Sie auch Autos ohne Zulassung an?
 Ja, wenn sie auf einem Anhänger oder mit Kurzzeitkennzeichen gebracht werden. Sagen Sie uns vorher, ob der Wagen fährt und lenkt.
+? Welche Verkaufsfotos brauche ich für den Autoverkauf?
+Front, Heck und beide Seiten schräg von vorn, dazu Sitze, Armaturen, Kofferraum und jedes Rad. Fotografieren Sie bei bedecktem Himmel, dann spiegelt der Lack ruhig. Zeigen Sie kleine Schäden offen. Wer einen Gebrauchtwagen sucht, vertraut Bildern, die nichts verschweigen.
+
 ## Kontakt | Verkauf *vorbereiten*
 Nennen Sie uns Modell, Baujahr, Kilometerstand und Ihre Preisvorstellung. Mit drei Fotos von innen und außen sagen wir Ihnen, welche Arbeiten sich vor dem Verkauf lohnen.
 
 === fahrzeugaufbereitung/frankenthal/ | Professionelle Fahrzeugaufbereitung Frankenthal
 ort Frankenthal
-titel Fahrzeugaufbereitung Frankenthal: Familienauto | HC
+titel Fahrzeugaufbereitung Frankenthal: 5 Sitze wie neu | HC
 text Krümel, Flecken, Sonnencreme: Fahrzeugaufbereitung für Familienautos aus Frankenthal, mit Kindersitz-Nischen, Polstern und Lack. In Oppau.
-worte Fahrzeugaufbereitung, Frankenthal, Familienauto, Kindersitz, Polsterreinigung
+worte Fahrzeugaufbereitung, Frankenthal, Kindersitz, Polsterreinigung, Sonnencreme
 h1 Fahrzeugaufbereitung für *Frankenthal*: Das Familienauto atmet auf
 objekt 17079839 | Heller Innenraum mit sauberen Sitzen
 ## Einleitung
@@ -142,14 +148,17 @@ Kühlen, bis er hart ist, und dann vorsichtig abheben. Reste lösen wir mit eine
 Einmal im Jahr ist ein guter Rhythmus, nach dem Winter oder nach dem großen Urlaub. Dazwischen reicht es, regelmäßig zu saugen und Flecken sofort abzutupfen.
 ? Können wir den Hund mitbringen?
 Haare gehören zu Familienautos dazu. Den Hund lassen Sie besser zuhause, seine Haare entfernen wir. Mehr steht unter [[Tierhaarentfernung]].
+? Wie bereite ich das Auto auf die Polsterreinigung vor?
+Nehmen Sie Spielzeug, Decken und lose Sitze heraus und leeren Sie alle Taschen in den Lehnen. Sagen Sie uns, woher die Flecken stammen. Sonnencreme braucht ein anderes Mittel als Saft oder Schokolade.
+
 ## Kontakt | Rückbank *fotografieren*
 Senden Sie uns Bilder von den schlimmsten Ecken, dazu Modell und Zahl der Sitze. Wir melden uns mit einer Einschätzung und einem Termin, der in Ihre Woche passt.
 
 === fahrzeugaufbereitung/mutterstadt/ | Professionelle Fahrzeugaufbereitung Mutterstadt
 ort Mutterstadt
-titel Fahrzeugaufbereitung Mutterstadt für Arbeitsautos | HC
+titel Fahrzeugaufbereitung Mutterstadt: 3 Zonen, klarer Preis | HC
 text Lieferwagen, Kombi, Marktfahrzeug: Fahrzeugaufbereitung für Mutterstadt. Laderaum, Fahrerplatz und Lack werden in Oppau gründlich gereinigt.
-worte Fahrzeugaufbereitung, Mutterstadt, Transporter, Laderaum, Gewerbefahrzeug
+worte Fahrzeugaufbereitung, Mutterstadt, Transporter, Gewerbefahrzeug, Fahrerplatz
 h1 Fahrzeugaufbereitung für *Mutterstadt*: Saubere Autos für harte Tage
 objekt 11790383 | Lenkrad und Armaturen aus der Nähe
 ## Einleitung
@@ -191,5 +200,8 @@ Mit wenig Wasser und viel Handarbeit. Elektrik wird abgedeckt. Bei Ölspuren seh
 Am besten ja. Lose Teile kosten Zeit und können verloren gehen. Was nicht herausgenommen werden kann, notieren wir bei der Übergabe.
 ? Was mache ich gegen Erde im Fußraum?
 Hohe Gummimatten und ein Handfeger in der Tür. Trockene Erde lässt sich ausfegen, feuchte sollten Sie erst trocknen lassen.
+? Wann lohnt sich die Reinigung beim Gewerbefahrzeug?
+Vor dem Fahrerwechsel, vor einer Rückgabe und immer dann, wenn Kunden mitfahren. Ein sauberer Transporter macht beim Termin vor Ort einen guten Eindruck. Auch der Wiederverkauf fällt leichter, weil Sitze und Ladeboden gepflegt aussehen.
+
 ## Kontakt | Fahrzeug *anmelden*
 Schreiben Sie uns Fahrzeugtyp, Nutzung und die Zonen, die gereinigt werden sollen. Zwei Fotos vom Laderaum helfen. Wir antworten mit Vorschlag und möglichem Tag.

@@ -1,6 +1,6 @@
 === felgenaufbereitung/viernheim/ | Felgenaufbereitung Viernheim
 ort Viernheim
-titel Felgenaufbereitung für Viernheim: Parkhauskratzer | HC
+titel Felgenaufbereitung Viernheim: 5 sichere Schritte | HC
 text Enge Rampen, hohe Randsteine: Felgenaufbereitung für Viernheim bei Kratzern aus dem Parkhaus. Werkstatt in Ludwigshafen-Oppau, Abholung möglich.
 worte Felgenaufbereitung, Viernheim, Parkhaus, Felgenkratzer, Bordstein
 h1 Felgenaufbereitung für *Viernheim*: Kratzer aus Parkhaus und Kreisel
@@ -46,9 +46,9 @@ Ein Bild mit Zollstock, eines vom ganzen Rad, dazu Marke und Zollgröße. Wir sc
 
 === felgenaufbereitung/bad-duerkheim/ | Felgenaufbereitung Bad Dürkheim
 ort Bad Dürkheim
-titel Felgenaufbereitung für Bad Dürkheim: Cabrio & Co. | HC
+titel Felgenaufbereitung Bad Dürkheim: Neu in 5 Schritten | HC
 text Vor der ersten Ausfahrt an der Weinstraße: Felgenaufbereitung für Bad Dürkheim, vom Cabrio bis zum Familienkombi. Werkstatt in Oppau.
-worte Felgenaufbereitung, Weinstraße, Cabrio, Saisonfahrzeug, Felgenlack
+worte Felgenaufbereitung, Dürkheim, Weinstraße, Cabrio, Felgenlack
 h1 Felgenaufbereitung für *Bad Dürkheim*: Bereit für die Weinstraße
 objekt 27696673 | Klassisches Auto mit polierten Rädern
 ## Einleitung
@@ -88,13 +88,16 @@ Ja, wenn er nicht zu tief zerkratzt ist. Wir kleben ihn ab und arbeiten ihn getr
 Ja. Sie schützt vor Bremsstaub und macht das Abwischen nach jeder Ausfahrt leichter. Mehr dazu unter [[Felgen-Keramikversiegelung]]. Nach der Fahrt genügt dann ein feuchtes Tuch.
 ? Bereiten Sie auch Speichenräder mit Drahtspeichen auf?
 Zeigen Sie uns die Räder auf Fotos. Drahtspeichen müssen zentriert und geprüft werden, das ist eine Aufgabe für Spezialisten. Wir sagen Ihnen, welchen Teil wir übernehmen können.
+? Wie bleibt der Felgenlack über den Winter in der Garage schön?
+Waschen Sie die Räder vor dem Abstellen und trocknen Sie sie gründlich. Bremsstaub vom letzten Ausflug bindet sonst Feuchtigkeit und greift den Lack an. Beim Cabrio lohnt sich ein höherer Reifendruck gegen Standplatten. Im Frühjahr genügt dann eine kurze Wäsche.
+
 ## Kontakt | Saison *vorbereiten*
 Nennen Sie uns Auto, Radtyp und den Tag, an dem Sie wieder fahren möchten. Mit einigen Fotos planen wir von dort aus zurück und melden uns.
 
 === felgenaufbereitung/heidelberg/ | Felgenaufbereitung Heidelberg
 ort Heidelberg
-titel Felgenaufbereitung für Heidelberg: Farbe & Schliff | HC
-text Schwarze Felgen mit Kratzern fallen sofort auf. Wir bereiten Räder aus Heidelberg auf, bessern Ränder aus und gleichen dunkle Farbtöne ab.
+titel Felgenaufbereitung Heidelberg: 5 Schritte, exakter Ton | HC
+text Felgenaufbereitung für Heidelberg: Kratzer auf schwarzen Felgen fallen sofort auf. Wir bessern Ränder aus und gleichen dunkle Farbtöne ab.
 worte Felgenaufbereitung, Heidelberg, Felgenlackierung, Leasing, Bordsteinkratzer
 h1 Felgenaufbereitung für *Heidelberg*: Dunkle Räder ohne helle Kratzer
 objekt 17207531 | Schwarze Felge mit schmalen Speichen
@@ -135,12 +138,15 @@ Es hilft, ist aber keine Pflicht. Wir können Ihnen ein Foto schicken. Auf dem B
 Die Altstadt hat Bereiche mit beschränkter Zufahrt. Nennen Sie uns deshalb eine Adresse oder einen Treffpunkt, an dem man kurz halten und vier Räder verladen kann.
 ? Lohnt sich die Aufbereitung kurz vor der Rückgabe?
 Ja, wenn genug Zeit bleibt. Melden Sie sich etwa einen Monat vorher. Was sonst noch geprüft wird, steht unter [[Leasingrückgabe-Aufbereitung]].
+? Wann reicht die Stelle, wann braucht es eine Felgenlackierung?
+Bei Schwarz glänzend und Grau entscheidet die Lage. Ein Bordsteinkratzer am äußeren Rand lässt sich einzeln ausbessern. Zieht er sich über eine Speiche, sieht man den Übergang im Licht, dann empfehlen wir die ganze Vorderseite.
+
 ## Kontakt | Dunkle Felge *zeigen*
 Fotografieren Sie Ihr Rad im Schatten, einmal ganz und einmal nah. Schreiben Sie dazu, ob der Lack matt oder glänzend ist, und wir melden uns.
 
 === felgenaufbereitung/gruenstadt/ | Felgenaufbereitung Grünstadt
 ort Grünstadt
-titel Felgenaufbereitung für Grünstadt im Leiningerland | HC
+titel Felgenaufbereitung Grünstadt: 2 Seiten, starker Schutz | HC
 text Schotter, Feldwege, Landstraße: Felgenaufbereitung für Grünstadt bei Schrammen und Korrosion. Mit Abholservice und Werkstatt in Oppau.
 worte Felgenaufbereitung, Grünstadt, Leiningerland, Korrosion, Felgenschutz
 h1 Felgenaufbereitung für *Grünstadt*: Räder für Landstraße und Feldweg
@@ -181,12 +187,15 @@ Er hält Wasser wie ein Schwamm und macht das Rad unwuchtig. Einmal gründlich a
 Rostige Schrauben tauschen Sie am besten aus. Wir reinigen die Auflageflächen am Rad, damit alles sauber anliegt.
 ? Nehmen Sie auch einzelne Räder an?
 Ja. Bei einem Einzelrad achten wir darauf, dass es zu den drei anderen passt. Bringen Sie eines davon als Muster mit.
+? Welcher Felgenschutz hilft auf Feldwegen?
+Am wichtigsten ist eine glatte, geschlossene Lackschicht, denn Lehm und Splitt greifen zuerst offene Kanten an. Eine Versiegelung erleichtert das Abspülen. Gegen grobe Steine hilft sie nicht. Sehen Sie nach jeder Saison auch auf die Rückseite der Speichen.
+
 ## Kontakt | Vorder- und Rückseite *senden*
 Fotografieren Sie jedes Rad von beiden Seiten und schreiben Sie, wo Sie viel fahren. Danach empfehlen wir Ihnen eine Oberfläche und nennen den Preisrahmen.
 
 === felgenaufbereitung/maxdorf/ | Felgenaufbereitung Maxdorf
 ort Maxdorf
-titel Felgenaufbereitung für Maxdorf: Auch ein Rad | HC
+titel Felgenaufbereitung Maxdorf: 1 Rad, exakter Farbton | HC
 text Nur eine Felge ist beschädigt? Wir gleichen sie an die anderen drei an. Felgenaufbereitung für Maxdorf, Birkenheide und Fußgönheim in Oppau.
 worte Felgenaufbereitung, Maxdorf, Einzelfelge, Farbabgleich, Felgenreparatur
 h1 Felgenaufbereitung für *Maxdorf*: Auch für ein einzelnes Rad
@@ -227,5 +236,8 @@ Dann reparieren wir es nicht. Über Hersteller und Gebrauchtteilehändler findet
 Ja. Grat glätten, Stelle säubern, Klarlack darüber: Das hält Feuchtigkeit ab, bis Sie sich für eine richtige Aufbereitung entscheiden.
 ? Muss danach neu gewuchtet werden?
 Sobald der Reifen abgezogen oder Material aufgetragen wurde, ja. Das geht schnell und verhindert, dass das Lenkrad bei höherer Geschwindigkeit zittert.
+? Wie läuft der Farbabgleich bei einer Einzelfelge?
+Bringen Sie zur Einzelfelge ein zweites Rad mit. Wir halten Farbkarten an die saubere Fläche und lackieren ein Probestück. Erst wenn der Ton im Tageslicht passt, beginnt die Felgenreparatur. So fällt das Rad neben den anderen nicht auf.
+
 ## Kontakt | Das eine Rad *anmelden*
 Senden Sie uns die drei Fotos und nennen Sie Modell, Baujahr und Radgröße. Wir sagen Ihnen, ob sich die einzelne Felge an die anderen angleichen lässt.

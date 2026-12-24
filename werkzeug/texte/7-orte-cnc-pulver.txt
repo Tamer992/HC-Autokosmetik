@@ -1,8 +1,8 @@
-=== felgenaufbereitung/cnc-glanzdrehen/ludwigshafen/ | CNC-Glanzdrehen Ludwigshafen
+=== cnc-glanzdrehen-ludwigshafen/ | CNC-Glanzdrehen Ludwigshafen
 ort Ludwigshafen
-titel CNC-Glanzdrehen Ludwigshafen: Milchige Felgen | HC
-text Milchige Linien unter dem Klarlack? Was hinter dem Schaden steckt und welche Wege es für glanzgedrehte Felgen gibt. Prüfung in Ludwigshafen-Oppau.
-worte Glanzdrehen, Ludwigshafen, Diamantschliff, Klarlack, Korrosion
+titel CNC-Glanzdrehen Ludwigshafen: 5 Schritte, klarer Rat | HC
+text CNC-Glanzdrehen in Ludwigshafen: Was hinter milchigen Linien unter dem Klarlack steckt und welche Wege es für glanzgedrehte Felgen gibt.
+worte Glanzdrehen, Ludwigshafen, Diamantschliff, Korrosion, Glanzfläche
 h1 CNC-Glanzdrehen in *Ludwigshafen*: Milchige Felgen prüfen lassen
 objekt 20408753 | Glanzgedrehte Speichen einer Leichtmetallfelge
 ## Einleitung
@@ -29,7 +29,7 @@ Abdrehen trägt Metall ab, das nicht wiederkommt. Deshalb gehört die Prüfung a
 Sie bekommen dann einen Vorschlag, mit dem das Rad trotzdem gut aussieht. Eine silberne Lackierung mit feinem Metallic kommt dem Glanz nahe und schützt das Metall besser als Klarlack allein.
 ## Einzugsgebiet | In der eigenen *Stadt geprüft*
 Von Friesenheim, Edigheim und Oggersheim sind Sie schnell am Nordring 48, aus Mundenheim und der Gartenstadt fahren Sie einmal quer durch Ludwigshafen. Für andere Städte gibt es die Seiten [[CNC-Glanzdrehen Mannheim]] und [[CNC-Glanzdrehen Frankenthal]]. Grundlagen zum Verfahren stehen auf der Hauptseite [[CNC-Glanzdrehen]]. Rufen Sie kurz an, bevor Sie losfahren.
-## Fragen | Fragen aus *Ludwigshafen*
+## Fragen | Fragen zum *Glanzdrehen*
 ? Darf jede glanzgedrehte Felge abgedreht werden?
 Nein. Die Richtlinie des Verkehrsministeriums sieht das Abdrehen bei der Aufbereitung von Pkw-Felgen nicht vor. Der Hersteller kann für sein Rad etwas anderes festlegen. Wie wir das handhaben, lesen Sie unter [[CNC-Glanzdrehen]].
 ? Kann ich die weißen Linien überlackieren?
@@ -42,13 +42,16 @@ Durch Steinschlag, Bordsteine, Streusalz und saure Reiniger. Schon ein winziges 
 Ja. Bei gedrehten Flächen fällt ein Unterschied im Glanz allerdings schnell auf. Wir vergleichen das Rad vorher mit den übrigen drei.
 ? Welche Reiniger sind geeignet?
 Säurefreie Mittel und weiche Bürsten. Spülen Sie im Winter öfter mit klarem Wasser nach und lassen Sie Reiniger niemals antrocknen. Einmal im Monat lohnt sich ein genauer Blick auf den Rand.
+? Was hat Korrosion mit dem Diamantschliff zu tun?
+Bei diesem Schliff schneidet ein Werkzeug mit Diamantspitze feine Rillen in das Aluminium. Das blanke Metall ist nur durch Klarlack geschützt. Bekommt er einen Riss, läuft die Glanzfläche an und das Metall wird in hellen Fäden stumpf. Deshalb sehen wir uns zuerst die Kanten an.
+
 ## Kontakt | Felge in Oppau *vorzeigen*
 Nennen Sie uns Automarke und Zollgröße und schicken Sie ein Bild der milchigen Stelle. Wir schlagen Ihnen einen Termin für die Prüfung in der Werkstatt vor.
 
-=== felgenaufbereitung/cnc-glanzdrehen/mannheim/ | CNC-Glanzdrehen Mannheim
+=== cnc-glanzdrehen-mannheim/ | CNC-Glanzdrehen Mannheim
 ort Mannheim
-titel CNC-Glanzdrehen Mannheim: Drehen oder lackieren? | HC
-text Glanzgedrehte Felgen aus Mannheim: Wir vergleichen Abdrehen und Lackieren, prüfen das Rad in Oppau und nennen Ihnen beide Wege mit Preis.
+titel CNC-Glanzdrehen Mannheim: 3 Wege im Vergleich | HC
+text CNC-Glanzdrehen für Mannheim: Wir vergleichen Abdrehen und Lackieren, prüfen das Rad in Oppau und nennen Ihnen beide Wege mit Preis.
 worte Glanzdrehen, Mannheim, Felgenfront, Bicolor, Felgenlackierung
 h1 CNC-Glanzdrehen für *Mannheim*: Abdrehen oder besser lackieren?
 objekt 38195055 | Silberne Kreuzspeichenfelge im Streiflicht
@@ -76,7 +79,7 @@ Wer nur eine Maschine hat, empfiehlt die Maschine. Bei uns wird auch lackiert, g
 Zu jedem Vorschlag gehört eine Begründung, die Sie nachvollziehen können. Und wenn ein Rad durch die Prüfung fällt, sagen wir Ihnen, was Sie bei der Suche nach Ersatz beachten sollten.
 ## Einzugsgebiet | Aus Quadraten und *Vororten*
 Aus der Innenstadt, der Neckarstadt oder dem Lindenhof führt der Weg über den Rhein nach Norden. Von Sandhofen und Schönau ist die A6 oft die bessere Wahl. Wegen der Bauarbeiten an den Brücken lohnt ein Blick auf die Verkehrslage. Geht es Ihnen um Kratzer am lackierten Rand, passt die Seite [[Felgenaufbereitung Mannheim]] besser.
-## Fragen | Fragen aus *Mannheim*
+## Fragen | Fragen zum *Glanzdrehen*
 ? Woran erkenne ich, ob meine Felge schon einmal abgedreht wurde?
 Oft sind die Rillen gröber, oder der Übergang zur lackierten Fläche wirkt unscharf. Sicher zeigt es die Messung. Haben Sie das Auto gebraucht gekauft, fragen Sie den Vorbesitzer. Auch dort fehlt die Information manchmal.
 ? Ist Abdrehen bei Pkw-Rädern überhaupt vorgesehen?
@@ -89,13 +92,16 @@ Saubere, einheitliche Räder sind für Käufer wichtiger als die Art der Oberfl�
 Fragen Sie die Leasinggesellschaft, bevor eine gedrehte Front lackiert wird. Sie kann verlangen, dass die Räder im ursprünglichen Aussehen zurückkommen.
 ? Kann ich die Räder zu zweit mit einem Freund abgeben?
 Ja, beschriften Sie jeden Satz deutlich. Zwei gleiche Felgenmodelle nacheinander zu bearbeiten, spart sogar das erneute Einrichten.
+? Was bedeutet Bicolor bei Felgen?
+Bicolor heißt zweifarbig: Die Felgenfront zeigt blankes Metall, die Vertiefungen sind lackiert. Der Look lässt sich auf zwei Arten herstellen, durch Glanzdrehen oder durch eine Felgenlackierung in zwei Tönen. Lackiertes Silber wirkt ruhiger, gedrehtes Metall schimmert je nach Blickwinkel.
+
 ## Kontakt | Beide Wege *anfragen*
 Schicken Sie zwei Bilder und die Teilenummer von der Rückseite Ihrer Felge. Wir melden uns mit einer Einschätzung zu Drehen und Lackieren und einem Termin.
 
-=== felgenaufbereitung/cnc-glanzdrehen/frankenthal/ | CNC-Glanzdrehen Frankenthal
+=== cnc-glanzdrehen-frankenthal/ | CNC-Glanzdrehen Frankenthal
 ort Frankenthal
-titel CNC-Glanzdrehen für Frankenthal: Winterschäden | HC
-text Salz und Splitt setzen glanzgedrehten Felgen zu. Was wir für Räder aus Frankenthal tun können und wie die Front den nächsten Winter übersteht.
+titel CNC-Glanzdrehen Frankenthal: Sicher in 5 Schritten | HC
+text CNC-Glanzdrehen für Frankenthal: Salz und Splitt setzen der Glanzfläche zu. Was wir für Ihre Räder tun und wie sie den nächsten Winter überstehen.
 worte Glanzdrehen, Frankenthal, Winterschäden, Streusalz, Felgenpflege
 h1 CNC-Glanzdrehen für *Frankenthal*: Hilfe nach dem Winter
 objekt 8712281 | Silberne Leichtmetallfelge mit breiten Speichen
@@ -123,7 +129,7 @@ Eine frisch glänzende Felge zu übergeben, ist leicht. Uns interessiert, wie si
 Raten wir vom Glanzdrehen ab, hat das einen Grund am Rad. Wir zeigen Ihnen die Stelle und erklären, was sie für die Haltbarkeit bedeutet. So können Sie die Entscheidung selbst nachvollziehen.
 ## Einzugsgebiet | Von Frankenthal *ein kurzer Weg*
 Über die B9 fahren Sie aus Frankenthal in den Norden von Ludwigshafen, aus Mörsch oder Studernheim geht es fast direkt nach Oppau. Kunden aus Lambsheim, Beindersheim und Bobenheim-Roxheim nehmen denselben Weg. Alles über Randschäden und Lack finden Sie auf der Seite [[Felgenaufbereitung Frankenthal]]. Ein Satz Räder ist damit vor der Arbeit abgegeben.
-## Fragen | Fragen aus *Frankenthal*
+## Fragen | Fragen zum *Glanzdrehen*
 ? Kann ich glanzgedrehte Felgen im Winter fahren?
 Möglich ist es, empfehlenswert nicht. Jeder Steinschlag öffnet dem Salz einen Weg. Wenn es nicht anders geht, spülen Sie die Räder jede Woche mit klarem Wasser ab.
 ? Hilft eine Versiegelung?
@@ -136,14 +142,17 @@ Vorn landet mehr heißer Bremsstaub, und beim Lenken trifft Splitt direkt auf di
 Mit klarem Lackstift, wenn die Stelle trocken und noch nicht milchig ist. Unter milchigem Lack schließen Sie die Feuchtigkeit nur ein.
 ? Soll der Reifen drauf bleiben?
 Für die Prüfung ja. Für die Bearbeitung der Front wird er abgezogen. Planen Sie danach das Auswuchten ein.
+? Welche Felgenpflege beugt Winterschäden vor?
+Spülen Sie Streusalz alle zwei Wochen ab und nehmen Sie einen Reiniger ohne Säure. Prüfen Sie dabei die Kanten der Speichen, denn kleine Abplatzer lassen sich früh schließen. Am besten fahren Sie im Winter einen Radsatz, der keine gedrehte Vorderseite hat.
+
 ## Kontakt | Wintersatz *ansehen lassen*
 Schicken Sie uns Bilder der matten Stellen und nennen Sie Automodell und Radgröße. Wir sagen Ihnen, ob sich der Weg nach Oppau für eine Prüfung lohnt.
 
-=== felgenveredelung/pulverbeschichtung/ludwigshafen/ | Felgen-Pulverbeschichtung Ludwigshafen
+=== pulverbeschichtung-ludwigshafen/ | Felgen-Pulverbeschichtung Ludwigshafen
 ort Ludwigshafen
-titel Felgen-Pulverbeschichtung in Ludwigshafen | HC
+titel Pulverbeschichtung Ludwigshafen: Neue Farbe in 5 Schritten
 text Farbe aus Pulver statt aus der Dose: Felgen-Pulverbeschichtung in Ludwigshafen-Oppau, mit Farbmustern vor Ort und Prüfung des Verfahrens.
-worte Pulverbeschichtung, Ludwigshafen, Felgenfarbe, Farbmuster, Pulverlack
+worte Pulverbeschichtung, Ludwigshafen, Felgenfarbe, Farbmuster, Glanzgrad
 h1 Felgen-Pulverbeschichtung in *Ludwigshafen*: Farbe vor Ort aussuchen
 ## Einleitung
 Farben gibt es auf dem Bildschirm viele, am Auto wirken sie anders. In Oppau legen wir Muster direkt neben Ihren Lack. Sie sehen matt, seidig und glänzend im Tageslicht, und wir klären dabei, ob Pulver für Ihre Räder das richtige Verfahren ist.
@@ -169,7 +178,7 @@ Sie sprechen in der Werkstatt mit denen, die später auch arbeiten. Fragen zu Gl
 Für Pkw-Räder heißt das: zuerst die Vorgaben, dann die Farbe. Diese Reihenfolge schützt Sie vor Ärger mit Prüfern und Versicherung. Und Sie müssen später nichts zurückbauen.
 ## Einzugsgebiet | Farbtermin im *Norden der Stadt*
 Oppau erreichen Sie aus der Innenstadt über den Norden, aus Oggersheim und Ruchheim über die Schnellstraßen. Wer in der BASF arbeitet, schaut nach der Schicht vorbei. Räder ohne Auto können Sie auch einzeln bringen, eine alte Decke im Kofferraum genügt. Alle Grundlagen stehen auf der Seite [[Felgen-Pulverbeschichtung]], Randschäden behandelt die [[Felgenaufbereitung Ludwigshafen]].
-## Fragen | Fragen aus *Ludwigshafen*
+## Fragen | Fragen zur *Pulverbeschichtung*
 ? Dürfen Autofelgen gepulvert werden?
 Die Richtlinie des Verkehrsministeriums begrenzt die Temperatur beim Aufbereiten von Pkw-Rädern auf 100 Grad. Übliches Pulver braucht mehr. Entscheidend ist, was der Radhersteller freigibt. Mehr dazu auf der Seite [[Felgen-Pulverbeschichtung]].
 ? Welche Farben haben Sie als Muster da?
@@ -184,14 +193,17 @@ Fragen Sie mit Foto und Maßen an. Wichtig ist, dass alles aus Metall besteht un
 Am besten ja. Gummi, Kunststoff und Fett vertragen den Ofen nicht. Was fest sitzt, zeigen Sie uns vorher.
 ? Kann ich ein eigenes Farbmuster mitbringen?
 Ja, zum Beispiel ein lackiertes Teil oder einen Farbcode. Pulver wird in festen Tönen geliefert, deshalb suchen wir den nächstliegenden aus und halten ihn neben Ihr Muster.
+? Welcher Glanzgrad passt zu meiner Felgenfarbe?
+Matt wirkt ruhig und zeigt Fingerabdrücke stärker. Seidenglanz ist im Alltag unempfindlich. Hochglanz betont Kanten und spiegelt die Umgebung. Halten Sie das Muster draußen an Ihr Auto, denn im Tageslicht sieht die Oberfläche anders aus als in der Halle.
+
 ## Kontakt | Mustertermin *ausmachen*
 Schreiben Sie uns, welche Farbe Sie sich vorstellen und um welche Räder oder Teile es geht. Wir melden uns mit einem Termin für die Musterauswahl in Oppau.
 
-=== felgenveredelung/pulverbeschichtung/mannheim/ | Felgen-Pulverbeschichtung Mannheim
+=== pulverbeschichtung-mannheim/ | Felgen-Pulverbeschichtung Mannheim
 ort Mannheim
-titel Felgen-Pulverbeschichtung Mannheim: Neue Farbe | HC
+titel Pulverbeschichtung Mannheim: 5 Schritte zur neuen Farbe | HC
 text Neue Farbe für Ihre Räder in Mannheim: Welcher Ton zu welchem Lack passt und was bei der Pulverbeschichtung von Felgen zu beachten ist.
-worte Pulverbeschichtung, Mannheim, Felgenfarbe, Bronze, Mattschwarz
+worte Pulverbeschichtung, Mannheim, Felgenfarbe, Mattschwarz, Autolack
 h1 Felgen-Pulverbeschichtung für *Mannheim*: Welche Farbe steht Ihrem Auto?
 objekt 26873593 | Goldfarbene Felge mit poliertem Rand
 ## Einleitung
@@ -218,7 +230,7 @@ Wir sagen auch, wenn eine Farbe auf Ihrem Auto nicht wirkt. Ein Trend, der auf F
 Beim Verfahren entscheidet die Sicherheit. Lässt der Hersteller keine Hitze zu, bekommen Sie den Ton als Lack und keinen Kompromiss am Metall.
 ## Einzugsgebiet | Mannheim, Ladenburg *und Umgebung*
 Aus Feudenheim, Käfertal und Neckarau kommen Sie über die Rheinbrücken oder die A6 zu uns. Auch aus Ladenburg, Ilvesheim und Edingen-Neckarhausen werden Räder gebracht. An den Brücken wird gebaut, deshalb lohnt sich die Fahrt außerhalb der Stoßzeiten. Für tiefes Rot oder Blau lesen Sie [[Felgen-Pulverbeschichtung in Candy-Farben|Candy-Farben]].
-## Fragen | Fragen aus *Mannheim*
+## Fragen | Fragen zur *Pulverbeschichtung*
 ? Muss ich die neue Farbe eintragen lassen?
 Eine Farbänderung ohne Eingriff ins Material braucht in der Regel keine Eintragung. Bewahren Sie die Unterlagen zum Verfahren auf, falls bei der Hauptuntersuchung jemand fragt.
 ? Ist Pulver bei Alufelgen erlaubt?
@@ -233,5 +245,8 @@ Schicken Sie uns ein Foto mit sichtbarem Sattel. Rote Sättel und bronzene Räde
 Fahren Sie auf dem anderen Satz. Haben Sie keinen, planen wir die Arbeit so, dass das Auto bei uns stehen kann.
 ? Wie wirkt die Farbe bei kleinen Rädern?
 Dunkle Töne lassen Räder kleiner aussehen, helle größer. Bei 16 oder 17 Zoll empfehlen wir deshalb Silber, helles Bronze oder Grau, bei großen Rädern haben Sie freie Wahl.
+? Wirkt die Felgenfarbe auf dem Foto wie am Auto?
+Ein Foto zeigt die Richtung, den genauen Ton zeigt nur das Muster. Dunkle matte Töne sehen auf dem Bildschirm schnell grau aus, warme Töne wirken kräftiger. Legen Sie das Muster deshalb im Freien neben Ihren Autolack und sehen Sie es sich auch im Schatten an.
+
 ## Kontakt | Farbvorschlag *bekommen*
 Schicken Sie uns ein Seitenfoto Ihres Autos, die Zollgröße und zwei Farben, die Ihnen gefallen. Wir antworten mit einer Empfehlung und einem Preisrahmen.
