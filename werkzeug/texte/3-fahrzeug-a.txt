@@ -300,6 +300,7 @@ nah 37826614 | Schwarzer Lack mit klaren Reflexen | 50% 40%
 bilder 28995189 32692329 10905352 17210495 17216298
 aufbau start_links pfeiler platten versetzt zettel warum_mitte gebiet_karte fragen_zwei
 bild 32692329 | Lichtkante auf grünem Metalliclack | 50% 45%
+platten klar
 ## Einleitung
 Eine Keramikversiegelung basiert auf Quarz, dem Grundstoff von Glas. Flüssig und dünn aufgetragen, härtet sie auf dem Lack zu einer dichten Schicht aus. Wasser perlt in runden Tropfen ab, Schmutz haftet schlechter und die Farbe bekommt sichtbar mehr Tiefe.
 ## Beschreibung | Was die Schicht *kann*

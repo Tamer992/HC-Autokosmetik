@@ -229,7 +229,7 @@ def _liste(c, teil): return "\n    ".join(f"<li>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{
 _route = lambda c: f"""
     <p class="knoepfe"><a class="knopf gross linie" href="{RIND.format(c.ort.replace(" ", "+"))}" target="_blank" rel="noopener">Route ab {c.ort} öffnen</a></p>""" if c.ort else ""
 def _fotoliste(c, teil, breite):
-    p = c.punkte(teil); return "\n    ".join(f'<li><img loading="lazy" src="{c.foto(n, breite)}" alt=""><div>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></div></li>' for n, (w, x, y) in zip(c.s["bilder"].split(), p))
+    p = c.punkte(teil); return "\n    ".join(f'<li><img loading="lazy" src="{c.foto(n, breite)}" alt=""><div>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></div></li>' for n, (w, x, y) in zip((teil == "Beschreibung" and c.s.get("flaechen") or c.s["bilder"]).split(), p))
 def _bild(c, feld, breite, hoehe):
     n, alt, lage = c.feld(feld); return f'<img loading="lazy" src="{c.foto(n, breite)}" width="{breite}" height="{hoehe}" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}">'
 def _start(c, breite, hoehe):

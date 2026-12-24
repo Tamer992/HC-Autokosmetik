@@ -7,6 +7,7 @@ motiv 28995189 | Eingeschäumtes Auto bei der Handwäsche | 50% 50%
 objekt 37112139 | Eingeschäumtes Auto mit Rad | 50 62, 30 34, 72 30, 18 80
 nah 15469368 | Scheinwerfer unter Schaum | 50% 47%
 bilder 15469368 37112139 28995189 4870737 17216298
+flaechen 37112139 4870737 15469368 28995189
 aufbau start_breit weg streifen paar zettel doppel fragen_spalte
 ## Einleitung
 Schmutz auf dem Lack besteht zum Teil aus Sand. Wer ihn mit Bürsten verreibt, kratzt. Wir weichen ihn mit Schaum ein, spülen ihn ab und waschen den Rest mit weichem Handschuh von Hand, Fläche für Fläche und mit sauberem Wasser.
@@ -120,6 +121,7 @@ motiv 18437082 | Nasse graue Karosserie mit scharfer Radlaufkante | 45% 50%
 objekt 18437082 | Graues Auto mit Radlauf und Türgriff | 35 40, 58 73, 5 33, 84 26
 nah 6873177 | Weiße Fläche unter Lichtstreifen | 60% 40%
 bilder 18437082 24960483 6873177 32692329 10905352
+flaechen 18437082 24960483 31735831 32692329
 aufbau start_links mosaik quadrate spalten kosten_fotos warum_gebiet fragen_spalte
 ## Einleitung
 Eine Schramme an der Ecke, ein Steinschlag auf der Haube: Dafür muss kein ganzes Teil lackiert werden. Beim Smart Repair bearbeiten wir nur die Stelle und ihre nächste Umgebung. Der Rest Ihres Autos behält seinen Werkslack.
@@ -344,6 +346,7 @@ motiv 30905268 | Autos in einem dunklen Ausstellungsraum | 50% 55%
 objekt 29566906 | Mehrere Fahrzeuge nebeneinander auf einem Platz | 48 78, 84 50, 20 42, 55 46
 nah 9702325 | Fahrzeuge im Verkaufsraum | 50% 55%
 bilder 30905268 28995189 10905352 17791133 29566906
+flaechen 30905268 28995189 29566906 17791133
 aufbau start_streifen quadrate spalten mosaik kosten_warum zeile fragen_spalte
 ## Einleitung
 Ein Gebrauchter, der nicht aufbereitet ist, steht auf dem Hof und verdient nichts. Ein schmutziger Firmenwagen macht beim Kunden keinen guten Eindruck. Wir übernehmen die Aufbereitung für Händler, Handwerker, Pflegedienste und Fuhrparks, einzeln oder in Serie.

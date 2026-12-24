@@ -83,9 +83,9 @@ ALLGEMEIN = {
   ["Felgenveredelung"], "Felgenveredelung", "Oberfläche <em>anfragen</em>", "Schreiben Sie uns Zollgröße und Wunschfarbe und schicken Sie ein Foto der Räder mit. Wir sagen Ihnen, welche Verfahren möglich sind, und schlagen einen Termin vor."),
  "Übersicht Fahrzeugaufbereitung": ("Fahrzeugaufbereitung: 21 Leistungen, klarer Überblick | HC", "Lack, Innenraum, Scheiben, Dellen: Gehen Sie einmal um das Auto und finden Sie unter 21 Leistungen die passende Fahrzeugaufbereitung.",
   ["Fahrzeugaufbereitung"], "Fahrzeugaufbereitung", "Ihr Auto <em>anmelden</em>", "Schreiben Sie uns Modell und Baujahr und was gemacht werden soll. Mit zwei oder drei Fotos bekommen Sie eine Einschätzung und einen Terminvorschlag."),
- "Über uns": ("Über uns: Die Werkstatt in Oppau, direkt im Nordring 48 | HC", "HC-Autokosmetik in Ludwigshafen-Oppau: Lack, Innenraum und Felgen in einer Werkstatt. So arbeiten wir, das sagen Kunden auf Google.",
+ "Über uns": ("HC-Autokosmetik: Über uns, Werkstatt im Nordring 48", "HC-Autokosmetik in Ludwigshafen-Oppau: Lack, Innenraum und Felgen in einer Werkstatt. So arbeiten wir, das sagen Kunden auf Google.",
   ["Über uns"], "HC-Autokosmetik", "Lernen Sie uns <em>kennen</em>", "Schreiben Sie uns, worum es geht, oder rufen Sie an. Wir vereinbaren einen Termin in Oppau und sehen uns Auto oder Felgen gemeinsam mit Ihnen an."),
- "Kontakt": ("Kontakt: Direkt zur Werkstatt, Nordring 48 in Oppau | HC", "Kontakt zu HC-Autokosmetik: Telefon, WhatsApp, Formular und Anfahrt zum Nordring 48 in Ludwigshafen-Oppau. Einschätzung mit Foto.",
+ "Kontakt": ("HC-Autokosmetik: Kontakt zur Werkstatt, Nordring 48", "Kontakt zu HC-Autokosmetik: Telefon, WhatsApp, Formular und Anfahrt zum Nordring 48 in Ludwigshafen-Oppau. Einschätzung mit Foto.",
   ["Kontakt"], "", "Kontakt", "Am schnellsten geht es mit einem Foto per WhatsApp. Sie können uns auch anrufen oder das Formular nutzen. Wir melden uns mit einer Einschätzung und einem Vorschlag für den Termin."),
  "Impressum": ("Impressum | HC-Autokosmetik Ludwigshafen", "Impressum von HC-Autokosmetik, Nordring 48 in Ludwigshafen-Oppau: Anbieter, Kontakt und Bildnachweis.", ["Impressum"], "", "", ""),
  "Datenschutz": ("Datenschutzerklärung | HC-Autokosmetik", "Welche Daten HC-Autokosmetik bei Webseite, Formular, Telefon und WhatsApp verarbeitet und welche Rechte Sie haben.", ["Datenschutz"], "", "", ""),
@@ -118,7 +118,7 @@ KEYWORDS = {k: v.split(", ") for k, v in KEYWORDS.items()} | {p: s["worte"].spli
 INHALT, FORMULAR = {}, {"ueber-uns-werkstatt/": "", "kontakt/": "", "felgenveredelung/": "Veredelung", "fahrzeugaufbereitung/": "Ganzes Auto"}
 for nr, (p, s) in enumerate(TEXTE.items()):
     FORMULAR[p] = formularwert(s["name"]); INHALT[p] = SB.baue(s, nr, ziel, FORMULAR[p], WA)
-    weg = [bereich(p)] + ([LANG.get("Pulverbeschichtung") if "Pulver" in s["name"] else s["name"].removesuffix(" " + s["ort"])] if "ort" in s and p.startswith(tuple(KURZ)) else []) + [s.get("ort", s["name"])]
+    weg = [bereich(p)] + ([LANG.get("Pulverbeschichtung") if "Pulver" in s["name"] else s["name"].removesuffix(" " + s["ort"])] if "ort" in s and p.startswith(tuple(KURZ)) else []) + ["Felgen aufbereiten" if p == "felgenaufbereitung/felgen-aufbereiten/" else s.get("ort", s["name"])]
     anliegen = s["name"].removesuffix(s["ort"]) + "für " + s["ort"] if "ort" in s else s["name"]
     SEITEN[p] = ("", s["titel"], s["text"], weg, anliegen, SB.inline(s["teile"]["Kontakt"][0][0], ziel), SB.inline(" ".join(s["teile"]["Kontakt"][1]), ziel))
     assert len(s["worte"].split(", ")) == 5 and " " not in "".join(s["worte"].split(", ")).replace("Smart Repair", ""), p

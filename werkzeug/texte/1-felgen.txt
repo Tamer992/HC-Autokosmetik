@@ -7,6 +7,7 @@ motiv schieber schaden chrom
 objekt 17192357 | Silberne Felge mit vielen schmalen Speichen | 56 90, 40 37, 54 51, 77 44
 nah 30474839 | Dunkle Felge mit feinen Speichen aus der Nähe | 50% 45%
 bilder 37112139 3894037 8986102 5661690 17207531
+flaechen 35088426 3894037 17207531 5661690
 aufbau start_regler streifen versetzt treppe rotband doppel fragen_spalte
 ## Einleitung
 Bremsstaub, Salz und kleine Rempler setzen einer Felge jeden Tag zu. Bei der Aufbereitung reinigen wir das Rad gründlich, bessern Schäden im Lack und am Rand aus und tragen eine neue Schicht auf. Danach passt die Felge wieder zum Auto.
@@ -234,6 +235,7 @@ motiv schieber schwarz glanzgedreht
 objekt 5684803 | Blau lackiertes Metall, von dem der Lack abplatzt | 41 17, 76 21, 40 76, 86 50
 nah 27866004 | Gelber Lack, der sich an einer Metallkante löst | 50% 50%
 bilder 5684803 17207531 21050460 8986102 8712281
+flaechen 5684803 27866004 21050460 17207531
 aufbau start_kante quadrate platten paar rotband warum_gebiet fragen_linien
 start 5684803 | Blau lackiertes Metall, von dem der Lack abplatzt | 50% 45%
 bild 17207531 | Schwarz glänzende Felge | 50% 45%
