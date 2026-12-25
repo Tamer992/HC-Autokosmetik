@@ -49,9 +49,11 @@ bild["glanzgedreht"] = misch(dunkel, ton(np.clip(.44 + .72 * glanzstreif + .02 *
 bild["schwarz"] = misch(dunkel, ton(.05 + .07 * form ** 2 + .82 * glanzstreif ** 1.8 * np.clip(form, 0, 1.1) + .42 * rand, (.97, .985, 1.03)), vorn)
 b = np.clip(form, 0, 1.25) * (.62 + .5 * glanzstreif) + .16 * rand
 bild["bronze"] = np.stack([kurve(b, .0, .16, .4, .66, .9, 1), kurve(b, .0, .1, .265, .455, .7, .9), kurve(b, .0, .055, .15, .27, .47, .74)], -1)
-# Chrom spiegelt die Umgebung: harte Wechsel zwischen hell und dunkel, in den Tiefen leicht blau
-welle = np.sin(np.radians(w * 5 + 20) + r / S * 9); c = np.clip(form * (.56 + .3 * welle + .42 * glanzstreif), 0, 1.3)
-bild["chrom"] = np.stack([kurve(c, .01, .05, .2, .62, .5, .9, 1, 1), kurve(c, .012, .06, .225, .655, .54, .93, 1, 1), kurve(c, .02, .09, .28, .71, .6, .97, 1, 1)], -1) + ton(.35 * rand, grau)
+# Chrom: durchgehend hell mit weichen Lichtbahnen, dunkel nur in den Tiefen. Harte Hell-Dunkel-Wechsel auf den Speichen wirkten wie Schmutz
+g = schein(-42, 30) + .85 * schein(138, 28) + .5 * schein(48, 16) + .45 * schein(-132, 16)
+front = (.64 + .48 * g) * (1 - .22 * np.clip((vorn - weich(vorn, 7)) * 2, 0, 1))  # zur Kante hin leicht gewölbt
+c = np.clip(np.clip(weich(form, 1.5), 0, 1.2) ** 1.35 * (.54 + .5 * g) * (1 - vorn) + front * vorn, 0, 1.3)
+bild["chrom"] = np.stack([kurve(c, 0, .13, .3, .5, .72, .93, 1, 1), kurve(c, 0, .137, .312, .515, .735, .94, 1, 1), kurve(c, 0, .15, .335, .545, .765, .96, 1, 1)], -1) + ton(.42 * rand, grau)
 b = np.clip(form, 0, 1.15) ** 1.5 * (.3 + .78 * glanzstreif ** 1.3) * (.42 + .58 * vorn) + .2 * rand  # Candy: farbiger Lack über Metall, in den Tiefen fast schwarz
 bild["candy-rot"] = np.stack([kurve(b, 0, .25, .62, .9, 1), kurve(b, 0, 0, .02, .09, .7), kurve(b, 0, .01, .04, .1, .68)], -1)
 bild["candy-blau"] = np.stack([kurve(b, 0, 0, .02, .12, .72), kurve(b, 0, .05, .19, .42, .86), kurve(b, 0, .24, .62, .92, 1)], -1)
@@ -60,15 +62,15 @@ wolken = weich(np.random.default_rng(7).normal(0, 1, (S, S)).astype(np.float32),
 staub = np.random.default_rng(8).normal(0, .018, (S, S)).astype(np.float32)
 bild["stumpf"] = ton((vorn * (.1 + .3 * np.clip(form, 0, 1.15)) + (1 - vorn) * (.03 + .8 * lack)) * (.62 + .5 * wolken) + staub * vorn, (1, .965, .91))
 # Durchblick zwischen den Speichen und alles außerhalb der Felge schwarz, dazu ein Nabendeckel mit dem HC-Zeichen
-leer = np.clip((weich(m, 1.5) - .12) / .08, 0, 1); aussen = np.clip(M - 4 - r, 0, 1)
+leer = np.clip((weich(m, 1.5) - .12) / .08, 0, 1); sauber = np.clip((weich(m, 2.2) - .2) / .1, 0, 1); aussen = np.clip(M - 4 - r, 0, 1)
 deckel = np.clip(62 * S / 1000 - r, 0, 1); ring = np.exp(-((r - 59 * S / 1000) / 1.6) ** 2)
 kappe = ton(.03 + .07 * np.clip(-yy / 90 + .2, 0, 1) + .4 * ring, (.97, .99, 1.03))
 hc = Image.open(B / "lader-hc.webp").convert("RGBA").resize((108, 56), Image.LANCZOS)
-def fertig(a):
+def fertig(a, leer=leer):
     a = misch(a * leer[..., None], kappe, deckel) * aussen[..., None] + ton(1 - aussen, (.02, .024, .03))
     i = Image.fromarray((np.clip(a, 0, 1) * 255).astype("uint8")); i.paste(hc, (M - 54, M - 28), hc); return i
 if __name__ == "__main__":
     # gleiche Lage wie bisher im Kreis von .rad: Mitte 49,6 % / 50,7 %, Radius 45,4 % von 1200
     N = 1200; R2 = round(.454 * N) + 1
     for n, a in bild.items():
-        o = Image.new("RGB", (N, N), (5, 6, 8)); o.paste(fertig(a).resize((2 * R2, 2 * R2), Image.LANCZOS), (round(.496 * N) - R2, round(.507 * N) - R2)); o.save(B / f"wahl-{n}.webp", quality=88)
+        o = Image.new("RGB", (N, N), (5, 6, 8)); o.paste((fertig(a, sauber) if n == "chrom" else fertig(a)).resize((2 * R2, 2 * R2), Image.LANCZOS), (round(.496 * N) - R2, round(.507 * N) - R2)); o.save(B / f"wahl-{n}.webp", quality=88)

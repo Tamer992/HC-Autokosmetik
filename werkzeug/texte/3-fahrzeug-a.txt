@@ -6,7 +6,7 @@ h1 Professionelle Fahrzeugaufbereitung: *innen und außen* in einem Termin
 motiv bilder/auto-super-2400.webp | Roter Sportwagen von der Seite in dunkler Halle | 38% 50%
 objekt 37826614 | Schwarzer Oldtimer mit Regentropfen auf dem Kotflügel | 55 22, 66 58, 14 72, 84 30
 nah 10905352 | Dunkelblauer Lack mit Spiegelungen auf der Motorhaube | 50% 40%
-bilder 28995189 32692329 17216298 17791133 11908415
+bilder 28995189 32692329 17216298 innen-tuer 11908415
 aufbau start_karte kreuz breitbild spalten warum_mitte kosten_foto zeile fragen_zwei
 schritt 35252961 | Graues Auto von der Seite | 50% 70%
 bild 10905352 | Dunkelblauer Lack mit Spiegelungen auf der Motorhaube | 50% 40%

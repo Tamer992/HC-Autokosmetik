@@ -3,10 +3,10 @@ titel Professionelle Innenraumreinigung: 4 Zonen im Auto | HC
 text Professionelle Innenraumreinigung gegen Krümel, Staub und klebrige Ablagen: So reinigen wir Teppich, Himmel, Armaturen und jede Fuge.
 worte Innenraumreinigung, Innenreinigung, Innenraum, Armaturen, Teppichreinigung
 h1 Professionelle Innenraumreinigung bis in *die letzte Fuge*
-motiv 17079839 | Aufgeräumter Innenraum mit schwarzen Sitzen | 50% 55%
-objekt 17079839 | Blick durch die Fahrertür in einen gepflegten Innenraum | 65 32, 50 65, 65 72, 25 25
+motiv innen-tuer | Aufgeräumter Innenraum mit schwarzen Ledersitzen | 50% 55%
+objekt innen-tuer | Blick durch die Fahrertür in einen gepflegten Innenraum | 65 32, 50 65, 65 72, 25 25
 nah 12765620 | Cockpit mit Lenkrad und Mittelkonsole | 50% 50%
-bilder 14667486 9646265 17079839 4956900 15240779
+bilder 14667486 9646265 innen-boden 4956900 15240779
 flaechen 12765620 15223424 8886311 35449175
 aufbau start_karte streifen stapel spalten doppel zettel fragen_spalte
 bild 4956900 | Cockpit und Stoffsitz eines Kleinwagens | 45% 50%
@@ -63,7 +63,7 @@ h1 Lederreinigung und Lederpflege: *Matt, sauber und weich*
 motiv 10316820 | Braune Ledersitze in einem Sportwagen | 50% 45%
 objekt 10316820 | Brauner Ledersitz mit Seitenwange | 25 40, 40 60, 18 63, 62 30
 nah 7343052 | Leder mit gelben Ziernähten | 45% 60%
-bilder 17632031 10316820 7343052 37055105 17079839
+bilder 17632031 10316820 7343052 37055105 innen-tuer
 aufbau start_spalte pfeiler fenster treppe kosten_foto doppel fragen_zwei
 bild 16527891 | Perforiertes Leder mit Nähten aus der Nähe | 50% 50%
 ## Einleitung
@@ -121,9 +121,9 @@ h1 Polsterreinigung und Sitzreinigung: *Flecken raus*, Farbe zurück
 motiv 14786437 | Sportsitz mit blauem Stoffmuster | 50% 45%
 objekt 11790383 | Schwarzer Sitz mit rotem Gurt | 55 70, 22 30, 6 90, 75 20
 nah 41063022 | Sitz mit kariertem Stoff in der Mitte | 50% 62%
-bilder 11790383 17632031 17791133 17079839 35449175
+bilder 11790383 17632031 innen-tuer innen-fleck 35449175
 aufbau start_mitte breitbild kreuz band kosten_warum zeile fragen_linien
-schritt 17079839 | Stoffsitze eines Kleinwagens bei offener Tür | 50% 62%
+schritt innen-fleck | Grauer Stoffsitz mit eingetrocknetem Fleck | 50% 45%
 ## Einleitung
 Der Becher kippt, die Kurve kommt zu schnell, und schon ist der Fleck im Polster. Was oben trocken aussieht, sitzt darunter im Schaumstoff. Wir spülen Stoffsitze aus und saugen den Schmutz mit dem Wasser wieder heraus.
 ## Beschreibung | Was ein Sitz *alles aufnimmt*
@@ -176,11 +176,11 @@ worte Tierhaarentfernung, Tierhaare, Hundehaare, Kofferraum, Geruch
 h1 Tierhaarentfernung im Auto: *Der Hund* darf weiter mitfahren
 motiv 28844461 | Hund sitzt auf dem Rücksitz eines Autos | 50% 45%
 objekt 28844461 | Hund auf dem Rücksitz | 60 85, 40 50, 16 74, 82 30
-nah 17079839 | Sitz und Teppich im Innenraum | 60% 80%
-bilder 14667486 14786437 8886311 17079839 17632031
+nah innen-tuer | Sitz und Teppich im Innenraum | 58% 80%
+bilder 14667486 14786437 8886311 innen-beifahrer 17632031
 flaechen 41063022 28844461 8886311 35449175
 aufbau start_links quadrate filmband rotband geteilt warum_gebiet fragen_karten
-bild 17079839 | Sitz und Teppich im Innenraum | 60% 80%
+bild innen-tuer | Sitz und Teppich im Innenraum | 58% 80%
 ## Einleitung
 Ihr Hund liebt Autofahren, und man sieht es dem Auto an. Kurze Haare bohren sich wie kleine Nadeln in Stoff und Teppich, der Staubsauger fährt darüber hinweg. Wir lösen sie mit Bürste, Gummi und Druckluft, Faser für Faser.
 ## Beschreibung | Wo Haare *hängen bleiben*
@@ -234,12 +234,12 @@ text Geruchsbeseitigung bei Rauch, Hund, Schimmel oder Milch: Erst die Quelle fi
 worte Geruchsbeseitigung, Ozonbehandlung, Geruch, Rauchgeruch, Autogeruch
 h1 Geruchsbeseitigung und Ozonbehandlung: *Erst die Quelle*, dann die Luft
 motiv 13850014 | Lüftungsdüse in einem dunklen Armaturenbrett | 50% 47%
-objekt 17791133 | Innenraum mit Sitzen und Mittelkonsole | 50 62, 24 34, 70 40, 40 84
+objekt innen-tuer | Innenraum mit Sitzen und Mittelkonsole | 50 62, 24 34, 70 40, 40 84
 nah 13850014 | Runde Lüftungsdüse | 50% 47%
-bilder 17791133 11790383 13850014 33825776 17079839
-flaechen 17791133 9646265 13850014 8886311
+bilder innen-tuer 11790383 13850014 33825776 innen-beifahrer
+flaechen innen-sitz:100%:8% 9646265 innen-lueftung innen-boden:50%:0%
 aufbau start_kante streifen treppe fenster kosten_fotos warum zeile fragen_zwei
-breit 3894048 | Braune Ledersitze und Teppich in einem Innenraum | 50% 60%
+breit innen-beifahrer | Vordersitze aus schwarzem Leder, Blick durch die offene Beifahrertür | 20% 50%
 ## Einleitung
 Duftbäume überdecken, was stört. Nach ein paar Tagen riecht das Auto nach Vanille und Rauch zugleich. Wir suchen die Ursache, reinigen sie weg und behandeln die Luft danach mit Ozon, das auch in Ritzen und Lüftungskanäle gelangt.
 ## Beschreibung | Vier Orte, an denen *Geruch wohnt*

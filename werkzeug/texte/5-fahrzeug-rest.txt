@@ -291,7 +291,7 @@ h1 Leasingrückgabe-Aufbereitung: *Sauber abgeben*, weniger diskutieren
 motiv 9702325 | Autos nebeneinander in einer Halle | 50% 55%
 objekt 9120440 | Vordere Ecke eines silbernen Kleinwagens | 75 40, 85 70, 38 44, 45 62
 nah 11790383 | Sitz und Gurt im Innenraum | 50% 70%
-bilder 9702325 9120440 6873177 17791133 28995189
+bilder 9702325 9120440 6873177 innen-tuer 28995189
 aufbau start_rahmen pfeiler zettel treppe fenster doppel fragen_linien
 bild 6873177 | Weiße Karosserie unter Lichtstreifen | 60% 45%
 ## Einleitung
@@ -348,7 +348,7 @@ motiv 30905268 | Autos in einem dunklen Ausstellungsraum | 50% 55%
 objekt 29566906 | Mehrere Fahrzeuge nebeneinander auf einem Platz | 48 78, 84 50, 20 42, 55 46
 nah 9702325 | Autos nebeneinander in einer Halle | 50% 55%
 bilder 30905268 28995189 20042048 12700835 29566906
-flaechen 30905268 27959932 29566906 17791133
+flaechen 30905268 27959932 29566906 innen-beifahrer
 aufbau start_streifen quadrate spalten mosaik kosten_warum zeile fragen_spalte
 ## Einleitung
 Ein Gebrauchter, der nicht aufbereitet ist, steht auf dem Hof und verdient nichts. Ein schmutziger Firmenwagen macht beim Kunden keinen guten Eindruck. Wir übernehmen die Aufbereitung für Händler, Handwerker, Pflegedienste und Fuhrparks, einzeln oder in Serie.

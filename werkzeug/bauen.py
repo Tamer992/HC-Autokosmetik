@@ -27,7 +27,7 @@ AUTO = {
  "Versiegelung": (17216297, "50% 50%", "78% 61%", "Eine Schutzschicht auf dem Lack. Wasser perlt ab, Schmutz haftet schlechter.", ["Lackversiegelung","Keramikversiegelung","Neuwagenversiegelung"]),
  "Dellen und Kratzer": (6873177, "50% 50%", "21.5% 57.5%", "Unter Lichtstreifen wird jede Delle sichtbar. Kleine Schäden beheben wir gezielt an der Stelle.", ["Smart Repair","Dellenentfernung"]),
  "Scheiben": (20036216, "50% 40%", "40% 51.6%", "Folie an den hinteren Scheiben hält Sonne und Blicke ab.", ["Scheibenfolierung und Tönung"]),
- "Innenraum": (17791133, "50% 50%", "51% 52.2%", "Polster, Teppich, Lüftung und jede Fuge. Auch um Tierhaare und Gerüche kümmern wir uns.", ["Innenraumreinigung","Polster- und Sitzreinigung","Tierhaarentfernung","Geruchsbeseitigung und Ozon","Dampfreinigung","Klimaanlagenreinigung"]),
+ "Innenraum": ("innen-tuer", "50% 50%", "51% 52.2%", "Polster, Teppich, Lüftung und jede Fuge. Auch um Tierhaare und Gerüche kümmern wir uns.", ["Innenraumreinigung","Polster- und Sitzreinigung","Tierhaarentfernung","Geruchsbeseitigung und Ozon","Dampfreinigung","Klimaanlagenreinigung"]),
  "Leder": (10316820, "50% 40%", "50% 55%", "Leder wird gereinigt und gepflegt, damit es sauber, matt und weich bleibt.", ["Lederreinigung und Lederpflege"]),
 }
 assert sorted(x for a in AUTO.values() for x in a[4]) == sorted(L["Fahrzeugaufbereitung"])

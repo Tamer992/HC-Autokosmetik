@@ -6,8 +6,8 @@ worte Fahrzeugaufbereitung, Ludwigshafen, Innenreinigung, Lackpolitur, Autopfleg
 h1 Fahrzeugaufbereitung in *Ludwigshafen*: Innen, außen und in Ihrer Nähe
 aufbau start_spalte treppe schraeg kosten_fotos fenster ortsliste warum_gebiet fragen_zwei
 start 28995189 | Eingeschäumtes Auto bei der Handwäsche | 50% 50%
-bild 17079839 | Blick durch die Fahrertür in einen sauberen Innenraum | 40% 50%
-breit 3894048 | Braune Ledersitze in einem hellen Innenraum | 40% 60%
+bild innen-tuer | Blick durch die Fahrertür in einen sauberen Innenraum | 58% 50%
+breit innen-beifahrer | Vordersitze aus schwarzem Leder, Blick durch die offene Beifahrertür | 20% 60%
 ## Einleitung
 Schichtdienst, Stau auf der Hochstraße, Einkauf auf dem Rückweg: Das Auto ist in Ludwigshafen Arbeitsgerät und Wohnzimmer zugleich. Irgendwann sieht man ihm das an. In unserer Werkstatt in Oppau reinigen, polieren und schützen wir es, einzeln nach Bedarf oder als Ganzes.
 ## Beschreibung | Ein Auto, *viele Baustellen*
@@ -61,7 +61,7 @@ worte Fahrzeugaufbereitung, Mannheim, Autoverkauf, Verkaufsfotos, Gebrauchtwagen
 h1 Fahrzeugaufbereitung für *Mannheim*: Gut vorbereitet zum Verkauf
 aufbau start_mitte warum_mitte leitsatz filmband ortsliste versetzt rotband gebiet_foto fragen_spalte
 start 9702325 | Autos nebeneinander in einer Halle | 50% 60%
-bilder 12765620 32692329 17079839 35149473 31968459
+bilder 12765620 32692329 innen-lenkrad 35149473 31968459
 breit 30905268 | Sportwagen in einem Ausstellungsraum | 50% 62%
 ortsfoto bilder/mannheim-wasserturm.webp | Mannheimer Wasserturm
 ## Einleitung
@@ -119,7 +119,7 @@ aufbau start_links gebiet_hell lesetext kosten_warum filmband ortsliste versetzt
 start 15223424 | Heller Innenraum mit sauberen Sitzen | 50% 55%
 bild 8886304 | Helle Rückbank mit drei Sitzplätzen | 50% 60%
 bilder 4223831 8886311 31735831 9646265 20051443
-breit 17079839 | Blick durch die Fahrertür in einen sauberen Innenraum | 50% 55%
+breit innen-tuer | Blick durch die Fahrertür in einen sauberen Innenraum | 55% 55%
 ## Einleitung
 Unter dem Kindersitz liegt ein halber Keks, in der Türablage klebt Saft, und im Kofferraum ist noch Sand vom letzten Urlaub. Familienautos aus Frankenthal bekommen bei uns eine Grundreinigung, die in die Ritzen geht. Der Lack kommt gleich mit an die Reihe.
 ## Beschreibung | Wo Staubsauger *nicht hinkommen*

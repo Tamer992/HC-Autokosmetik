@@ -283,8 +283,8 @@ worte Fahrzeugaufbereitung, Grünstadt, Hundehaare, Geländewagen, Polster
 h1 Fahrzeugaufbereitung für *Grünstadt*: Nach Wald, Feld und Hund
 aufbau start_schraeg stapel doppel dreispalt ortsliste rotband band fragen_zwei
 start 28844461 | Hund auf dem Rücksitz eines Autos | 50% 50%
-bilder 14667486 41063022 8886311 17079839 14841231
-bild 17791133 | Rückbank mit schwarzen Sitzen | 50% 55%
+bilder 14667486 41063022 8886311 innen-beifahrer 14841231
+bild innen-tuer | Vordersitze aus schwarzem Leder, Blick durch die offene Fahrertür | 50% 55%
 breit 9582574 | Geländewagen mit offener Heckklappe | 50% 55%
 ## Einleitung
 Hinter Grünstadt beginnt das Leiningerland mit Wegen, die Hunde lieben und Autos hassen. Nach jedem Spaziergang bleiben Haare, Matsch und feuchter Geruch zurück. Wir reinigen Kofferraum, Polster und Lack so gründlich, dass auch Mitfahrer ohne Hund ohne Bedenken einsteigen.
