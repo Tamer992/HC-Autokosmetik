@@ -41,8 +41,8 @@ p { text-wrap: pretty; }
 .lader-rad { position: relative; width: var(--rad); aspect-ratio: 1; display: grid; place-items: center; animation: auftauchen 450ms var(--aus) backwards, wegblenden 400ms cubic-bezier(.4, 0, .3, 1) 1200ms forwards; }
 .lader-rad > * { grid-area: 1 / 1; }
 .glanz { position: relative; width: 90%; } .glanz::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from -84deg, rgb(0 0 0 / .28), transparent 32deg, transparent 62deg, rgb(0 0 0 / .28) 112deg, rgb(0 0 0 / .38) 170deg, rgb(0 0 0 / .05) 218deg, rgb(0 0 0 / .05) 232deg, rgb(0 0 0 / .38) 284deg, rgb(0 0 0 / .28)); will-change: transform; }
-/* Eine einzige, gleichmäßige Drehung: abgebremst oder verschachtelt wirkt sie, als würde sie hängen */
-.lauf { display: block; width: 100%; height: auto; will-change: transform; animation: rollen 2600ms linear infinite; --von: -360deg; }
+/* Schnell los, dann langsamer. Nur eine Drehung, verschachtelt ruckelt sie. Am Anfang unter 18 Grad je Bild, sonst scheinen die zehn Speichen zu springen */
+.lauf { display: block; width: 100%; height: auto; will-change: transform; animation: rollen 2200ms cubic-bezier(.12, .55, .35, 1) backwards; --von: -480deg; }
 .nabe { position: relative; z-index: 1; width: 13.4%; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(circle at 50% 30%, #24272c, #0a0b0d 70%); box-shadow: 0 0 0 1px rgb(255 255 255 / .3), 0 0 0 4px #08090a, 0 0 0 5px rgb(255 255 255 / .14); }
 .nabe img { width: 78%; height: auto; }
 /* Der Ring schließt sich gleichmäßig: zwei Halbkreise drehen nacheinander hinter ihren Fenstern hervor, ein Lichtpunkt läuft vorn mit */
@@ -555,6 +555,8 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
 .karte .da:not(.unten) span { left: 18px; } .karte .da.links:not(.unten) span { left: auto; right: 18px; } .karte.alle li:not(.oppau) { color: #e3e6e9; } .karte.alle li:not(.oppau)::before { background: #fff; }
 
 .spiegel figure { order: 2; } .objekt.halb { background: #fff; } .objekt.halb .dach, .objekt.halb h2 em { color: var(--rot); } .objekt.halb > .rand { padding-block: var(--raum); } .objekt.halb h2 ~ p + p { margin-top: 1rem; max-width: 36em; } .objekt.halb a { text-decoration: underline; text-decoration-color: var(--rot); text-underline-offset: 4px; }
+.vorteile img.ganz { height: auto; aspect-ratio: 21/9; }
+@media (max-width: 860px) { .vorteile img.ganz { aspect-ratio: 5/4; object-position: 16% 50%; } }
 .vorteile.oben .rand { display: flex; flex-direction: column; } .vorteile.oben img { order: -1; margin: 0 0 clamp(1.8rem, 3.4vw, 3.4rem); }
 .zwei img { object-fit: cover; } .anfahrt img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border-radius: 14px; margin-bottom: 1.4rem; }
 @media (min-width: 861px) { .spiegel .rand { grid-template-columns: 6fr 5fr; } }

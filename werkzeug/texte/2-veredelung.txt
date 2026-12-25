@@ -353,10 +353,10 @@ titel Kleinteile pulverbeschichten: 4 wichtige Fragen vorab | HC
 text Bremssattel-Abdeckung, Halter, Griffe oder Gartenmöbelteile: Welche Kleinteile sich pulvern lassen und wie Sie sie richtig vorbereiten.
 worte Kleinteile, Pulverbeschichtung, Metallteile, Beschichtung, Einzelstücke
 h1 Pulverbeschichtung von Kleinteilen aus *Stahl und Aluminium*
-motiv 28211773 | Rot beschichteter Ventildeckel in einem Motorraum | 50% 45%
-objekt 32725838 | Roter Ventildeckel mit schwarzer Abdeckung | 28 72, 57 28, 74 44, 44 64
-nah 36569666 | Ventildeckel mit rotem Strukturlack | 50% 60%
-bilder 19200974 37811512 9661360 37986590 28211773
+motiv klein-schellen | Schwarz beschichtete Schellen, Halter und Hülsen | 50% 50%
+objekt klein-haken | Schwarz beschichtete Metallteile an Haken | 70 45, 37 12, 32 37, 22 72
+nah klein-kiste | Schwarz beschichtete Kleinteile, sortiert in einer Kiste | 50% 50%
+bilder moto-raste moto-deckel klein-gepaeck moto-kosten klein-schellen
 aufbau start_streifen pfeiler fenster treppe kosten_warum zeile fragen_linien
 ## Einleitung
 Ein Halter, sechs Griffe, eine Handvoll Abdeckungen: Auch kleine Teile verdienen eine ordentliche Oberfläche. Wir beschichten Einzelstücke und kleine Serien aus Metall. Sie suchen die Farbe aus und bekommen Teile zurück, die alle gleich aussehen.
@@ -410,12 +410,12 @@ titel Komplette Entlackung: Motorrad- und Kleinteile bis 1 m²
 text Entlackung von Metallteilen bis 1 m²: Alter Lack, Rost und Pulver müssen herunter. Das sollten Sie vorher ausbauen und so geht es danach weiter.
 worte Entlackung, Entlacken, Motorradteile, Kleinteile, Rostentfernung
 h1 Entlackung von Motorrad- und Kleinteilen *bis 1 m²*
-motiv 14562088 | Altes Motorrad mit blankem Scheinwerfer und fleckigem Tank | 50% 45%
-objekt 28529942 | Altes Motorrad mit hellem Schutzblech und Beinschild | 75 61, 40 48, 56 33, 66 11
-nah 36678620 | Motorradscheinwerfer mit Rost am Gehäuse | 60% 62%
-bilder 38566888 26616676 20098118 37986590 5111316
+motiv entlack-start | Schwinge eines Motorrads, zur Hälfte entlackt | 50% 0%
+objekt entlack-halter | Alter Halter aus Stahl mit abgenutztem Lack | 38 55, 62 58, 26 30, 48 22
+nah entlack-haengend | Frisch beschichtete Motorradteile an Haken | 50% 60%
+bilder moto-entlacken moto-zeigen moto-zerlegen moto-kosten entlack-deckel
 aufbau start_breit grundbild kosten_fotos kreuz band warum_gebiet fragen_zwei
-schritt 5111316 | Motorgehäuse aus blankem Aluminium | 50% 60%
+schritt entlack-deckel | Motordeckel aus blankem Aluminium, daneben Lager und Buchsen | 50% 50%
 ## Einleitung
 Bevor ein altes Teil neu glänzt, muss die Vergangenheit herunter. Wir lösen Lack, Pulver und Rost von Motorradteilen und Metallteilen bis zu einem Quadratmeter Fläche. Zurück bekommen Sie blankes Metall, bereit für den nächsten Schritt.
 ## Beschreibung | Was unter der Farbe *zum Vorschein* kommt
