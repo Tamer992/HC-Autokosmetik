@@ -6,8 +6,8 @@ h1 Professionelle Innenraumreinigung bis in *die letzte Fuge*
 motiv innen-tuer | Aufgeräumter Innenraum mit schwarzen Ledersitzen | 50% 55%
 objekt innen-tuer | Blick durch die Fahrertür in einen gepflegten Innenraum | 65 32, 50 65, 65 72, 25 25
 nah 12765620 | Cockpit mit Lenkrad und Mittelkonsole | 50% 50%
-bilder 14667486 9646265 innen-boden 4956900 15240779
-flaechen 12765620 15223424 8886311 35449175
+bilder 14667486 innen-himmel:50%:17% innen-fleck-nah 4956900 15240779
+flaechen 12765620 15223424 innen-boden:50%:30% 35449175
 aufbau start_karte streifen stapel spalten doppel zettel fragen_spalte
 bild 4956900 | Cockpit und Stoffsitz eines Kleinwagens | 45% 50%
 ## Einleitung
@@ -177,8 +177,8 @@ h1 Tierhaarentfernung im Auto: *Der Hund* darf weiter mitfahren
 motiv 28844461 | Hund sitzt auf dem Rücksitz eines Autos | 50% 45%
 objekt 28844461 | Hund auf dem Rücksitz | 60 85, 40 50, 16 74, 82 30
 nah innen-tuer | Sitz und Teppich im Innenraum | 58% 80%
-bilder 14667486 14786437 8886311 innen-beifahrer 17632031
-flaechen 41063022 28844461 8886311 35449175
+bilder 14667486 14786437 innen-rueckbank innen-beifahrer 17632031
+flaechen 41063022 28844461 innen-boden:50%:30% 35449175
 aufbau start_links quadrate filmband rotband geteilt warum_gebiet fragen_karten
 bild innen-tuer | Sitz und Teppich im Innenraum | 58% 80%
 ## Einleitung
@@ -237,7 +237,7 @@ motiv 13850014 | Lüftungsdüse in einem dunklen Armaturenbrett | 50% 47%
 objekt innen-tuer | Innenraum mit Sitzen und Mittelkonsole | 50 62, 24 34, 70 40, 40 84
 nah 13850014 | Runde Lüftungsdüse | 50% 47%
 bilder innen-tuer 11790383 13850014 33825776 innen-beifahrer
-flaechen innen-sitz:100%:8% 9646265 innen-lueftung innen-boden:50%:0%
+flaechen innen-sitz:100%:8% innen-himmel:50%:17% innen-lueftung innen-boden:50%:0%
 aufbau start_kante streifen treppe fenster kosten_fotos warum zeile fragen_zwei
 breit innen-beifahrer | Vordersitze aus schwarzem Leder, Blick durch die offene Beifahrertür | 20% 50%
 ## Einleitung
@@ -293,7 +293,7 @@ h1 Dampfreinigung fürs Auto: *Hitze löst*, was festklebt
 motiv 38439406 | Türgriff und Verkleidung im Auto | 65% 60%
 objekt 35449175 | Dunkle Türverkleidung mit oranger Naht | 60 55, 50 78, 28 30, 78 25
 nah 13850014 | Lüftungsdüse aus der Nähe | 50% 47%
-bilder 12765620 8886311 35449175 11790383 20051443
+bilder 12765620 innen-boden:50%:30% 35449175 11790383 20051443
 aufbau start_rahmen kreuz stapel spalten kosten_warum zeile fragen_linien
 ## Einleitung
 Klebrige Getränkehalter, Fett an den Schaltern, Limonade im Gurtschloss: Wo Bürste und Reiniger schlecht hinkommen, hilft Dampf. Er dringt in schmale Ritzen, weicht Verkrustetes auf und hinterlässt nur wenig Feuchtigkeit, die das Tuch gleich aufnimmt.

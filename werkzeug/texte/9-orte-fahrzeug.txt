@@ -118,7 +118,7 @@ h1 Fahrzeugaufbereitung für *Frankenthal*: Das Familienauto atmet auf
 aufbau start_links gebiet_hell lesetext kosten_warum filmband ortsliste versetzt fragen_linien
 start 15223424 | Heller Innenraum mit sauberen Sitzen | 50% 55%
 bild 8886304 | Helle Rückbank mit drei Sitzplätzen | 50% 60%
-bilder 4223831 8886311 31735831 9646265 20051443
+bilder innen-rueckbank innen-fleck-nah auto-offen innen-himmel:50%:17% wand-sitz
 breit innen-tuer | Blick durch die Fahrertür in einen sauberen Innenraum | 55% 55%
 ## Einleitung
 Unter dem Kindersitz liegt ein halber Keks, in der Türablage klebt Saft, und im Kofferraum ist noch Sand vom letzten Urlaub. Familienautos aus Frankenthal bekommen bei uns eine Grundreinigung, die in die Ritzen geht. Der Lack kommt gleich mit an die Reihe.
@@ -174,7 +174,7 @@ h1 Fahrzeugaufbereitung für *Mutterstadt*: Saubere Autos für harte Tage
 aufbau start_kante schraeg mosaik ortsliste gebiet_karte kosten_warum spalten fragen_linien
 start 27959932 | Weißer Transporter am Straßenrand | 50% 60%
 bild 14667486 | Leerer, sauberer Kofferraum | 50% 60%
-bilder 10096860 12700835 4956900 8886311 4620555
+bilder 10096860 12700835 4956900 innen-boden:50%:30% 4620555
 ## Einleitung
 Rund um den Pfalzmarkt beginnt der Tag früh, und die Autos haben gut zu tun. Erde, Kisten, Pendelverkehr zur A61: Nach ein paar Monaten sieht man das innen wie außen. Wir reinigen Arbeitsautos und Privatwagen aus Mutterstadt und halten sie vorzeigbar.
 ## Beschreibung | Fahrerplatz, Laderaum, *Karosserie*

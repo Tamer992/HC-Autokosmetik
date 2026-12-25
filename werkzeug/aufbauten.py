@@ -217,9 +217,9 @@ _wo = lambda c, wo: f'<b class="wo">{wo}</b>' if c.ort and wo else ""  # Ortssei
 def _liste(c, teil): return "\n    ".join(f"<li>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></li>" for w, x, y in c.punkte(teil))
 _route = lambda c: f"""
     <p class="knoepfe"><a class="knopf gross linie" href="{RIND.format(c.ort.replace(" ", "+"))}" target="_blank" rel="noopener">Route ab {c.ort} öffnen</a></p>""" if c.ort else ""
+_lage = lambda n: f' style="object-position:{" ".join((n.split(":") + ["50%"])[1:3])}"' if "%" in n else ""  # 7343052:100% zeigt den rechten Bildrand, 6194275:50%:90% den unteren, 6194275:unten lädt nur den unteren Teil eines Hochformats
 def _fotoliste(c, teil, breite):
-    lage = lambda n: f' style="object-position:{" ".join((n.split(":") + ["50%"])[1:3])}"' if "%" in n else ""  # 7343052:100% zeigt den rechten Bildrand, 6194275:50%:90% den unteren, 6194275:unten lädt nur den unteren Teil eines Hochformats
-    p = c.punkte(teil); return "\n    ".join(f'<li><img loading="lazy" src="{c.foto(n.split(":")[0], breite)}{f"&amp;h={breite * 2 // 3}&amp;fit=crop&amp;crop=bottom" if n.endswith(":unten") else ""}"{lage(n)} alt=""><div>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></div></li>' for n, (w, x, y) in zip((teil == "Beschreibung" and c.s.get("flaechen") or c.s["bilder"]).split(), p))
+    p = c.punkte(teil); return "\n    ".join(f'<li><img loading="lazy" src="{c.foto(n.split(":")[0], breite)}{f"&amp;h={breite * 2 // 3}&amp;fit=crop&amp;crop=bottom" if n.endswith(":unten") else ""}"{_lage(n)} alt=""><div>{_wo(c, w)}<h3>{c.i(x)}</h3><p>{c.i(y)}</p></div></li>' for n, (w, x, y) in zip((teil == "Beschreibung" and c.s.get("flaechen") or c.s["bilder"]).split(), p))
 def _bild(c, feld, breite, hoehe):
     n, alt, lage = c.feld(feld); return f'<img loading="lazy" src="{c.foto(n, breite)}" width="{breite}" height="{hoehe}" alt="{c.wort}, Beispielbild: {alt}" style="object-position:{lage}">'
 def _start(c, breite, hoehe):
@@ -267,7 +267,7 @@ def start_rund(c): return f'''<section class="m-startrund hell"><div class="rand
 def start_streifen(c):
     """Text oben, darunter fünf Fotos aus der Arbeit, unterschiedlich lang"""
     m, alt, _ = c.feld("start"); erstes, *rest = [m, *(n for n in c.s["bilder"].split() if n != m)][:5]
-    fotos = f'<img src="{c.foto(erstes, 600)}" width="600" height="900" alt="{c.wort}, Beispielbild: {alt}">' + "".join(f'<img src="{c.foto(n, 600)}" width="600" height="900" alt="">' for n in rest)
+    fotos = f'<img src="{c.foto(erstes, 600)}" width="600" height="900" alt="{c.wort}, Beispielbild: {alt}">' + "".join(f'<img src="{c.foto(n.split(":")[0], 600)}" width="600" height="900"{_lage(n)} alt="">' for n in rest)
     return f'''<section class="m-fuenf m-dunkel"><div class="rand">
   <div>{{{{WEG}}}}
     {c.h1}</div>
