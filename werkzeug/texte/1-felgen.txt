@@ -60,7 +60,7 @@ text Felgeninstandsetzung bei Kerben, Kratzern und Lackschäden: So prüfen wir 
 worte Felgeninstandsetzung, Felgenreparatur, Felgenschaden, Instandsetzung, Felgen
 h1 Felgeninstandsetzung, wenn ein Rad *mehrere Schäden* hat
 motiv schieber stumpf glanzgedreht
-objekt 8712281 | Silberne Felge mit breiten, kantigen Speichen | 49 94, 30 34, 51 51, 73 62
+objekt rad-diagnose | Graue Felge ohne Reifen auf der Werkbank | 34 82.5, 23 33, 51 47, 18.5 56
 nah 17192357 | Speichen einer silbernen Felge im Streiflicht | 50% 55%
 bilder rad-aufnahme:50%:20% rad-angebot:50%:10% rad-schleifen:50%:50% rad-lackieren:50%:15% rad-uebergabe:50%:10%
 aufbau start_links pfeiler mosaik kosten_fotos regler zeile warum fragen_zwei
@@ -178,8 +178,8 @@ objekt 17207531 | Schwarz glänzende Felge mit schlanken Speichen | 66 27, 80 47
 nah 5661690 | Dunkle Felgen in einem Regal | 60% 40%
 bilder 28293775 17207531 3894037 30474839 8712281
 aufbau start_breit rillen regler seitenbild kosten_warum zeile fragen_karten
-schritt 41081738 | Helle Felge mit poliertem Rand | 50% 62%
-start 17207531 | Schwarz glänzende Felge mit schlanken Speichen | 50% 45%
+schritt rad-kratzer | Graue Felge auf der Werkbank, daneben zwei Schleifpads | 50% 50%
+start rad-start-kratzer | Schwarz glänzende Felge mit schlanken Speichen | 50% 50%
 regler stumpf chrom
 ## Einleitung
 Ein Kratzer auf der Speiche fängt das Licht und zieht jeden Blick auf sich. Oft sitzt er nur im Klarlack. Wir finden heraus, wie tief er geht, schleifen die Stelle fein an und bauen die Schicht wieder auf.

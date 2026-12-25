@@ -3,7 +3,7 @@ titel Professionelle Fahrzeugaufbereitung in 5 Schritten | HC
 text Lack, Innenraum, Scheiben und Räder in einem Termin: Was zur kompletten Fahrzeugaufbereitung gehört, wie sie abläuft und was den Preis bestimmt.
 worte Fahrzeugaufbereitung, Autoaufbereitung, Innenraum, Politur, Fahrzeugpflege
 h1 Professionelle Fahrzeugaufbereitung: *innen und außen* in einem Termin
-motiv bilder/auto-rot-2400.webp | Roter Sportwagen von der Seite in dunkler Halle | 38% 50%
+motiv bilder/auto-super-2400.webp | Roter Sportwagen von der Seite in dunkler Halle | 38% 50%
 objekt 37826614 | Schwarzer Oldtimer mit Regentropfen auf dem Kotflügel | 55 22, 66 58, 14 72, 84 30
 nah 10905352 | Dunkelblauer Lack mit Spiegelungen auf der Motorhaube | 50% 40%
 bilder 28995189 32692329 17216298 17791133 11908415

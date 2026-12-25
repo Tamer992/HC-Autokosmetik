@@ -23,8 +23,8 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
   await p.locator('.buehne').evaluate(e => scrollTo({ top: e.getBoundingClientRect().top + scrollY - (innerWidth > 500 ? 60 : 50), behavior: 'instant' })); await p.waitForTimeout(1500);
   await p.screenshot({ path: `${ziel}/r-${w}-0.png` });
   assert.deepEqual(await p.$$eval('.punkte label, .reiter label, .wahl label, .burger, summary, a', l => [...new Set(l.map(e => getComputedStyle(e).webkitTapHighlightColor))]), ['rgba(0, 0, 0, 0)'], 'Beim Tippen erscheint ein farbiges Viereck');
-  if (w < 861) { // Auto (14 % bis 84,4 % des Rahmens) ganz im Bild und mittig
-    const r = await p.locator('.rahmen').boundingBox(), l = r.x + r.width * .14, re = w - r.x - r.width * .844;
+  if (w < 861) { // Auto (11,4 % bis 90 % des Rahmens) ganz im Bild und mittig
+    const r = await p.locator('.rahmen').boundingBox(), l = r.x + r.width * .114, re = w - r.x - r.width * .9;
     assert(l > 10 && Math.abs(l - re) < 4, `Auto nicht mittig: ${l} / ${re}`); assert(r.x <= 0 && r.x + r.width >= w, 'Rand neben dem Autofoto');
   }
   for (const [i, n] of namen.entries()) {

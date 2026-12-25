@@ -22,12 +22,12 @@ assert {a for a, *_ in WAND} == {"fahrzeug", "felge", "veredelung"}
 # Bereich: Foto, Bildmitte, Zielpunkt der Kamera am ganzen Auto, Satz, Leistungen
 AUTO = {
  "Ganzes Auto": (0, "", "50% 50%", "Komplett von außen nach innen, auch vor Leasingrückgabe oder Verkauf.", ["Fahrzeugaufbereitung","Leasingrückgabe","Autohäuser und Gewerbekunden"]),
- "Wäsche": (28995189, "50% 50%", "46% 71%", "Schmutz lösen wir von Hand. Trockeneis reinigt auch dort, wo kein Wasser hin darf.", ["Handwäsche und Außenreinigung","Trockeneisreinigung"]),
- "Lack": (32692329, "50% 60%", "71% 61%", "Stumpfer Lack und feine Kratzer werden maschinell auspoliert. Danach spiegelt die Fläche wieder.", ["Lackaufbereitung","Fahrzeugpolitur","Lackkratzerentfernung"]),
+ "Wäsche": (28995189, "50% 50%", "55% 71%", "Schmutz lösen wir von Hand. Trockeneis reinigt auch dort, wo kein Wasser hin darf.", ["Handwäsche und Außenreinigung","Trockeneisreinigung"]),
+ "Lack": (32692329, "50% 60%", "74.5% 59%", "Stumpfer Lack und feine Kratzer werden maschinell auspoliert. Danach spiegelt die Fläche wieder.", ["Lackaufbereitung","Fahrzeugpolitur","Lackkratzerentfernung"]),
  "Versiegelung": (17216297, "50% 50%", "78% 61%", "Eine Schutzschicht auf dem Lack. Wasser perlt ab, Schmutz haftet schlechter.", ["Lackversiegelung","Keramikversiegelung","Neuwagenversiegelung"]),
- "Dellen und Kratzer": (6873177, "50% 50%", "22% 61%", "Unter Lichtstreifen wird jede Delle sichtbar. Kleine Schäden beheben wir gezielt an der Stelle.", ["Smart Repair","Dellenentfernung"]),
- "Scheiben": (20036216, "50% 40%", "34.5% 54.6%", "Folie an den hinteren Scheiben hält Sonne und Blicke ab.", ["Scheibenfolierung und Tönung"]),
- "Innenraum": (17791133, "50% 50%", "47% 54%", "Polster, Teppich, Lüftung und jede Fuge. Auch um Tierhaare und Gerüche kümmern wir uns.", ["Innenraumreinigung","Polster- und Sitzreinigung","Tierhaarentfernung","Geruchsbeseitigung und Ozon","Dampfreinigung","Klimaanlagenreinigung"]),
+ "Dellen und Kratzer": (6873177, "50% 50%", "21.5% 57.5%", "Unter Lichtstreifen wird jede Delle sichtbar. Kleine Schäden beheben wir gezielt an der Stelle.", ["Smart Repair","Dellenentfernung"]),
+ "Scheiben": (20036216, "50% 40%", "40% 51.6%", "Folie an den hinteren Scheiben hält Sonne und Blicke ab.", ["Scheibenfolierung und Tönung"]),
+ "Innenraum": (17791133, "50% 50%", "51% 52.2%", "Polster, Teppich, Lüftung und jede Fuge. Auch um Tierhaare und Gerüche kümmern wir uns.", ["Innenraumreinigung","Polster- und Sitzreinigung","Tierhaarentfernung","Geruchsbeseitigung und Ozon","Dampfreinigung","Klimaanlagenreinigung"]),
  "Leder": (10316820, "50% 40%", "50% 55%", "Leder wird gereinigt und gepflegt, damit es sauber, matt und weich bleibt.", ["Lederreinigung und Lederpflege"]),
 }
 assert sorted(x for a in AUTO.values() for x in a[4]) == sorted(L["Fahrzeugaufbereitung"])

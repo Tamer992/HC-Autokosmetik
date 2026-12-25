@@ -21,7 +21,7 @@ WERTE = [('aria-label="Nordring 48, 67069 Ludwigshafen-Oppau, in Google Maps öf
          ("Nordring 48, 67069 Ludwigshafen-Oppau", wert("adresse")), (">0176 64605068<", f'>{wert("telefon")}<'), (">info@hc-autokosmetik.de<", f'>{wert("email")}<'),
          ("20 Google-Rezensionen", wert("bewertungen") + " Google-Rezensionen"), ("20 Kunden haben uns auf Google", wert("bewertungen") + " Kunden haben uns auf Google"),
          ("<dt>Öffnungszeiten</dt><dd>werden noch ergänzt</dd>", f'<dt>Öffnungszeiten</dt><dd>{wert("zeiten")}</dd>')]
-EIGENE = {"auto-rot-1600.webp": "auto-rot-2400.webp"}  # kleine Fassungen erzeugt WordPress selbst
+EIGENE = {"auto-super-1600.webp": "auto-super-2400.webp"}  # kleine Fassungen erzeugt WordPress selbst
 symbole, bilder = {}, {}
 
 

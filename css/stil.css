@@ -31,28 +31,30 @@ p { text-wrap: pretty; }
 .sprung { position: fixed; top: -100px; left: 1rem; z-index: 99; background: #fff; color: #000; padding: .8rem 1.2rem; }
 .sprung:focus { top: 1rem; }
 
-/* Ladeanimation: Das Licht steht still, die Felge dreht darunter durch, die Nabe mit dem HC-Zeichen bleibt aufrecht. Zum Schluss öffnet sich die Seite aus der Felge heraus.
+/* Ladeanimation: Das Licht steht still, die Felge dreht darunter durch, die Nabe mit dem HC-Zeichen bleibt aufrecht. Sobald der Ring zu ist (1200 ms), öffnet sich die Seite aus der Felge heraus. Beides steuert nur das CSS, damit auch bei langsamem Laden nichts nachläuft.
    Bewegt werden nur transform und opacity, damit alles flüssig bleibt, während die Seite lädt */
-.lader { --rad: min(64vw, 44svh, 360px); display: none; position: fixed; inset: 0; z-index: 100; overflow: hidden; place-items: center; touch-action: none; background: #121418; }
+.lader { --rad: min(64vw, 44svh, 360px); display: none; position: fixed; inset: 0; z-index: 100; overflow: hidden; place-items: center; touch-action: none; }
 .laedt .lader, .lader.offen { display: grid; }
-.lader::before { content: ""; position: absolute; left: 50%; top: 50%; width: 130vmax; height: 130vmax; margin: -65vmax 0 0 -65vmax; background: radial-gradient(circle, transparent calc(var(--rad) * .06), #121418 calc(var(--rad) * .1), #060708 calc(var(--rad) * 1.5)); will-change: transform; }
-.lader-rad { position: relative; width: var(--rad); aspect-ratio: 1; display: grid; place-items: center; animation: auftauchen 450ms var(--aus) backwards; }
+/* gerade Pixelzahl, sonst passen die beiden Hälften des Rings an der Naht nicht zusammen */
+@supports (width: round(down, 3px, 2px)) { .lader-rad { --rad: round(down, min(64vw, 44svh, 360px), 2px); } }
+.lader::before { content: ""; position: absolute; left: 50%; top: 50%; width: 130vmax; height: 130vmax; margin: -65vmax 0 0 -65vmax; background: radial-gradient(circle, transparent calc(var(--rad) * .06), #121418 calc(var(--rad) * .1), #060708 calc(var(--rad) * 1.5)); will-change: transform; animation: oeffnen 560ms cubic-bezier(.5, 0, .84, .4) 1200ms forwards; }
+.lader-rad { position: relative; width: var(--rad); aspect-ratio: 1; display: grid; place-items: center; animation: auftauchen 450ms var(--aus) backwards, wegblenden 400ms cubic-bezier(.4, 0, .3, 1) 1200ms forwards; }
 .lader-rad > * { grid-area: 1 / 1; }
-.glanz { width: 90%; -webkit-mask: conic-gradient(from -84deg, rgb(0 0 0 / .72), #000 32deg, #000 62deg, rgb(0 0 0 / .72) 112deg, rgb(0 0 0 / .62) 170deg, rgb(0 0 0 / .95) 218deg, rgb(0 0 0 / .95) 232deg, rgb(0 0 0 / .62) 284deg, rgb(0 0 0 / .72)); mask: conic-gradient(from -84deg, rgb(0 0 0 / .72), #000 32deg, #000 62deg, rgb(0 0 0 / .72) 112deg, rgb(0 0 0 / .62) 170deg, rgb(0 0 0 / .95) 218deg, rgb(0 0 0 / .95) 232deg, rgb(0 0 0 / .62) 284deg, rgb(0 0 0 / .72)); }
-.schwung { animation: rollen 1900ms cubic-bezier(.12, .62, .2, 1) backwards; --von: -420deg; }
-.lauf { width: 100%; height: auto; animation: rollen 16s linear infinite; --von: -360deg; }
+.glanz { position: relative; width: 90%; } .glanz::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from -84deg, rgb(0 0 0 / .28), transparent 32deg, transparent 62deg, rgb(0 0 0 / .28) 112deg, rgb(0 0 0 / .38) 170deg, rgb(0 0 0 / .05) 218deg, rgb(0 0 0 / .05) 232deg, rgb(0 0 0 / .38) 284deg, rgb(0 0 0 / .28)); will-change: transform; }
+/* Eine einzige, gleichmäßige Drehung: abgebremst oder verschachtelt wirkt sie, als würde sie hängen */
+.lauf { display: block; width: 100%; height: auto; will-change: transform; animation: rollen 2600ms linear infinite; --von: -360deg; }
 .nabe { position: relative; z-index: 1; width: 13.4%; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; background: radial-gradient(circle at 50% 30%, #24272c, #0a0b0d 70%); box-shadow: 0 0 0 1px rgb(255 255 255 / .3), 0 0 0 4px #08090a, 0 0 0 5px rgb(255 255 255 / .14); }
 .nabe img { width: 78%; height: auto; }
 /* Der Ring schließt sich gleichmäßig: zwei Halbkreise drehen nacheinander hinter ihren Fenstern hervor, ein Lichtpunkt läuft vorn mit */
 .bahn { position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .1); }
 .bahn i { position: absolute; top: 0; bottom: 0; right: 0; width: 50%; overflow: hidden; } .bahn i + i { right: auto; left: 0; }
-.bahn i::before { content: ""; position: absolute; top: 0; right: 0; box-sizing: border-box; width: 200%; height: 100%; border: 1.5px solid transparent; border-top-color: var(--rot); border-right-color: var(--rot); border-radius: 50%; --von: -135deg; --nach: 45deg; animation: rollen 600ms linear both; }
+.bahn i::before { content: ""; position: absolute; top: 0; right: 0; box-sizing: border-box; width: 200%; height: 100%; border: 2px solid transparent; border-top-color: var(--rot); border-right-color: var(--rot); border-radius: 50%; --von: -135deg; --nach: 45deg; animation: rollen 600ms linear both; }
 .bahn i + i::before { right: auto; left: 0; --von: 45deg; --nach: 225deg; animation-delay: 600ms; }
-.bahn b { position: absolute; inset: 0; --von: 0deg; --nach: 360deg; animation: rollen 1200ms linear both; } .bahn b::after { content: ""; position: absolute; left: 50%; top: -1.75px; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #ff4a52; box-shadow: 0 0 10px 2px rgb(217 10 20 / .75); }
+.bahn b { position: absolute; inset: 0; --von: 0deg; --nach: 360deg; animation: rollen 1200ms linear both; } .bahn b::after { content: ""; position: absolute; left: 50%; top: -1.5px; width: 5px; height: 5px; margin-left: -2.5px; border-radius: 50%; background: #ff4a52; box-shadow: 0 0 10px 2px rgb(217 10 20 / .75); }
+.bahn::after { content: ""; position: absolute; inset: 0; border: 2px solid var(--rot); border-radius: 50%; animation: voll 60ms linear 1140ms backwards; } @keyframes voll { from { opacity: 0; } }
 .lader.offen { pointer-events: none; }
-.lader.offen { background: none; } .lader.offen::before { animation: oeffnen 700ms cubic-bezier(.7, 0, .84, .3) forwards; }
-.lader.offen .lader-rad { opacity: 0; transform: scale(1.5); transition: opacity 260ms ease, transform 500ms cubic-bezier(.4, 0, .3, 1); }
 .laedt .auf { animation-play-state: paused; }
+@keyframes wegblenden { 55% { opacity: 0; } to { opacity: 0; transform: scale(1.5); } }
 @keyframes auftauchen { from { opacity: 0; transform: scale(.94); } }
 @keyframes rollen { from { transform: rotate(var(--von)); } to { transform: rotate(var(--nach, 0deg)); } }
 @keyframes oeffnen { from { transform: scale(1); } to { transform: scale(64); } 78% { opacity: 1; } to { opacity: 0; } }
@@ -198,10 +200,11 @@ h1 span.auf { animation-delay: 70ms; } p.auf { animation-delay: 140ms; } .knoepf
 .rundgang { background: var(--tief); color: #fff; }
 .buehne { position: relative; overflow: hidden; }
 .bilder { position: absolute; inset: 0; overflow: hidden; container-type: size; isolation: isolate; }
-/* Rahmen deckt die Bühne im festen Verhältnis 16:9, damit die Punkte immer auf derselben Stelle am Auto sitzen */
+/* Rahmen im festen Verhältnis 16:9, damit die Punkte immer auf derselben Stelle am Auto sitzen. Oben und links läuft das Bild ins Schwarz aus */
 /* 84,4 % des Rahmens ist die Fahrzeugfront, sie endet bei 95 % der Bühne. So bleibt links Platz für den Text */
-.rahmen { --w: max(100cqw, 177.8cqh); position: absolute; left: calc(95cqw - .844 * var(--w)); bottom: 0; width: var(--w); aspect-ratio: 16/9; transform-origin: var(--ziel, 50% 50%); transition: transform 900ms cubic-bezier(.6, 0, .2, 1); }
-.rahmen img { -webkit-mask: linear-gradient(90deg, transparent, #000 13%); mask: linear-gradient(90deg, transparent, #000 13%); }
+.rahmen { --w: 89cqw; position: absolute; left: calc(95cqw - .9 * var(--w)); bottom: 0; width: var(--w); aspect-ratio: 16/9; transform-origin: var(--ziel, 50% 50%); transition: transform 900ms cubic-bezier(.6, 0, .2, 1); }
+.rahmen img { -webkit-mask: linear-gradient(90deg, transparent, #000 10%), linear-gradient(transparent, #000 14%); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 10%), linear-gradient(transparent, #000 14%); mask-composite: intersect; }
+@media (min-width: 861px) and (max-width: 1050px) { .rahmen { bottom: 88px; } .rahmen img { -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%), linear-gradient(transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%), linear-gradient(transparent, #000 14%, #000 86%, transparent); } }
 .rahmen img, .szene { width: 100%; height: 100%; object-fit: cover; }
 .nah .rahmen { transform: scale(2.3); }
 .szene { position: absolute; inset: 0; pointer-events: none; opacity: 0; transform: scale(1.12); transition: opacity 380ms ease, transform 1100ms var(--aus); }
@@ -363,7 +366,7 @@ footer a { transition: color 150ms ease; } footer li a, .sitz p a { display: inl
   .text { margin: .9rem 0 1rem; min-height: 4lh; line-height: 1.5; }
   .wahl fieldset { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; } .wahl label { gap: .7rem; min-height: 48px; } .wahl i { width: 26px; height: 26px; } .wahl label:nth-of-type(3) { border-bottom: 1px solid var(--linie-d); }
   /* 62vw, 127cqw und 49.1%: das Auto sitzt mittig und schließt links und rechts mit dem Text ab */
-  .bilder { height: 62vw; inset: 0 0 auto; } .rahmen { left: 50%; width: 127cqw; translate: -49.1% 0; } .rahmen img { -webkit-mask: none; mask: none; } .buehne::after { height: 62vw; inset: 0 0 auto; background: linear-gradient(0deg, var(--tief), transparent 34%); }
+  .bilder { height: 62vw; inset: 0 0 auto; } .rahmen { left: 50%; width: 113cqw; translate: -50.7% 0; } .rahmen img { -webkit-mask: none; mask: none; } .buehne::after { height: 62vw; inset: 0 0 auto; background: linear-gradient(0deg, var(--tief), transparent 34%); }
   .buehne .rand { min-height: 0; justify-content: flex-start; gap: 0; padding-block: calc(62vw + .6rem) var(--raum); } .rund-text { display: contents; }
   .reiter { order: 1; margin-top: 1.2rem; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; } .wechsel { order: 2; min-height: 14rem; max-width: calc(100% - 3.6rem); } .rund-liste.lang { columns: 1; } .buehne .knopf { order: 3; }
   .reiter span { min-height: 48px; padding: 0 .6rem; justify-content: center; text-align: center; } .rund-satz { max-width: none; }

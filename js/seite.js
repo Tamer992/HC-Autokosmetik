@@ -22,18 +22,13 @@ if ($('.start .film') && window.hcSeite?.film.length !== 0) {
   };
   laden(erster, 0);
 
-  // Ladeanimation: der Ring läuft einmal gleichmäßig herum, danach wartet sie noch auf Schrift und Startfilm, höchstens 2 s
+  // Ladeanimation: Ring und Öffnen laufen im CSS, hier wird danach nur der Text gestartet und aufgeräumt
   const lader = $('.lader'), warte = ms => new Promise(r => setTimeout(r, ms));
   if (!document.documentElement.classList.contains('laedt')) lader?.remove();
-  else Promise.race([warte(2000), Promise.all([
-    $('.lauf').decode().catch(() => {}),
-    ...$('.bahn b').getAnimations().map(a => a.finished.catch(() => {})),
-    document.fonts.ready,
-    new Promise(r => ['canplay', 'error'].forEach(t => erster.addEventListener(t, r, { once: true }))),
-  ])]).then(async () => {
-    lader.classList.add('offen'); await warte(250);
+  else Promise.all($('.bahn b').getAnimations().map(a => a.finished.catch(() => {}))).then(async () => {
+    lader.classList.add('offen'); await warte(180);
     document.documentElement.classList.remove('laedt'); // jetzt blendet der Text ein
-    await warte(550); lader.remove();
+    await warte(450); lader.remove();
   });
 
   if (!steht) laden(zweiter, 1);
