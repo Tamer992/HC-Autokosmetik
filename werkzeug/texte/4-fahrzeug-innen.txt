@@ -6,10 +6,10 @@ h1 Professionelle Innenraumreinigung bis in *die letzte Fuge*
 motiv innen-tuer | Aufgeräumter Innenraum mit schwarzen Ledersitzen | 50% 55%
 objekt innen-tuer | Blick durch die Fahrertür in einen gepflegten Innenraum | 65 32, 50 65, 65 72, 25 25
 nah 12765620 | Cockpit mit Lenkrad und Mittelkonsole | 50% 50%
-bilder 14667486 innen-himmel:50%:17% innen-fleck-nah 4956900 15240779
-flaechen 12765620 15223424 innen-boden:50%:30% 35449175
+bilder innen-rueckbank innen-himmel:50%:17% innen-fleck-nah wand-konsole 15240779
+flaechen innen-lenkrad innen-sitz:100%:8% innen-boden:50%:30% 35449175
 aufbau start_karte streifen stapel spalten doppel zettel fragen_spalte
-bild 4956900 | Cockpit und Stoffsitz eines Kleinwagens | 45% 50%
+bild innen-beifahrer | Vordersitze aus schwarzem Leder, Blick durch die offene Beifahrertür | 25% 50%
 ## Einleitung
 Im Auto wird gegessen, telefoniert, gewartet und gespielt. Entsprechend sieht es nach einem Jahr aus. Wir räumen jede Ablage aus, holen den Staub aus Fugen und Düsen und reinigen Teppich, Himmel und Verkleidungen, bis das Einsteigen wieder Freude macht.
 ## Beschreibung | Vier Zonen mit *eigenem Schmutz*
@@ -177,7 +177,7 @@ h1 Tierhaarentfernung im Auto: *Der Hund* darf weiter mitfahren
 motiv 28844461 | Hund sitzt auf dem Rücksitz eines Autos | 50% 45%
 objekt 28844461 | Hund auf dem Rücksitz | 60 85, 40 50, 16 74, 82 30
 nah innen-tuer | Sitz und Teppich im Innenraum | 58% 80%
-bilder 14667486 14786437 innen-rueckbank innen-beifahrer 17632031
+bilder 14667486 innen-rueckbank wand-sitz innen-beifahrer 17632031
 flaechen 41063022 28844461 innen-boden:50%:30% 35449175
 aufbau start_links quadrate filmband rotband geteilt warum_gebiet fragen_karten
 bild innen-tuer | Sitz und Teppich im Innenraum | 58% 80%
@@ -233,7 +233,7 @@ titel Geruchsbeseitigung mit Ozon: 5 Schritte klar erklärt | HC
 text Geruchsbeseitigung bei Rauch, Hund, Schimmel oder Milch: Erst die Quelle finden, dann den Rest mit Ozon behandeln. So läuft es ab.
 worte Geruchsbeseitigung, Ozonbehandlung, Geruch, Rauchgeruch, Autogeruch
 h1 Geruchsbeseitigung und Ozonbehandlung: *Erst die Quelle*, dann die Luft
-motiv 13850014 | Lüftungsdüse in einem dunklen Armaturenbrett | 50% 47%
+motiv auto-offen | Schwarzes Auto mit offener Fahrertür in der Werkstatt | 50% 55%
 objekt innen-tuer | Innenraum mit Sitzen und Mittelkonsole | 50 62, 24 34, 70 40, 40 84
 nah 13850014 | Runde Lüftungsdüse | 50% 47%
 bilder innen-tuer 11790383 13850014 33825776 innen-beifahrer
@@ -293,7 +293,7 @@ h1 Dampfreinigung fürs Auto: *Hitze löst*, was festklebt
 motiv 38439406 | Türgriff und Verkleidung im Auto | 65% 60%
 objekt 35449175 | Dunkle Türverkleidung mit oranger Naht | 60 55, 50 78, 28 30, 78 25
 nah 13850014 | Lüftungsdüse aus der Nähe | 50% 47%
-bilder 12765620 innen-boden:50%:30% 35449175 11790383 20051443
+bilder innen-lenkrad innen-boden:50%:30% wand-konsole 11790383 20051443
 aufbau start_rahmen kreuz stapel spalten kosten_warum zeile fragen_linien
 ## Einleitung
 Klebrige Getränkehalter, Fett an den Schaltern, Limonade im Gurtschloss: Wo Bürste und Reiniger schlecht hinkommen, hilft Dampf. Er dringt in schmale Ritzen, weicht Verkrustetes auf und hinterlässt nur wenig Feuchtigkeit, die das Tuch gleich aufnimmt.
@@ -347,10 +347,10 @@ titel Klimaanlagenreinigung im Auto: 5 Schritte, klare Luft | HC
 text Klimaanlagenreinigung gegen muffigen Geruch: So reinigen wir Verdampfer und Luftwege, darum zählt der Filter und das gehört in die Kfz-Werkstatt.
 worte Klimaanlagenreinigung, Klimaanlage, Desinfektion, Verdampfer, Innenraumfilter
 h1 Klimaanlagenreinigung und Desinfektion: *Frische Luft* aus jeder Düse
-motiv 33825776 | Lüftungsdüsen im Armaturenbrett | 50% 34%
+motiv innen-lueftung | Schmale Lüftungsdüse im Armaturenbrett | 50% 25%
 objekt 18581810 | Drei Lüftungsdüsen unter der Windschutzscheibe | 18 50, 62 29, 49 65, 92 66
 nah 33825776 | Lüftungsdüse aus der Nähe | 50% 34%
-bilder 33825776 7241841 13850014 4956900 12765620
+bilder innen-lenkrad 7241841 innen-beifahrer innen-tuer-quadrat innen-rueckbank
 aufbau start_spalte pfeiler mosaik geteilt rotband doppel fragen_karten
 bild 28262075 | Lüftungsdüsen für die Rückbank | 50% 50%
 ## Einleitung

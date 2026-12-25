@@ -116,9 +116,9 @@ text Gerade einen Gebrauchten gekauft? Fahrzeugaufbereitung für Viernheim entfe
 worte Fahrzeugaufbereitung, Viernheim, Gebrauchtwagen, Innenraumreinigung, Vorbesitzer
 h1 Fahrzeugaufbereitung für *Viernheim*: Ihr Gebrauchter fängt neu an
 aufbau start_breit schraeg warum_mitte gebiet_karte breitbild ortsliste nutzen_kosten fragen_zwei
-schritt 27692895 | Cockpit mit Lenkrad und hellen Türen | 50% 45%
-start 5111946 | Lenkrad und Armaturen in weichem Licht | 60% 45%
-bild 4956900 | Cockpit und Stoffsitz eines Kleinwagens | 45% 50%
+schritt innen-lenkrad | Sauberes Lenkrad und Armaturen | 50% 60%
+start innen-tuer | Vordersitze aus schwarzem Leder, Blick durch die offene Fahrertür | 55% 50%
+bild wand-konsole | Mittelkonsole mit Drehregler aus der Nähe | 50% 50%
 ## Einleitung
 Der Kaufvertrag ist unterschrieben, das Auto steht in Viernheim vor der Tür. Es fährt gut, riecht aber nach fremdem Parfüm, und im Türfach klebt ein altes Kaugummi. Wir entfernen, was der Vorbesitzer hinterlassen hat, und machen daraus Ihr Auto.
 ## Beschreibung | Fremde Spuren *gründlich beseitigt*
@@ -338,9 +338,9 @@ text Beschlagene Scheiben, muffige Luft? Fahrzeugaufbereitung für Maxdorf: Wir 
 worte Fahrzeugaufbereitung, Maxdorf, Feuchtigkeit, Schimmel, Geruchsentfernung
 h1 Fahrzeugaufbereitung für *Maxdorf*: Wenn das Auto muffig riecht
 aufbau start_streifen spalten drei ortsliste doppel treppe kosten_foto fragen_spalte
-start 13850014 | Lüftungsdüse im Armaturenbrett | 50% 47%
-bilder 13850014 innen-rueckbank innen-himmel:50%:17% 14667486 33825776
-drei 6873077 innen-boden 33825776
+start innen-lueftung | Schmale Lüftungsdüse im Armaturenbrett | 50% 25%
+bilder innen-lueftung innen-rueckbank innen-himmel:50%:17% innen-sitz:100%:8% innen-lenkrad
+drei 6873077 innen-boden innen-beifahrer
 bild 15240779 | Blätter am Wischer vor einer Windschutzscheibe | 60% 50%
 ## Einleitung
 Morgens in Maxdorf sind die Scheiben von innen nass, und beim Einsteigen riecht es nach Keller. Dann steckt Feuchtigkeit im Auto. Mit einem Duftbaum ist das nicht erledigt. Wir suchen die nasse Stelle, reinigen den Innenraum und bringen auch den Lack in Ordnung.
