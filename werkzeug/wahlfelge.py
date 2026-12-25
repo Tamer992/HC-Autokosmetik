@@ -1,4 +1,4 @@
-"""Berechnet die Felge von vorn (Quelle: bilder/rad-blank.webp) in vier Oberflächen für den Wähler.
+"""Berechnet die Felge von vorn (Quelle: bilder/rad-blank.webp) in sieben Zuständen für Wähler, Übersichten und Unterseiten.
 Aufruf: python werkzeug/wahlfelge.py  ->  bilder/wahl-*.webp"""
 import pathlib, sys
 import cv2, numpy as np
@@ -52,6 +52,13 @@ bild["bronze"] = np.stack([kurve(b, .0, .16, .4, .66, .9, 1), kurve(b, .0, .1, .
 # Chrom spiegelt die Umgebung: harte Wechsel zwischen hell und dunkel, in den Tiefen leicht blau
 welle = np.sin(np.radians(w * 5 + 20) + r / S * 9); c = np.clip(form * (.56 + .3 * welle + .42 * glanzstreif), 0, 1.3)
 bild["chrom"] = np.stack([kurve(c, .01, .05, .2, .62, .5, .9, 1, 1), kurve(c, .012, .06, .225, .655, .54, .93, 1, 1), kurve(c, .02, .09, .28, .71, .6, .97, 1, 1)], -1) + ton(.35 * rand, grau)
+b = np.clip(form, 0, 1.15) ** 1.5 * (.3 + .78 * glanzstreif ** 1.3) * (.42 + .58 * vorn) + .2 * rand  # Candy: farbiger Lack über Metall, in den Tiefen fast schwarz
+bild["candy-rot"] = np.stack([kurve(b, 0, .25, .62, .9, 1), kurve(b, 0, 0, .02, .09, .7), kurve(b, 0, .01, .04, .1, .68)], -1)
+bild["candy-blau"] = np.stack([kurve(b, 0, 0, .02, .12, .72), kurve(b, 0, .05, .19, .42, .86), kurve(b, 0, .24, .62, .92, 1)], -1)
+# Stumpf: Glanz weg, Bremsstaub in Wolken, keine aufgemalten Schäden
+wolken = weich(np.random.default_rng(7).normal(0, 1, (S, S)).astype(np.float32), 45); wolken = (wolken - wolken.min()) / (wolken.max() - wolken.min())
+staub = np.random.default_rng(8).normal(0, .018, (S, S)).astype(np.float32)
+bild["stumpf"] = ton((vorn * (.1 + .3 * np.clip(form, 0, 1.15)) + (1 - vorn) * (.03 + .8 * lack)) * (.62 + .5 * wolken) + staub * vorn, (1, .965, .91))
 # Durchblick zwischen den Speichen und alles außerhalb der Felge schwarz, dazu ein Nabendeckel mit dem HC-Zeichen
 leer = np.clip((weich(m, 1.5) - .12) / .08, 0, 1); aussen = np.clip(M - 4 - r, 0, 1)
 deckel = np.clip(62 * S / 1000 - r, 0, 1); ring = np.exp(-((r - 59 * S / 1000) / 1.6) ** 2)

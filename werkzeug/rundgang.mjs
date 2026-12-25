@@ -37,6 +37,7 @@ await Promise.all([[1440, 900], [390, 724]].map(async ([w, h]) => {
     if (i) assert(min > .99, `Auto scheint durch beim Wechsel zu ${n}: ${min}`);
     assert.equal(await p.locator('.szene.an').getAttribute('data-b'), n); assert((await p.textContent('.buehne .knopf')).startsWith(n));
     assert(await p.locator('.szene.an').evaluate(e => e.naturalWidth > 0), 'Bild fehlt: ' + n);
+    for (const a of await p.locator('.tafel.an a').all()) await a.click({ trial: true, timeout: 4000 }); // trifft der Klick wirklich den Link?
     const ueber = await p.evaluate(() => document.querySelector('.tafel.an .rund-liste').getBoundingClientRect().bottom - document.querySelector('.buehne .knopf').getBoundingClientRect().top);
     assert(ueber < 0, 'Text läuft in den Knopf: ' + n); await p.screenshot({ path: `${ziel}/r-${w}-${i + 1}.png` });
   }

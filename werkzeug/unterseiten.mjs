@@ -52,7 +52,8 @@ const pruefe = async ([s, w, h, bewegt]) => {
   const leer = await p.evaluate(() => [...document.images].filter(i => i.complete && !i.naturalWidth && !i.closest('.bilder')).map(i => i.src)); if (leer.length) f.push('Bild fehlt: ' + leer);
   await p.evaluate(() => scrollTo(0, 0)); await p.addScriptTag({ content: axe });
   const v = await p.evaluate(async () => (await axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'wcag21aa', 'best-practice'] })).violations.map(v => `${v.id} x${v.nodes.length}: ${v.nodes.slice(0, 2).map(n => n.target + ' ' + (n.any[0]?.message || '').slice(0, 130)).join(' | ')}`));
-  const maengel = [...f, ...v, ...m.klein.slice(0, 4), ...m.raus.slice(0, 4), ...m.eng.slice(0, 6)];
+  const tot = await p.evaluate(() => [...document.querySelectorAll('a, button, summary, input, select, textarea')].filter(x => x.checkVisibility() && !(innerWidth > 860 && x.matches('details[open] > summary')) && getComputedStyle(x).pointerEvents === 'none').map(x => 'nicht anklickbar: ' + x.textContent.trim().slice(0, 40)));
+  const maengel = [...f, ...v, ...tot, ...m.klein.slice(0, 4), ...m.raus.slice(0, 4), ...m.eng.slice(0, 6)];
   if (m.ueber > 0) maengel.push('Überlauf ' + m.ueber); if (m.hochkant) maengel.push('Bildreihe lässt sich senkrecht verschieben');
   if (m.knopf !== (w > 2000 ? '700 17px' : '700 15px') || m.h1 !== 1 || !/noindex/.test(m.noindex) || m.titel > 60 || m.text > 160 || m.orte !== 22) maengel.push(JSON.stringify(m));
   if (m.krumen !== (s === '404.html' ? 0 : soll.weg)) maengel.push('Brotkrumen ' + m.krumen);
@@ -63,6 +64,9 @@ const pruefe = async ([s, w, h, bewegt]) => {
 };
 // Eine Seite je Bauart in allen Breiten und mit Bewegung, alle anderen am Handy und am PC
 const breiten = [[360, 640], [390, 724], [844, 390], [768, 1024], [1024, 768], [1240, 800], [1440, 900], [2560, 1440]];
+// Bilderwand auf Über uns: jeder Filter zeigt die richtigen Bilder
+{ const q = await b.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' }); await q.goto(basis + 'ueber-uns-werkstatt/');
+  for (const [f, soll] of [['fahrzeug', 4], ['felge', 2], ['veredelung', 2], ['alle', 8]]) { await q.click(`.werkstatt label:has([value=${f}])`); assert.equal(await q.locator('.wand li:visible').count(), soll, 'Bilderfilter ' + f); } await q.close(); }
 const VERTRETER = ['felgenaufbereitung/', 'felgenveredelung/', 'fahrzeugaufbereitung/', 'felgenveredelung/pulverbeschichtung/', 'felgenaufbereitung/speyer/', 'fahrzeugaufbereitung/dellenentfernung/', 'ueber-uns-werkstatt/', 'kontakt/', 'impressum/', '404.html'];
 VERTRETER.forEach(s => assert(SEITEN[s], s));
 const offen = Object.keys(SEITEN).flatMap(s => breiten.filter(([w]) => VERTRETER.includes(s) || w === 390 || w === 1440).map(([w, h]) => [s, w, h, VERTRETER.includes(s)])).filter((_, i) => i % von === teil - 1);

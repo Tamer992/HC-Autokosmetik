@@ -19,7 +19,7 @@ const breite = async ([w, h]) => {
     const e = document.documentElement;
     return { ueber: e.scrollWidth - e.clientWidth, knopfSichtbar: document.querySelector('.start .knopf').getBoundingClientRect().bottom <= innerHeight, startHoehe: Math.round(document.querySelector('.start').getBoundingClientRect().bottom) };
   });
-  await p.evaluate(async () => { document.documentElement.style.scrollBehavior = 'auto'; for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } await Promise.all([...document.images].filter(i => !i.closest('.vorrat')).map(i => i.decode().catch(() => {}))); });
+  await p.evaluate(async () => { document.documentElement.style.scrollBehavior = 'auto'; for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); } await Promise.all([...document.images].filter(i => !i.closest('.vorrat')).map(i => { i.loading = 'eager'; return i.decode().catch(() => {}); })); });
   await p.waitForTimeout(1000);
   await p.evaluate(() => scrollTo(0, 0));
   await p.addScriptTag({ content: axe });
@@ -53,7 +53,6 @@ for (const w of [1440, 390]) {
   });
   if (v.klein.length || v.knopf.join() !== '700 15px' || v.orte !== 22) throw Error('Vorgaben: ' + JSON.stringify(v)); console.log(w, 'Vorgaben ok, h1', v.h1);
 }
-for (const [f, soll] of [['fahrzeug', 4], ['felge', 2], ['veredelung', 2], ['alle', 8]]) { await p.click(`.werkstatt label:has([value=${f}])`); const n = await p.locator('.wand li:visible').count(); if (n !== soll) throw Error(`Bilderfilter ${f}: ${n}`); }
 const r = await b.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
 await r.goto('http://127.0.0.1:8880/'); await r.locator('.lader').waitFor({ state: 'hidden' }); await r.waitForTimeout(1500);
 if (!await r.evaluate(() => [...document.querySelectorAll('video')].every(v => v.paused))) throw Error('Film läuft trotz reduzierter Bewegung');

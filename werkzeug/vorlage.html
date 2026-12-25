@@ -13,7 +13,7 @@
 <!-- shortcut: Logo, Fotos und Film kommen in der Demo aus dem Netz, vor der Veröffentlichung lokal ablegen -->
 <link rel="preload" href="schrift/lato-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="schrift/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/stil.css?v=44">
+<link rel="stylesheet" href="css/stil.css?v=45">
 <!-- Ladeanimation nur mit Skript und ohne reduzierte Bewegung. Nach 6 s gibt sie die Seite in jedem Fall frei -->
 <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('laedt'); setTimeout(() => { document.documentElement.classList.remove('laedt'); document.querySelector('.lader')?.remove(); }, 4000); }</script>
 </head>
@@ -116,12 +116,18 @@
   </div>
 </section>
 
-<section class="werkstatt hell"><div class="rand">
-  <div class="kopfzeile"><div><p class="dach">Aus der Werkstatt</p><h2>Lack, Leder und <em>Felgen</em> im Detail</h2></div>
-  <fieldset class="reiter"><legend class="weg">Bilder filtern</legend><label><input type="radio" name="wand" value="alle" checked><span>Alle</span></label><label><input type="radio" name="wand" value="fahrzeug"><span>Fahrzeug</span></label><label><input type="radio" name="wand" value="felge"><span>Felgen</span></label><label><input type="radio" name="wand" value="veredelung"><span>Veredelung</span></label></fieldset></div>
-  <ul class="wand">{{WAND}}</ul>
-  <div class="unter"><p>Beispielbilder, Fotos aus der eigenen Werkstatt folgen.</p><a class="knopf linie" href="https://www.instagram.com/hcautokosmetik/" target="_blank" rel="noopener">{{INSTA}}Mehr auf Instagram</a></div>
-</div></section>
+<section class="ablauf" id="ablauf"><div class="rand">
+  <div class="kopfzeile"><div><p class="dach">Ablauf</p><h2>Vom Foto bis zum <em>fertigen Rad</em></h2></div></div>
+</div>
+  <ol class="strecke" tabindex="0" aria-label="Ablauf in fünf Schritten">
+    <li><img loading="lazy" src="bilder/rad-cnc-foto.webp" width="800" height="1422" alt=""><div><h3>Foto schicken</h3><p>Ein Bild vom ganzen Rad, eins vom Schaden. Beides schicken Sie per WhatsApp oder über das Formular.</p></div></li>
+    <li><img loading="lazy" src="bilder/rad-cnc-pruefen.webp" width="800" height="1422" alt=""><div><h3>Rad prüfen</h3><p>In der Werkstatt messen wir nach, wie tief der Schaden sitzt und ob das Rad rund läuft. Dann steht fest, was möglich ist.</p></div></li>
+    <li><img loading="lazy" src="bilder/rad-cnc-vorbereiten.webp" width="800" height="1422" alt=""><div><h3>Vorbereiten</h3><p>Schmutz und alter Klarlack müssen herunter. Die Vertiefungen zwischen den Speichen werden neu lackiert.</p></div></li>
+    <li><img loading="lazy" src="bilder/rad-cnc-drehen.webp" width="800" height="1422" alt=""><div><h3>Glanzdrehen</h3><p>Auf der CNC-Maschine verschwindet eine hauchdünne Schicht Metall. Darunter liegt die blanke Fläche.</p></div></li>
+    <li><img loading="lazy" src="bilder/rad-cnc-fertig.webp" width="800" height="1422" alt=""><div><h3>Abholen</h3><p>Neuer Klarlack drauf, aushärten lassen, letzter Blick im Licht. Danach holen Sie Ihr Rad im Nordring ab.</p></div></li>
+  </ol>
+  <p class="rand bildhinweis">Beispielbilder, Fotos aus der eigenen Werkstatt folgen.</p>
+</section>
 
 <section class="fragen hell"><div class="rand">
   <p class="dach">Fragen</p>
@@ -174,12 +180,12 @@
     <div><img src="https://www.hc-autokosmetik.de/wp-content/uploads/2026/12/weiss-rot-scaled.png" width="2560" height="333" alt="HC Autokosmetik" loading="lazy">
       <p><a href="https://www.google.com/maps/search/?api=1&amp;query=HC-Autokosmetik%2C+Nordring+48%2C+67069+Ludwigshafen" target="_blank" rel="noopener" aria-label="Nordring 48, 67069 Ludwigshafen-Oppau, in Google Maps öffnen">Nordring 48, 67069 Ludwigshafen-Oppau</a><br><a href="tel:+4917664605068">0176 64605068</a><br><a href="mailto:info@hc-autokosmetik.de">info@hc-autokosmetik.de</a></p>
       <div class="netz">{{NETZ}}</div></div>
-    <div class="orte"><h3>Felgen und Fahrzeuge aufbereiten für</h3><ul>{{ORTE}}</ul></div>
+    <div class="orte">{{ORTE}}</div>
   </div>
   <ul class="rand recht"><li><a data-l="Impressum">Impressum</a></li><li><a data-l="Datenschutz">Datenschutz</a></li></ul>
 </footer>
 
 <button class="hoch" aria-label="Nach oben"></button>
-<script src="js/seite.js?v=44" defer></script>
+<script src="js/seite.js?v=45" defer></script>
 </body>
 </html>
